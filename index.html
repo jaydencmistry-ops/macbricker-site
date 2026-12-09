@@ -367,7 +367,7 @@
   }
   showEmpty();
   if (REVIEWS_URL) {
-    fetch(REVIEWS_URL, { signal: AbortSignal.timeout(15000) })
+    fetch(REVIEWS_URL, { signal: AbortSignal.timeout(30000) })
       .then(r => r.json())
       .then(d => showReviews(Array.isArray(d.reviews) ? d.reviews : []))
       .catch(() => {}); // leave the empty card if the Sheet can't be reached
