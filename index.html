@@ -73,6 +73,14 @@
   .grid { display: grid; gap: 16px; grid-template-columns: repeat(3, 1fr); }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
   .card .label { display: block; margin-bottom: 12px; }
+
+  /* setup screenshot beside the feature cards */
+  .what { display: grid; grid-template-columns: 1.55fr 1fr; gap: 16px; align-items: stretch; }
+  .grid.stack { grid-template-columns: 1fr; }
+  .grid.stack .card { padding: 20px 22px; }
+  .shot { margin: 0; border-radius: var(--radius); overflow: hidden; border: 1px solid rgba(255,255,255,0.09);
+          box-shadow: 0 30px 90px rgba(0,0,0,0.7); align-self: center; }
+  .shot img { display: block; width: 100%; height: auto; }
   .card p { color: var(--w50); font-size: 15px; }
 
   /* install: four compact steps */
@@ -113,9 +121,25 @@
   .dlg-foot { display: flex; align-items: center; gap: 8px; margin-top: 4px; }
   .dlg-foot .status { margin-right: auto; font-size: 13px; color: var(--w50); }
   .dlg-foot .status a { color: var(--w88); }
+  dialog[data-kind="review"] .only-report, dialog[data-kind="idea"] .only-report, dialog:not([data-kind="review"]) .only-review { display: none; }
+  .field-label { display: block; font-size: 13px; color: var(--w70); margin-bottom: 4px; }
+  .stars { display: flex; gap: 4px; }
+  .stars button { background: none; border: 0; cursor: pointer; font-size: 26px; line-height: 1; color: rgba(255,255,255,0.18); padding: 0 2px; }
+  .stars button.on { color: #eeeeee; }
+  dialog label.check { display: flex; align-items: center; gap: 8px; align-self: end; padding-bottom: 10px; }
+  dialog label.check input { width: 16px; height: 16px; accent-color: #eeeeee; }
+
+  /* reviews */
+  .rev-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
+  .rev-head h2 { margin-bottom: 24px; }
+  .review .rating { color: #eeeeee; letter-spacing: 2px; font-size: 15px; margin-bottom: 10px; }
+  .review blockquote { color: var(--w88); font-size: 15px; }
+  .review cite { display: block; margin-top: 12px; font-style: normal; font-size: 13px; color: var(--w40); }
+  .review.empty { grid-column: 1 / -1; text-align: center; padding: 36px; }
+  .review.empty p { margin-bottom: 16px; }
 
   @media (max-width: 860px) {
-    .hero, .grid { grid-template-columns: 1fr; }
+    .hero, .grid, .what { grid-template-columns: 1fr; }
     .steps { grid-template-columns: 1fr 1fr; }
     nav .links a:not(.btn) { display: none; }
     section { padding-top: 64px; }
@@ -131,6 +155,7 @@
     <div class="links">
       <a href="#what">What it does</a>
       <a href="#install">Install</a>
+      <a href="#reviews">Reviews</a>
       <a class="btn small primary" href="downloads/MacBricker-1.1.dmg" download>Download</a>
     </div>
   </div>
@@ -158,7 +183,9 @@
 
   <section id="what">
     <h2>Pick your hours once. MacBricker cements you to them.</h2>
-    <div class="grid">
+    <div class="what">
+    <figure class="shot"><img src="img/setup-preview.png" width="1880" height="1208" alt="The MacBricker Setup app: sleep block, smart block and settings"></figure>
+    <div class="grid stack">
       <div class="card">
         <span class="label">Sleep block &middot; Hard</span>
         <h3>The screen is covered.</h3>
@@ -175,6 +202,7 @@
         <p>During work hours Claude checks what you're on against your goals. Drift off and you get a warning, then a short lock.</p>
       </div>
     </div>
+    </div>
   </section>
 
   <section id="install">
@@ -187,6 +215,14 @@
     </ol>
     <p class="note"><b>Optional, for maximum security:</b> create a second admin account (e.g. "keyholder"), make it the exempt account and give its password to someone else. It's also your way out if anything goes wrong. Start in testing mode until you trust your schedule.</p>
   </section>
+
+  <section id="reviews">
+    <div class="rev-head">
+      <h2>Reviews</h2>
+      <button class="btn small" type="button" data-report="review" id="reviewHeadBtn">Leave a review</button>
+    </div>
+    <div class="grid" id="reviewList"></div>
+  </section>
 </main>
 
 <footer>
@@ -195,6 +231,7 @@
     <div class="report-btns">
       <button class="btn small" type="button" data-report="loophole">Report loophole</button>
       <button class="btn small" type="button" data-report="bug">Report bug</button>
+      <button class="btn small" type="button" data-report="idea">Suggest an improvement</button>
     </div>
   </div>
 </footer>
@@ -207,10 +244,22 @@
     </div>
     <h3 id="reportTitle">Report a loophole</h3>
     <p class="hint" id="reportHint">How did you get around a block? Step by step is most useful.</p>
-    <label>What happened
-      <textarea name="details" rows="6" required placeholder="1. During a block I...&#10;2. Then...&#10;3. The screen..."></textarea>
+    <div class="only-review">
+      <span class="field-label">Rating</span>
+      <div class="stars" id="stars" role="radiogroup" aria-label="Rating">
+        <button type="button" role="radio" aria-label="1 star" data-v="1">&#9733;</button><button type="button" role="radio" aria-label="2 stars" data-v="2">&#9733;</button><button type="button" role="radio" aria-label="3 stars" data-v="3">&#9733;</button><button type="button" role="radio" aria-label="4 stars" data-v="4">&#9733;</button><button type="button" role="radio" aria-label="5 stars" data-v="5">&#9733;</button>
+      </div>
+    </div>
+    <label><span id="detailsLabel">What happened</span>
+      <textarea name="details" rows="6" required></textarea>
     </label>
-    <div class="two">
+    <div class="only-review two">
+      <label><span>Name <span class="opt">(as shown)</span></span>
+        <input name="name" placeholder="e.g. Sam, student">
+      </label>
+      <label class="check"><input type="checkbox" name="publish" checked> OK to show on the website</label>
+    </div>
+    <div class="two only-report">
       <label>macOS version
         <input name="macos" placeholder="e.g. 15.2">
       </label>
@@ -257,16 +306,60 @@
   const statusEl = document.getElementById('reportStatus');
   const sendBtn = document.getElementById('reportSend');
   const copy = {
-    loophole: { kind: 'Loophole', title: 'Report a loophole', hint: 'How did you get around a block? Step by step is most useful. Reports are never published.' },
-    bug: { kind: 'Bug', title: 'Report a bug', hint: 'What went wrong, and what did you expect to happen?' }
+    loophole: { kind: 'Loophole', title: 'Report a loophole', hint: 'How did you get around a block? Step by step is most useful. Reports are never published.',
+                field: 'What happened', ph: '1. During a block I...\n2. Then...\n3. The screen...', send: 'Send report' },
+    bug: { kind: 'Bug', title: 'Report a bug', hint: 'What went wrong, and what did you expect to happen?',
+           field: 'What happened', ph: '1. I opened...\n2. Then...\n3. Expected... but got...', send: 'Send report' },
+    idea: { kind: 'Suggestion', title: 'Suggest an improvement', hint: 'What would make MacBricker better for you?',
+            field: 'Your idea', ph: 'It would be great if...', send: 'Send suggestion' },
+    review: { kind: 'Review', title: 'Leave a review', hint: 'How has MacBricker worked for you? Reviews are checked before they appear here.',
+              field: 'Your review', ph: 'What changed since you started using it?', send: 'Send review' }
   };
   let kind = 'loophole';
+  let rating = 0;
+
+  // Reviews shown on the page. Only real reviews from people who ticked "OK to show".
+  // Add one per line: { rating: 5, text: '...', name: '...' }
+  const REVIEWS = [];
+
+  const list = document.getElementById('reviewList');
+  if (REVIEWS.length) {
+    REVIEWS.forEach(r => {
+      const card = document.createElement('figure');
+      card.className = 'card review';
+      const stars = document.createElement('div');
+      stars.className = 'rating';
+      stars.setAttribute('aria-label', r.rating + ' out of 5');
+      stars.textContent = '★'.repeat(r.rating) + '☆'.repeat(5 - r.rating);
+      const q = document.createElement('blockquote');
+      q.textContent = r.text;
+      const c = document.createElement('cite');
+      c.textContent = r.name;
+      card.append(stars, q, c);
+      list.append(card);
+    });
+  } else {
+    document.getElementById('reviewHeadBtn').hidden = true;
+    list.innerHTML = '<div class="card review empty"><p class="muted">No reviews yet. Using MacBricker? Be the first.</p>' +
+      '<button class="btn small primary" type="button" data-report="review">Leave a review</button></div>';
+  }
+
+  const starBtns = [...document.querySelectorAll('#stars button')];
+  function setRating(v) {
+    rating = v;
+    starBtns.forEach(b => { const on = +b.dataset.v <= v; b.classList.toggle('on', on); b.setAttribute('aria-checked', +b.dataset.v === v); });
+  }
+  starBtns.forEach(b => b.addEventListener('click', () => setRating(+b.dataset.v)));
 
   document.querySelectorAll('[data-report]').forEach(b => b.addEventListener('click', () => {
     kind = b.dataset.report;
+    dlg.dataset.kind = kind;
     document.getElementById('reportKind').textContent = copy[kind].kind;
     document.getElementById('reportTitle').textContent = copy[kind].title;
     document.getElementById('reportHint').textContent = copy[kind].hint;
+    document.getElementById('detailsLabel').textContent = copy[kind].field;
+    form.details.placeholder = copy[kind].ph;
+    sendBtn.textContent = copy[kind].send;
     statusEl.textContent = '';
     sendBtn.disabled = false;
     dlg.showModal();
@@ -278,8 +371,22 @@
   form.addEventListener('submit', async e => {
     e.preventDefault();
     if (form._honey.value) return;
-    const subject = 'MacBricker ' + copy[kind].kind.toLowerCase() + ' report';
-    const fields = {
+    if (kind === 'review' && !rating) { statusEl.textContent = 'Pick a star rating.'; return; }
+    const subject = kind === 'review' ? 'MacBricker review (' + rating + '/5)'
+                  : kind === 'idea' ? 'MacBricker suggestion'
+                  : 'MacBricker ' + copy[kind].kind.toLowerCase() + ' report';
+    const fields = kind === 'review' ? {
+      Type: 'Review',
+      Rating: rating + ' / 5',
+      Review: form.details.value.trim(),
+      Name: form.name.value.trim() || 'not given',
+      'OK to publish': form.publish.checked ? 'Yes' : 'No',
+      'Reply to': form.email.value.trim() || 'not given'
+    } : kind === 'idea' ? {
+      Type: 'Suggestion',
+      Idea: form.details.value.trim(),
+      'Reply to': form.email.value.trim() || 'not given'
+    } : {
       Type: copy[kind].kind,
       Details: form.details.value.trim(),
       'macOS version': form.macos.value.trim() || 'not given',
@@ -300,7 +407,7 @@
       const data = await res.json().catch(() => ({}));
       if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || 'failed');
       statusEl.textContent = 'Sent. Thank you.';
-      form.reset(); form.version.value = '1.1';
+      form.reset(); form.version.value = '1.1'; setRating(0);
       setTimeout(() => dlg.close(), 1600);
     } catch (err) {
       sendBtn.disabled = false;
