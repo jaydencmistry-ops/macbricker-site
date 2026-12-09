@@ -313,7 +313,9 @@
   }
   tick(); setInterval(tick, 1000);
 
-  // Report loophole / bug. Sends through FormSubmit; falls back to the visitor's mail app.
+  // Reports, suggestions and reviews. Sent through Web3Forms to the address the key was made for;
+  // falls back to the visitor's mail app. The access key is meant to be public.
+  const WEB3FORMS_KEY = 'd04394fc-7dfe-4ef7-b98e-2dea3feb4460';
   const REPORT_TO = 'macbrickerofficial@gmail.com';
   const dlg = document.getElementById('reportDialog');
   const form = document.getElementById('reportForm');
@@ -409,24 +411,28 @@
     };
     const body = Object.entries(fields).map(([k, v]) => k + ': ' + v).join('\n\n');
     sendBtn.disabled = true;
-    statusEl.textContent = 'Sending...';
+    statusEl.textContent = 'Sending... this can take a few seconds.';
     try {
-      const payload = Object.assign({ _subject: subject, _template: 'table', _captcha: 'false' }, fields);
-      if (form.email.value.trim()) payload._replyto = form.email.value.trim();
-      const res = await fetch('https://formsubmit.co/ajax/' + REPORT_TO, {
+      if (!WEB3FORMS_KEY || WEB3FORMS_KEY.startsWith('PASTE')) throw new Error('no key');
+      const payload = Object.assign({ access_key: WEB3FORMS_KEY, subject: subject, from_name: 'MacBricker website' }, fields);
+      if (form.email.value.trim()) payload.replyto = form.email.value.trim();
+      // Give up after 30 s so a slow or unresponsive relay never leaves people stuck on "Sending...".
+      const res = await fetch('https://api.web3forms.com/submit', {
+        signal: AbortSignal.timeout(30000),
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify(payload)
       });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || 'failed');
+      if (!res.ok || data.success !== true) throw new Error(data.message || 'failed');
       statusEl.textContent = 'Sent. Thank you.';
       form.reset(); form.version.value = '1.1'; setRating(0);
       setTimeout(() => dlg.close(), 1600);
     } catch (err) {
       sendBtn.disabled = false;
       const link = 'mailto:' + REPORT_TO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-      statusEl.innerHTML = 'Couldn\'t send. <a href="' + link + '">Email it instead</a>.';
+      const why = err && err.name === 'TimeoutError' ? 'Taking too long to send.' : 'Couldn\'t send.';
+      statusEl.innerHTML = why + ' <a href="' + link + '">Email it instead</a>.';
     }
   });
 </script>
