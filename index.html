@@ -334,19 +334,29 @@
   let kind = 'loophole';
   let rating = 0;
 
-  // Reviews shown on the page. Only real reviews from people who ticked "OK to show".
-  // Add one per line: { rating: 5, text: '...', name: '...' }
-  const REVIEWS = [];
+  // Reviews: approved rows from the Google Sheet manager (see reviews-backend/Code.gs).
+  // Paste the Apps Script web app URL here. Empty = show the "no reviews yet" card.
+  const REVIEWS_URL = '';
 
   const list = document.getElementById('reviewList');
-  if (REVIEWS.length) {
-    REVIEWS.forEach(r => {
+  const headBtn = document.getElementById('reviewHeadBtn');
+  function showEmpty() {
+    headBtn.hidden = true;
+    list.innerHTML = '<div class="card review empty"><p class="muted">No reviews yet. Our early users are asleep, which is sort of the point.</p>' +
+      '<button class="btn small primary" type="button" data-report="review">Leave a review</button></div>';
+  }
+  function showReviews(reviews) {
+    if (!reviews.length) return showEmpty();
+    headBtn.hidden = false;
+    list.innerHTML = '';
+    reviews.forEach(r => {
+      const n = Math.max(1, Math.min(5, Math.round(Number(r.rating)) || 5));
       const card = document.createElement('figure');
       card.className = 'card review';
       const stars = document.createElement('div');
       stars.className = 'rating';
-      stars.setAttribute('aria-label', r.rating + ' out of 5');
-      stars.textContent = '★'.repeat(r.rating) + '☆'.repeat(5 - r.rating);
+      stars.setAttribute('aria-label', n + ' out of 5');
+      stars.textContent = '\u2605'.repeat(n) + '\u2606'.repeat(5 - n);
       const q = document.createElement('blockquote');
       q.textContent = r.text;
       const c = document.createElement('cite');
@@ -354,10 +364,13 @@
       card.append(stars, q, c);
       list.append(card);
     });
-  } else {
-    document.getElementById('reviewHeadBtn').hidden = true;
-    list.innerHTML = '<div class="card review empty"><p class="muted">No reviews yet. Our early users are asleep, which is sort of the point.</p>' +
-      '<button class="btn small primary" type="button" data-report="review">Leave a review</button></div>';
+  }
+  showEmpty();
+  if (REVIEWS_URL) {
+    fetch(REVIEWS_URL, { signal: AbortSignal.timeout(15000) })
+      .then(r => r.json())
+      .then(d => showReviews(Array.isArray(d.reviews) ? d.reviews : []))
+      .catch(() => {}); // leave the empty card if the Sheet can't be reached
   }
 
   const starBtns = [...document.querySelectorAll('#stars button')];
@@ -367,7 +380,9 @@
   }
   starBtns.forEach(b => b.addEventListener('click', () => setRating(+b.dataset.v)));
 
-  document.querySelectorAll('[data-report]').forEach(b => b.addEventListener('click', () => {
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-report]');
+    if (!b) return;
     kind = b.dataset.report;
     dlg.dataset.kind = kind;
     document.getElementById('reportKind').textContent = copy[kind].kind;
@@ -380,7 +395,7 @@
     sendBtn.disabled = false;
     dlg.showModal();
     form.details.focus();
-  }));
+  });
   dlg.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => dlg.close()));
   dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 
@@ -413,6 +428,25 @@
     sendBtn.disabled = true;
     statusEl.textContent = 'Sending... this can take a few seconds.';
     try {
+      if (kind === 'review' && REVIEWS_URL) {
+        // Store in the Sheet (needed for it to appear) and email a copy; the email is best effort.
+        const toSheet = fetch(REVIEWS_URL, {
+          signal: AbortSignal.timeout(30000),
+          method: 'POST',
+          body: JSON.stringify({ rating: rating, review: form.details.value.trim(), name: form.name.value.trim(),
+                                 email: form.email.value.trim(), publish: form.publish.checked })
+        }).then(r => r.json());
+        fetch('https://api.web3forms.com/submit', {
+          method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(Object.assign({ access_key: WEB3FORMS_KEY, subject: subject, from_name: 'MacBricker website' }, fields))
+        }).catch(() => {});
+        const saved = await toSheet;
+        if (saved.success !== true) throw new Error(saved.message || 'failed');
+        statusEl.textContent = form.publish.checked ? 'Thanks! It will appear once approved.' : 'Thanks for the review!';
+        form.reset(); form.version.value = '1.1'; setRating(0);
+        setTimeout(() => dlg.close(), 2200);
+        return;
+      }
       if (!WEB3FORMS_KEY || WEB3FORMS_KEY.startsWith('PASTE')) throw new Error('no key');
       const payload = Object.assign({ access_key: WEB3FORMS_KEY, subject: subject, from_name: 'MacBricker website' }, fields);
       if (form.email.value.trim()) payload.replyto = form.email.value.trim();
