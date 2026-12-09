@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MacBricker: a Mac blocker you can't just quit</title>
-<meta name="description" content="MacBricker covers every display on your Mac during the hours you choose. Killing it doesn't help. Optional smart block uses Claude to keep you on task.">
+<meta name="description" content="MacBricker covers every display on your Mac during the hours you choose. Quitting it doesn't help. Optional smart block uses Claude to keep you on task.">
 <link rel="icon" type="image/png" href="img/icon.png">
 <meta property="og:title" content="MacBricker">
 <meta property="og:description" content="Covers your screen during set hours. Quitting it doesn't help.">
@@ -12,7 +12,6 @@
 <style>
   :root {
     --bg: #0a0a0a;
-    --ink: #0f0f0f;
     --card: rgba(255,255,255,0.035);
     --line: rgba(255,255,255,0.07);
     --w95: rgba(255,255,255,0.95);
@@ -26,188 +25,87 @@
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
-  body {
-    background: var(--bg);
-    color: var(--w88);
-    font: 16px/1.55 var(--font);
-    -webkit-font-smoothing: antialiased;
-  }
+  body { background: var(--bg); color: var(--w88); font: 16px/1.55 var(--font); -webkit-font-smoothing: antialiased; }
   a { color: inherit; }
   .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
 
-  /* nav */
-  nav {
-    position: sticky; top: 0; z-index: 10;
-    background: rgba(10,10,10,0.8);
-    backdrop-filter: saturate(150%) blur(16px);
-    -webkit-backdrop-filter: saturate(150%) blur(16px);
-    border-bottom: 1px solid var(--line);
-  }
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(10,10,10,0.8);
+        backdrop-filter: saturate(150%) blur(16px); -webkit-backdrop-filter: saturate(150%) blur(16px);
+        border-bottom: 1px solid var(--line); }
   nav .wrap { display: flex; align-items: center; height: 60px; gap: 28px; }
   .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; color: var(--w95); }
   .brand img { width: 28px; height: 28px; border-radius: 7px; }
-  nav .links { display: flex; gap: 24px; margin-left: auto; font-size: 14px; }
+  nav .links { display: flex; align-items: center; gap: 24px; margin-left: auto; font-size: 14px; }
   nav .links a { text-decoration: none; color: var(--w50); }
   nav .links a:hover { color: var(--w95); }
 
-  /* buttons: same pills as the setup app */
-  .btn {
-    display: inline-flex; align-items: center; gap: 8px;
-    padding: 11px 22px; border-radius: 999px;
-    font-size: 15px; font-weight: 500; text-decoration: none;
-    background: rgba(255,255,255,0.08); color: var(--w95);
-    border: 1px solid var(--line);
-    transition: background .15s;
-  }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 22px; border-radius: 999px;
+         font: 500 15px var(--font); text-decoration: none; cursor: pointer;
+         background: rgba(255,255,255,0.08); color: var(--w95); border: 1px solid var(--line); transition: background .15s; }
   .btn:hover { background: rgba(255,255,255,0.13); }
   .btn.primary { background: #eeeeee; color: #0a0a0a; border-color: transparent; }
-  .btn.primary:hover { background: #ffffff; }
+  .btn.primary:hover { background: #fff; }
+  nav .links a.btn.primary { color: #0a0a0a; }
   .btn.small { padding: 7px 16px; font-size: 13px; }
 
-  /* type */
-  .label {
-    font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase;
-    color: var(--w40);
-  }
-  h1 { font-size: clamp(40px, 6vw, 68px); line-height: 1.04; font-weight: 600; letter-spacing: -0.03em; color: var(--w95); }
-  h2 { font-size: clamp(30px, 4vw, 42px); line-height: 1.1; font-weight: 600; letter-spacing: -0.02em; color: var(--w95); margin: 12px 0 14px; }
-  h3 { font-size: 18px; font-weight: 600; color: var(--w95); margin-bottom: 6px; }
-  .lede { font-size: 19px; color: var(--w50); max-width: 620px; }
-  p.muted, .muted { color: var(--w50); }
-  section { padding: 110px 0 0; }
+  .label { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--w40); }
+  h1 { font-size: clamp(38px, 5vw, 58px); line-height: 1.05; font-weight: 600; letter-spacing: -0.03em; color: var(--w95); }
+  h2 { font-size: clamp(26px, 3vw, 34px); line-height: 1.15; font-weight: 600; letter-spacing: -0.02em; color: var(--w95); margin-bottom: 24px; }
+  h3 { font-size: 17px; font-weight: 600; color: var(--w95); margin-bottom: 6px; }
+  .lede { font-size: 18px; color: var(--w50); }
+  section { padding: 88px 0 0; }
 
-  /* hero */
-  .hero { padding: 90px 0 0; text-align: center; }
-  .hero .icon { width: 96px; height: 96px; border-radius: 22px; margin-bottom: 28px; box-shadow: 0 0 0 1px var(--line), 0 20px 60px rgba(0,0,0,0.6); }
-  .hero .lede { margin: 20px auto 32px; }
-  .hero .ctas { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-  .hero .fine { margin-top: 14px; font-size: 13px; color: var(--w30); }
-
-  /* block screen replica */
-  .screen {
-    margin: 64px auto 0; max-width: 980px;
-    aspect-ratio: 16 / 10;
-    background: #0a0a0a;
-    border-radius: 14px;
-    border: 1px solid rgba(255,255,255,0.09);
-    box-shadow: 0 40px 120px rgba(0,0,0,0.8), 0 0 0 10px #161616, 0 0 0 11px rgba(255,255,255,0.06);
-    position: relative; overflow: hidden;
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
-  }
-  .screen .title { font-size: clamp(14px, 2.2vw, 24px); font-weight: 300; color: var(--w88); }
-  .screen .count {
-    font-size: clamp(56px, 11vw, 128px); font-weight: 100; color: #fff;
-    font-variant-numeric: tabular-nums; letter-spacing: -0.01em; line-height: 1.15;
-  }
-  .screen .bar { width: 44%; height: 2px; background: rgba(255,255,255,0.1); margin: 18px 0 20px; border-radius: 2px; overflow: hidden; }
+  /* hero: copy left, live block screen right */
+  .hero { padding: 64px 0 0; display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: center; }
+  .hero .lede { margin: 18px 0 28px; max-width: 460px; }
+  .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+  .fine { margin-top: 14px; font-size: 13px; color: var(--w30); }
+  .screen { aspect-ratio: 16 / 10; background: #0a0a0a; border-radius: 12px; border: 1px solid rgba(255,255,255,0.09);
+            box-shadow: 0 30px 90px rgba(0,0,0,0.8), 0 0 0 8px #161616, 0 0 0 9px rgba(255,255,255,0.06);
+            position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .screen .title { font-size: clamp(12px, 1.4vw, 17px); font-weight: 300; color: var(--w88); }
+  .screen .count { font-size: clamp(44px, 6.6vw, 80px); font-weight: 100; color: #fff; font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .screen .bar { width: 46%; height: 2px; background: rgba(255,255,255,0.1); margin: 12px 0 14px; border-radius: 2px; overflow: hidden; }
   .screen .bar i { display: block; height: 100%; background: rgba(255,255,255,0.55); width: 0; }
-  .screen .unlock { font-size: clamp(11px, 1.4vw, 15px); color: var(--w70); }
-  .screen .clock { position: absolute; bottom: 4.5%; font-size: clamp(10px, 1.1vw, 12px); color: var(--w40); font-variant-numeric: tabular-nums; }
+  .screen .unlock { font-size: clamp(10px, 1vw, 13px); color: var(--w70); }
+  .screen .clock { position: absolute; bottom: 5%; font-size: 11px; color: var(--w40); font-variant-numeric: tabular-nums; }
 
-  /* cards */
-  .grid { display: grid; gap: 16px; }
-  .g3 { grid-template-columns: repeat(3, 1fr); }
-  .g2 { grid-template-columns: repeat(2, 1fr); }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
-  .card .label { margin-bottom: 14px; display: block; }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(3, 1fr); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
+  .card .label { display: block; margin-bottom: 12px; }
   .card p { color: var(--w50); font-size: 15px; }
-  .days { display: flex; gap: 6px; margin-top: 18px; }
-  .days span {
-    width: 30px; height: 30px; border-radius: 50%; background: #e8e8e8; color: #111;
-    display: grid; place-items: center; font-size: 12px; font-weight: 600;
-  }
-  .times { display: flex; align-items: center; gap: 8px; margin-top: 18px; font-variant-numeric: tabular-nums; }
-  .times b { font-weight: 400; background: rgba(255,255,255,0.06); border: 1px solid var(--line); border-radius: 7px; padding: 4px 9px; color: var(--w88); }
-  .times span { color: var(--w40); }
-  .pill {
-    display: inline-flex; align-items: center; gap: 8px; margin-top: 18px;
-    background: rgba(255,255,255,0.06); border-radius: 999px; padding: 6px 14px;
-    font-size: 13px; color: var(--w88); font-variant-numeric: tabular-nums;
-  }
-  .pill i { width: 7px; height: 7px; border-radius: 50%; background: #e8e8e8; }
 
-  /* escalation */
-  .ladder { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 40px; }
-  .ladder .card { position: relative; }
-  .ladder .num { font-size: 44px; font-weight: 100; color: #fff; font-variant-numeric: tabular-nums; line-height: 1; margin-bottom: 18px; display: block; }
-  .ladder .num small { font-size: 16px; font-weight: 400; color: var(--w40); margin-left: 4px; }
-
-  table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
-  .table-card { padding: 0; overflow: hidden; margin-top: 16px; }
-  th, td { text-align: left; padding: 14px 24px; border-bottom: 1px solid var(--line); vertical-align: top; }
-  th { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--w40); }
-  td:first-child { color: var(--w88); width: 44%; }
-  td:last-child { color: var(--w50); }
-  tr:last-child td { border-bottom: 0; }
-  code { font: 13px ui-monospace, "SF Mono", Menlo, monospace; background: rgba(255,255,255,0.06); padding: 2px 6px; border-radius: 5px; color: var(--w88); }
-
-  /* smart block steps */
-  .steps { list-style: none; counter-reset: s; display: grid; gap: 0; }
-  .steps li { counter-increment: s; display: grid; grid-template-columns: 44px 1fr; gap: 4px 16px; padding: 22px 0; border-bottom: 1px solid var(--line); }
-  .steps li:last-child { border-bottom: 0; }
-  .steps li::before {
-    content: counter(s); grid-row: span 2;
-    width: 30px; height: 30px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.18);
-    display: grid; place-items: center; font-size: 13px; font-weight: 600; color: var(--w88);
-  }
-  .steps b { color: var(--w95); font-weight: 600; }
-  .steps p { color: var(--w50); font-size: 15px; }
-
-  .warn-panel {
-    background: #141414; border: 1px solid rgba(255,255,255,0.1); border-radius: 14px;
-    padding: 20px 22px; box-shadow: 0 30px 80px rgba(0,0,0,0.6);
-  }
-  .warn-panel .count { font-size: 46px; font-weight: 100; color: #fff; font-variant-numeric: tabular-nums; line-height: 1.1; margin: 6px 0 12px; }
-  .warn-panel .box { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; font-size: 13px; color: var(--w30); margin-bottom: 12px; }
-  .warn-panel .row { display: flex; gap: 8px; }
-
-  .shot { margin-top: 40px; border-radius: 14px; overflow: hidden; border: 1px solid rgba(255,255,255,0.09); box-shadow: 0 40px 120px rgba(0,0,0,0.7); }
-  .shot img { display: block; width: 100%; height: auto; }
-
-  /* install */
-  .install { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; margin-top: 40px; align-items: start; }
-  .install .steps li { padding: 18px 0; }
-  .note { font-size: 14px; color: var(--w50); }
-  .note + .note { margin-top: 14px; }
+  /* install: four compact steps */
+  .steps { list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .steps li { counter-increment: s; }
+  .steps li::before { content: counter(s); display: grid; place-items: center; width: 28px; height: 28px; margin-bottom: 14px;
+                      border-radius: 50%; border: 1px solid rgba(255,255,255,0.18); font-size: 13px; font-weight: 600; color: var(--w88); }
+  .steps b { display: block; color: var(--w95); font-weight: 600; margin-bottom: 4px; }
+  .steps p { color: var(--w50); font-size: 14px; }
+  .note { margin-top: 16px; font-size: 14px; color: var(--w50); }
   .note b { color: var(--w88); font-weight: 600; }
-  .specs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
-  .specs span { font-size: 12.5px; color: var(--w70); border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; }
 
-  /* final cta */
-  .final { text-align: center; padding: 140px 0 120px; }
-  .final .lede { margin: 0 auto 30px; }
-  footer { border-top: 1px solid var(--line); padding: 28px 0 40px; font-size: 13px; color: var(--w30); }
-  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-
-  /* report */
-  .report { padding: 0 0 80px; }
-  .report-card { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
-  .report-card .label { display: block; margin-bottom: 10px; }
+  /* footer with report buttons */
+  footer { margin-top: 88px; border-top: 1px solid var(--line); padding: 32px 0 40px; }
+  footer .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  footer .meta { font-size: 13px; color: var(--w30); }
+  footer .meta a { color: var(--w50); text-decoration: none; }
+  footer .meta a:hover { color: var(--w95); }
   .report-btns { display: flex; gap: 10px; flex-wrap: wrap; }
-  button.btn { font-family: inherit; cursor: pointer; }
-  footer a { color: var(--w50); text-decoration: none; }
-  footer a:hover { color: var(--w95); }
 
-  dialog {
-    margin: auto; width: min(520px, calc(100% - 32px)); padding: 0;
-    background: #141414; color: var(--w88);
-    border: 1px solid rgba(255,255,255,0.1); border-radius: 14px;
-    box-shadow: 0 40px 120px rgba(0,0,0,0.8);
-  }
+  dialog { margin: auto; width: min(520px, calc(100% - 32px)); padding: 0; background: #141414; color: var(--w88);
+           border: 1px solid rgba(255,255,255,0.1); border-radius: 14px; box-shadow: 0 40px 120px rgba(0,0,0,0.8); }
   dialog::backdrop { background: rgba(0,0,0,0.6); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
   dialog form { padding: 24px; display: grid; gap: 14px; }
   .dlg-head { display: flex; justify-content: space-between; align-items: center; }
   .close { background: none; border: 0; color: var(--w40); font-size: 24px; line-height: 1; cursor: pointer; }
   .close:hover { color: var(--w95); }
   dialog h3 { margin: 0; }
-  dialog p.muted { font-size: 14px; margin-top: -8px; }
+  dialog .hint { font-size: 14px; margin-top: -8px; color: var(--w50); }
   dialog label { display: grid; gap: 6px; font-size: 13px; color: var(--w70); }
   dialog .opt { color: var(--w30); }
-  dialog input, dialog textarea {
-    font: 14px var(--font); color: var(--w95);
-    background: rgba(255,255,255,0.04); border: 1px solid var(--line); border-radius: 8px;
-    padding: 10px 12px; resize: vertical; outline: none;
-  }
+  dialog input, dialog textarea { font: 14px var(--font); color: var(--w95); background: rgba(255,255,255,0.04);
+           border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; resize: vertical; outline: none; }
   dialog input:focus, dialog textarea:focus { border-color: rgba(255,255,255,0.3); }
   dialog ::placeholder { color: var(--w30); }
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
@@ -217,11 +115,12 @@
   .dlg-foot .status a { color: var(--w88); }
 
   @media (max-width: 860px) {
-    .g3, .ladder, .install, .g2 { grid-template-columns: 1fr; }
+    .hero, .grid { grid-template-columns: 1fr; }
+    .steps { grid-template-columns: 1fr 1fr; }
     nav .links a:not(.btn) { display: none; }
-    section { padding-top: 80px; }
-    th, td { padding: 12px 16px; }
+    section { padding-top: 64px; }
   }
+  @media (max-width: 520px) { .steps { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -231,25 +130,23 @@
     <a class="brand" href="#top"><img src="img/icon.png" alt="">MacBricker</a>
     <div class="links">
       <a href="#what">What it does</a>
-      <a href="#special">Why it's different</a>
-      <a href="#smart">Smart block</a>
       <a href="#install">Install</a>
       <a class="btn small primary" href="downloads/MacBricker-1.1.dmg" download>Download</a>
     </div>
   </div>
 </nav>
 
-<header class="hero" id="top">
-  <div class="wrap">
-    <img class="icon" src="img/icon.png" alt="MacBricker icon">
-    <h1>Covers your screen<br>during set hours.</h1>
-    <p class="lede">MacBricker is a screen-time blocker for macOS that you can't simply quit. When it's time to switch off, every display goes dark until the block ends.</p>
-    <div class="ctas">
-      <a class="btn primary" href="downloads/MacBricker-1.1.dmg" download>Download for Mac</a>
-      <a class="btn" href="#install">How to install</a>
+<main class="wrap">
+  <header class="hero" id="top">
+    <div>
+      <h1>Covers your screen during set hours.</h1>
+      <p class="lede">A screen-time blocker for macOS that you can't simply quit. When it's time to switch off, every display goes dark until the block ends.</p>
+      <div class="ctas">
+        <a class="btn primary" href="downloads/MacBricker-1.1.dmg" download>Download for Mac</a>
+        <a class="btn" href="#install">How to install</a>
+      </div>
+      <p class="fine">Free &middot; Version 1.1 &middot; macOS 14+ &middot; Apple Silicon and Intel</p>
     </div>
-    <p class="fine">Version 1.1 &middot; 1.9 MB &middot; macOS 14 or later &middot; Apple Silicon and Intel</p>
-
     <div class="screen" aria-label="The MacBricker block screen">
       <div class="title">Time to switch off</div>
       <div class="count" id="count">1:23:20</div>
@@ -257,151 +154,50 @@
       <div class="unlock" id="unlock">Unlocks at 07:00</div>
       <div class="clock" id="clock"></div>
     </div>
-  </div>
-</header>
+  </header>
 
-<section id="what">
-  <div class="wrap">
-    <span class="label">What it does</span>
-    <h2>Two kinds of block. One way out.</h2>
-    <p class="lede">Set the hours your Mac is off limits. Optionally, let Claude keep an eye on the hours in between.</p>
-
-    <div class="grid g3" style="margin-top:40px">
+  <section id="what">
+    <h2>Pick your hours once. MacBricker holds you to them.</h2>
+    <div class="grid">
       <div class="card">
         <span class="label">Sleep block &middot; Hard</span>
         <h3>The screen is covered.</h3>
-        <p>No warnings, no explanations. A full-screen countdown covers every display, the Dock and menu bar disappear, and Cmd+Tab and Force Quit stop working.</p>
-        <div class="times"><b>23:00</b><span>to</span><b>07:00</b></div>
-        <div class="days"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div>
+        <p>A full-screen countdown covers every display during the hours you set. No warnings, no snooze.</p>
+      </div>
+      <div class="card">
+        <span class="label">Can't be quit</span>
+        <h3>Closing it doesn't help.</h3>
+        <p>It comes straight back, and changes only happen with an admin password during a window you chose in advance.</p>
       </div>
       <div class="card">
         <span class="label">Smart block &middot; Claude</span>
-        <h3>Stays on task with you.</h3>
-        <p>During the smart hours you choose, Claude checks the app, window title and website you're on about once a minute, against goals you write yourself. Drift off and you get a warning, then a short cooldown lock.</p>
-        <div class="pill"><i></i>Locks in 4:32</div>
-      </div>
-      <div class="card">
-        <span class="label">Change window</span>
-        <h3>Decide once, in the morning.</h3>
-        <p>Settings can only be saved, and MacBricker only uninstalled, during a window you pick, like 06:00 to 07:00. At midnight, the decision is already made.</p>
-        <div class="times"><b>06:00</b><span>to</span><b>07:00</b></div>
+        <h3>Optional nudge to stay on task.</h3>
+        <p>During work hours Claude checks what you're on against your goals. Drift off and you get a warning, then a short lock.</p>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="special">
+  <section id="install">
+    <h2>Install in a few minutes.</h2>
+    <ol class="steps">
+      <li><b>Download</b><p>Open the DMG and drag MacBricker Setup into Applications.</p></li>
+      <li><b>Open it</b><p>If macOS can't verify it, go to System Settings &rsaquo; Privacy &amp; Security and click Open Anyway.</p></li>
+      <li><b>Set your hours</b><p>Add a sleep block, pick the days and a change window. Preview shows the block screen.</p></li>
+      <li><b>Install</b><p>Enter an admin password. Then make your everyday account a Standard user.</p></li>
+    </ol>
+    <p class="note"><b>Before you install:</b> create a second admin account (e.g. "keyholder") as your way out, and start in testing mode until you trust your schedule.</p>
+  </section>
+</main>
+
+<footer>
   <div class="wrap">
-    <span class="label">Why it's different</span>
-    <h2>Quitting it doesn't help.</h2>
-    <p class="lede">Most blockers lose the moment you open Activity Monitor. MacBricker doesn't. Close it and it comes back. Keep trying and you get logged out. Getting rid of it takes an admin password, during a window you chose in advance.</p>
-
-    <div class="grid g3" style="margin-top:40px">
-      <div class="card">
-        <span class="label">No off switch</span>
-        <p>Force Quit, the Dock, Cmd+Tab and the menu bar are all out of reach while a block is on.</p>
-      </div>
-      <div class="card">
-        <span class="label">Fails closed</span>
-        <p>If something breaks, you get a block, not a free night. The exempt account is always your way back in.</p>
-      </div>
-      <div class="card">
-        <span class="label">Every display</span>
-        <p>Built-in screen and external monitors are all covered, and blocks follow local time when you travel.</p>
-      </div>
+    <span class="meta">MacBricker 1.1 &middot; <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a> &middot; Not affiliated with Apple or Anthropic.</span>
+    <div class="report-btns">
+      <button class="btn small" type="button" data-report="loophole">Report loophole</button>
+      <button class="btn small" type="button" data-report="bug">Report bug</button>
     </div>
   </div>
-</section>
-
-<section id="smart">
-  <div class="wrap">
-    <span class="label">Smart block &middot; Claude</span>
-    <h2>A nudge, then a lock.</h2>
-    <p class="lede">Optional. Bring your own Anthropic API key (usually about $1 to $3 a month). The hard sleep block never depends on it: Claude can add restrictions, never lift a hard block on its own.</p>
-
-    <div class="grid g2" style="margin-top:40px; align-items:start">
-      <ol class="steps">
-        <li><b>It looks at what you're on.</b><p>Front app, window title and, in Safari and Chrome-style browsers, the tab URL. No screenshots. Common work apps like Xcode, VS Code, Terminal and Obsidian are skipped without asking Claude.</p></li>
-        <li><b>Claude Haiku judges it against your goals.</b><p>Productive, unproductive or unsure. Checks land at random 40 to 80 second gaps, so they can't be timed.</p></li>
-        <li><b>Three strikes opens a warning.</b><p>Three unproductive checks within 10 minutes starts a 5:00 countdown. Get back to work and it pauses; drift again and it picks up where it left off.</p></li>
-        <li><b>At zero, a 10-minute cooldown lock.</b><p>The normal block screen, for ten minutes.</p></li>
-        <li><b>Or explain yourself.</b><p>Claude Sonnet reads your explanation and can grant a time-limited exception scoped to that task. Three explanations a day.</p></li>
-      </ol>
-      <div>
-        <div class="warn-panel">
-          <span class="label">Off task</span>
-          <div class="count">4:32</div>
-          <div class="box">Explain what you're doing&hellip;</div>
-          <div class="row"><span class="btn small">Dismiss</span><span class="btn small primary">Send</span></div>
-        </div>
-        <div class="grid" style="margin-top:16px">
-          <div class="card">
-            <span class="label">Schedule free time</span>
-            <p>Type "I'm on a flight, free me 7pm to 9pm tomorrow". Claude works out the times and judges the reason. Booked at least an hour ahead, at most 12 hours. Pauses smart block only.</p>
-          </div>
-          <div class="card">
-            <span class="label">Lift one sleep block &middot; Opus</span>
-            <p>For a genuinely exceptional night, like an overnight competition. Claude Opus refuses by default, it needs the admin password, and there are at most 7 in any 30 days.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="shot"><img src="img/setup-preview.png" width="1880" height="1208" alt="The MacBricker Setup app, with sleep block, smart block and settings"></div>
-  </div>
-</section>
-
-<section id="install">
-  <div class="wrap">
-    <span class="label">Install</span>
-    <h2>Five minutes to set up.</h2>
-    <p class="lede">MacBricker is deliberately hard to get around, so read the right-hand side before you install.</p>
-
-    <div class="install">
-      <div class="card">
-        <ol class="steps">
-          <li><b>Download and open the DMG.</b><p>Drag <b>MacBricker Setup</b> onto the Applications folder.</p></li>
-          <li><b>Open it from Applications.</b><p>macOS says it can't verify the app, because it isn't from the App Store or a paid Apple developer account. Click <b>Done</b>, then go to System Settings &rsaquo; Privacy &amp; Security, scroll down and click <b>Open Anyway</b>. You only do this once.</p></li>
-          <li><b>Choose your hours.</b><p>Add a sleep block, tap the days it applies to, and pick a change window. <b>Preview</b> shows the block screen for 8 seconds.</p></li>
-          <li><b>Click Install.</b><p>It asks for an admin password once.</p></li>
-          <li><b>Lock it in.</b><p>Make your everyday account a <b>Standard</b> user and give the exempt account's password to someone else.</p></li>
-        </ol>
-      </div>
-      <div class="card">
-        <span class="label">Before you install</span>
-        <p class="note"><b>Create a second admin account first</b> (System Settings &rsaquo; Users &amp; Groups), for example "keyholder", and set it as the exempt account in Setup. It's your way out if anything goes wrong: restart and log into it during a block.</p>
-        <p class="note"><b>Start in testing mode.</b> It adds an escape shortcut, <code>^&#8997;&#8984;B</code>, that pauses a block for 30 minutes while you get the schedule right. Turn it off once you trust it.</p>
-        <p class="note"><b>Smart block is optional.</b> Leave the API key blank to use only the hard block. Click "How to get one" next to the key box for the steps.</p>
-        <p class="note"><b>To uninstall,</b> open MacBricker Setup during the change window, or from the exempt account at any time, and click Uninstall.</p>
-        <div class="specs"><span>macOS 14+</span><span>Apple Silicon &amp; Intel</span><span>1.9 MB</span><span>Not notarised</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="final">
-  <div class="wrap">
-    <h2>Time to switch off.</h2>
-    <p class="lede">Pick your hours once. MacBricker holds you to them.</p>
-    <a class="btn primary" href="downloads/MacBricker-1.1.dmg" download>Download for Mac</a>
-  </div>
-</section>
-
-<section class="report" id="report">
-  <div class="wrap">
-    <div class="card report-card">
-      <div>
-        <span class="label">Help make it harder to beat</span>
-        <h3>Found a way around it, or something broken?</h3>
-        <p>Tell us. Loophole reports go straight to the developer and aren't published.</p>
-      </div>
-      <div class="report-btns">
-        <button class="btn" type="button" data-report="loophole">Report loophole</button>
-        <button class="btn" type="button" data-report="bug">Report bug</button>
-      </div>
-    </div>
-  </div>
-</section>
+</footer>
 
 <dialog id="reportDialog" aria-labelledby="reportTitle">
   <form id="reportForm">
@@ -410,8 +206,7 @@
       <button type="button" class="close" aria-label="Close" data-close>&times;</button>
     </div>
     <h3 id="reportTitle">Report a loophole</h3>
-    <p class="muted" id="reportHint">How did you get around a block? Step by step is most useful.</p>
-
+    <p class="hint" id="reportHint">How did you get around a block? Step by step is most useful.</p>
     <label>What happened
       <textarea name="details" rows="6" required placeholder="1. During a block I...&#10;2. Then...&#10;3. The screen..."></textarea>
     </label>
@@ -427,7 +222,6 @@
       <input name="email" type="email" placeholder="you@example.com" autocomplete="email">
     </label>
     <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-
     <div class="dlg-foot">
       <span class="status" id="reportStatus" role="status"></span>
       <button type="button" class="btn small" data-close>Cancel</button>
@@ -436,16 +230,9 @@
   </form>
 </dialog>
 
-<footer>
-  <div class="wrap">
-    <span>MacBricker 1.1 &middot; <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a></span>
-    <span>Not affiliated with Apple or Anthropic.</span>
-  </div>
-</footer>
-
 <script>
   // Live replica of the block screen: counts down a 2 h 13 m block, then starts again.
-  const total = 8000, start = 5000; // seconds in the block, seconds left at page load
+  const total = 8000, start = 5000;
   const t0 = Date.now();
   const pad = n => String(n).padStart(2, '0');
   const fmtTime = d => pad(d.getHours()) + ':' + pad(d.getMinutes());
@@ -463,15 +250,15 @@
   }
   tick(); setInterval(tick, 1000);
 
-  // Report loophole / bug. Sends through FormSubmit to the address below; falls back to the visitor's mail app.
+  // Report loophole / bug. Sends through FormSubmit; falls back to the visitor's mail app.
   const REPORT_TO = 'macbrickerofficial@gmail.com';
   const dlg = document.getElementById('reportDialog');
   const form = document.getElementById('reportForm');
   const statusEl = document.getElementById('reportStatus');
   const sendBtn = document.getElementById('reportSend');
   const copy = {
-    loophole: { kind: 'Loophole', title: 'Report a loophole', hint: 'How did you get around a block? Step by step is most useful.' },
-    bug: { kind: 'Bug', title: 'Report a bug', hint: "What went wrong, and what did you expect to happen?" }
+    loophole: { kind: 'Loophole', title: 'Report a loophole', hint: 'How did you get around a block? Step by step is most useful. Reports are never published.' },
+    bug: { kind: 'Bug', title: 'Report a bug', hint: 'What went wrong, and what did you expect to happen?' }
   };
   let kind = 'loophole';
 
@@ -488,13 +275,9 @@
   dlg.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => dlg.close()));
   dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 
-  function mailtoLink(subject, body) {
-    return 'mailto:' + REPORT_TO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-  }
-
   form.addEventListener('submit', async e => {
     e.preventDefault();
-    if (form._honey.value) return; // bot
+    if (form._honey.value) return;
     const subject = 'MacBricker ' + copy[kind].kind.toLowerCase() + ' report';
     const fields = {
       Type: copy[kind].kind,
@@ -521,7 +304,8 @@
       setTimeout(() => dlg.close(), 1600);
     } catch (err) {
       sendBtn.disabled = false;
-      statusEl.innerHTML = 'Couldn\'t send. <a href="' + mailtoLink(subject, body) + '">Email it instead</a>.';
+      const link = 'mailto:' + REPORT_TO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      statusEl.innerHTML = 'Couldn\'t send. <a href="' + link + '">Email it instead</a>.';
     }
   });
 </script>
