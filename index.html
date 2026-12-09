@@ -90,6 +90,8 @@
                       border-radius: 50%; border: 1px solid rgba(255,255,255,0.18); font-size: 13px; font-weight: 600; color: var(--w88); }
   .steps b { display: block; color: var(--w95); font-weight: 600; margin-bottom: 4px; }
   .steps p { color: var(--w50); font-size: 14px; }
+  .card p.quip { margin-top: 10px; font-size: 13.5px; font-style: italic; color: var(--w40); }
+  .steps-quip { margin-top: 18px; font-size: 14px; font-style: italic; color: var(--w40); }
   .note { margin-top: 16px; font-size: 14px; color: var(--w50); }
   .note b { color: var(--w88); font-weight: 600; }
 
@@ -195,11 +197,13 @@
         <span class="label">Unquittable</span>
         <h3>Closing it doesn't help.</h3>
         <p>It comes straight back, and changes only happen with an admin password during a window you chose in advance.</p>
+        <p class="quip">You will try Force Quit. We know. Everyone tries Force Quit.</p>
       </div>
       <div class="card">
         <span class="label">Optional &middot; Claude</span>
         <h3>Smart Block</h3>
         <p>During work hours Claude checks what you're on against your goals. Drift off and you get a warning, then a short lock.</p>
+        <p class="quip">Claude has seen your YouTube history. Claude is not angry, just disappointed.</p>
       </div>
     </div>
     </div>
@@ -213,6 +217,7 @@
       <li><b>Set your hours</b><p>Add a sleep block, pick the days and a change window. Preview shows the block screen.</p></li>
       <li><b>Install</b><p>Enter an admin password. Then make your everyday account a Standard user.</p></li>
     </ol>
+    <p class="quip steps-quip">Step 5: regret nothing. Step 6: try to uninstall it at 1am. See step 5.</p>
     <p class="note"><b>Optional, for maximum security:</b> create a second admin account (e.g. "keyholder"), make it the exempt account and give its password to someone else. It's also your way out if anything goes wrong. Start in testing mode until you trust your schedule.</p>
   </section>
 
@@ -340,7 +345,7 @@
     });
   } else {
     document.getElementById('reviewHeadBtn').hidden = true;
-    list.innerHTML = '<div class="card review empty"><p class="muted">No reviews yet. Using MacBricker? Be the first.</p>' +
+    list.innerHTML = '<div class="card review empty"><p class="muted">No reviews yet. Our early users are asleep, which is sort of the point.</p>' +
       '<button class="btn small primary" type="button" data-report="review">Leave a review</button></div>';
   }
 
