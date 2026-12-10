@@ -1,16 +1,23 @@
-/* Shared style for privacy.html and terms.html, matching the main site. */
+/* Shared style for privacy.html and terms.html, matching the main site (Paper, Ember in dark mode). */
 :root {
-  --bg: #0a0a0a; --line: rgba(255,255,255,0.07);
-  --w95: rgba(255,255,255,0.95); --w88: rgba(255,255,255,0.88); --w70: rgba(255,255,255,0.70);
-  --w50: rgba(255,255,255,0.50); --w40: rgba(255,255,255,0.40); --w30: rgba(255,255,255,0.30);
-  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --bgc: 243,239,231; --ink: 38,35,31;
+  --bg: rgb(var(--bgc)); --line: rgba(var(--ink),0.10);
+  --w95: rgba(var(--ink),0.95); --w88: rgba(var(--ink),0.88); --w70: rgba(var(--ink),0.72);
+  --w50: rgba(var(--ink),0.60); --w40: rgba(var(--ink),0.50); --w30: rgba(var(--ink),0.40);
+  --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color-scheme: light dark;
+}
+/* Ember when the visitor's system is dark, as in the app. */
+@media (prefers-color-scheme: dark) {
+  :root { --bgc: 24,21,20; --ink: 236,230,225; --line: rgba(var(--ink),0.08);
+          --w50: rgba(var(--ink),0.55); --w40: rgba(var(--ink),0.42); --w30: rgba(var(--ink),0.32); }
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { background: var(--bg); color: var(--w70); font: 16px/1.65 var(--font); -webkit-font-smoothing: antialiased; }
 a { color: var(--w88); }
-a:hover { color: #fff; }
+a:hover { color: rgb(var(--ink)); }
 .wrap { max-width: 760px; margin: 0 auto; padding: 0 28px; }
-nav { position: sticky; top: 0; background: rgba(10,10,10,0.8); border-bottom: 1px solid var(--line);
+nav { position: sticky; top: 0; background: rgba(var(--bgc),0.82); border-bottom: 1px solid var(--line);
       backdrop-filter: saturate(150%) blur(16px); -webkit-backdrop-filter: saturate(150%) blur(16px); }
 nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; color: var(--w95); }

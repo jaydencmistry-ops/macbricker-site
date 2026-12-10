@@ -12,28 +12,41 @@
 <meta property="og:description" content="Bricks your Mac during set hours. Quitting it doesn&#39;t help. Free for macOS.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://macbricker.co.uk/">
-<meta property="og:image" content="https://macbricker.co.uk/img/og.png?v=2">
+<meta property="og:image" content="https://macbricker.co.uk/img/og.png?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="MacBricker: Screen time you can&#39;t cheat. The block screen with a countdown.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MacBricker™: Screen time you can&#39;t cheat">
 <meta name="twitter:description" content="Bricks your Mac during set hours. Quitting it doesn&#39;t help. Free for macOS.">
-<meta name="twitter:image" content="https://macbricker.co.uk/img/og.png?v=2">
+<meta name="twitter:image" content="https://macbricker.co.uk/img/og.png?v=4">
 <meta name="twitter:image:alt" content="MacBricker: Screen time you can&#39;t cheat. The block screen with a countdown.">
 <style>
+  /* Paper (light) by default, Ember when the visitor's system is dark: the app's two themes.
+     --ink and --bgc are RGB triplets so any opacity can be mixed from them. */
   :root {
-    --bg: #0a0a0a;
-    --card: rgba(255,255,255,0.035);
-    --line: rgba(255,255,255,0.07);
-    --w95: rgba(255,255,255,0.95);
-    --w88: rgba(255,255,255,0.88);
-    --w70: rgba(255,255,255,0.70);
-    --w50: rgba(255,255,255,0.50);
-    --w40: rgba(255,255,255,0.40);
-    --w30: rgba(255,255,255,0.30);
+    --bgc: 243,239,231; --ink: 38,35,31; --panel: #ebe5da;
+    --sleep: #5d6f8f; --smart: #8b9a68; --free: #c59a5e;
+    --ember: #181514; --ember-ink: 236,230,225;
+    --bg: rgb(var(--bgc));
+    --card: rgba(var(--ink),0.035);
+    --line: rgba(var(--ink),0.10);
+    --w95: rgba(var(--ink),0.95);
+    --w88: rgba(var(--ink),0.88);
+    --w70: rgba(var(--ink),0.72);
+    --w50: rgba(var(--ink),0.60);
+    --w40: rgba(var(--ink),0.50);
+    --w30: rgba(var(--ink),0.40);
+    --shadow: rgba(var(--ink),0.18);
     --radius: 12px;
-    --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bgc: 24,21,20; --ink: 236,230,225; --panel: #1f1b1a;
+            --sleep: #9a86a8; --smart: #b48a6e; --free: #a9ad7f;
+            --card: rgba(var(--ink),0.03); --line: rgba(var(--ink),0.08); --shadow: rgba(0,0,0,0.6);
+            --w50: rgba(var(--ink),0.55); --w40: rgba(var(--ink),0.42); --w30: rgba(var(--ink),0.32); }
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   [hidden] { display: none !important; }
@@ -42,7 +55,7 @@
   a { color: inherit; }
   .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
 
-  nav { position: sticky; top: 0; z-index: 10; background: rgba(10,10,10,0.8);
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(var(--bgc),0.82);
         backdrop-filter: saturate(150%) blur(16px); -webkit-backdrop-filter: saturate(150%) blur(16px);
         border-bottom: 1px solid var(--line); }
   nav .wrap { display: flex; align-items: center; height: 60px; gap: 28px; }
@@ -54,11 +67,11 @@
 
   .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 22px; border-radius: 999px;
          font: 500 15px var(--font); text-decoration: none; cursor: pointer;
-         background: rgba(255,255,255,0.08); color: var(--w95); border: 1px solid var(--line); transition: background .15s; }
-  .btn:hover { background: rgba(255,255,255,0.13); }
-  .btn.primary { background: #eeeeee; color: #0a0a0a; border-color: transparent; }
-  .btn.primary:hover { background: #fff; }
-  nav .links a.btn.primary { color: #0a0a0a; }
+         background: rgba(var(--ink),0.07); color: var(--w95); border: 1px solid var(--line); transition: background .15s; }
+  .btn:hover { background: rgba(var(--ink),0.12); }
+  .btn.primary { background: rgb(var(--ink)); color: var(--bg); border-color: transparent; }
+  .btn.primary:hover { background: rgba(var(--ink),0.85); }
+  nav .links a.btn.primary { color: var(--bg); }
   .btn.small { padding: 7px 16px; font-size: 13px; }
 
   .label { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--w40); }
@@ -74,13 +87,15 @@
   .hero .eyebrow { display: block; margin-bottom: 16px; }
   .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
   .fine { margin-top: 14px; font-size: 13px; color: var(--w30); }
-  .screen { aspect-ratio: 16 / 10; background: #0a0a0a; border-radius: 12px; border: 1px solid rgba(255,255,255,0.09);
-            box-shadow: 0 30px 90px rgba(0,0,0,0.8), 0 0 0 8px #161616, 0 0 0 9px rgba(255,255,255,0.06);
+  /* The block screen is always Ember, as in the app. */
+  .screen { --w88: rgba(var(--ember-ink),0.88); --w70: rgba(var(--ember-ink),0.70); --w40: rgba(var(--ember-ink),0.40);
+            aspect-ratio: 16 / 10; background: var(--ember); border-radius: 12px; border: 1px solid rgba(var(--ink),0.18);
+            box-shadow: 0 30px 90px var(--shadow), 0 0 0 8px #2b2725, 0 0 0 9px rgba(var(--ink),0.18);
             position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; }
   .screen .title { font-size: clamp(12px, 1.4vw, 17px); font-weight: 300; color: var(--w88); }
-  .screen .count { font-size: clamp(44px, 6.6vw, 80px); font-weight: 100; color: #fff; font-variant-numeric: tabular-nums; line-height: 1.15; }
-  .screen .bar { width: 46%; height: 2px; background: rgba(255,255,255,0.1); margin: 12px 0 14px; border-radius: 2px; overflow: hidden; }
-  .screen .bar i { display: block; height: 100%; background: rgba(255,255,255,0.55); width: 0; }
+  .screen .count { font-size: clamp(44px, 6.6vw, 80px); font-weight: 100; color: rgb(var(--ember-ink)); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .screen .bar { width: 46%; height: 2px; background: rgba(var(--ember-ink),0.1); margin: 12px 0 14px; border-radius: 2px; overflow: hidden; }
+  .screen .bar i { display: block; height: 100%; background: #9a86a8; width: 0; }
   .screen .unlock { font-size: clamp(10px, 1vw, 13px); color: var(--w70); }
   .screen .clock { position: absolute; bottom: 5%; font-size: 11px; color: var(--w40); font-variant-numeric: tabular-nums; }
 
@@ -92,16 +107,17 @@
   .what { display: grid; grid-template-columns: 1.55fr 1fr; gap: 16px; align-items: stretch; }
   .grid.stack { grid-template-columns: 1fr; }
   .grid.stack .card { padding: 20px 22px; }
-  .shot { margin: 0; border-radius: var(--radius); overflow: hidden; border: 1px solid rgba(255,255,255,0.09);
-          box-shadow: 0 30px 90px rgba(0,0,0,0.7); align-self: center; }
-  .shot img { display: block; width: 100%; height: auto; }
+  .shot { margin: 0; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line);
+          box-shadow: 0 30px 90px var(--shadow); align-self: center; }
+  .shot picture, .shot img { display: block; width: 100%; height: auto; }
+  .brand picture { display: flex; }
   .card p { color: var(--w50); font-size: 15px; }
 
   /* install: four compact steps */
   .steps { list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
   .steps li { counter-increment: s; }
   .steps li::before { content: counter(s); display: grid; place-items: center; width: 28px; height: 28px; margin-bottom: 14px;
-                      border-radius: 50%; border: 1px solid rgba(255,255,255,0.18); font-size: 13px; font-weight: 600; color: var(--w88); }
+                      border-radius: 50%; border: 1px solid rgba(var(--ink),0.22); font-size: 13px; font-weight: 600; color: var(--w88); }
   .steps b { display: block; color: var(--w95); font-weight: 600; margin-bottom: 4px; }
   .steps p { color: var(--w50); font-size: 14px; }
   .card p.quip { margin-top: 10px; font-size: 13.5px; font-style: italic; color: var(--w40); }
@@ -120,9 +136,9 @@
   footer .legal a:hover { color: var(--w95); }
   .report-btns { display: flex; gap: 10px; flex-wrap: wrap; }
 
-  dialog { margin: auto; width: min(520px, calc(100% - 32px)); padding: 0; background: #141414; color: var(--w88);
-           border: 1px solid rgba(255,255,255,0.1); border-radius: 14px; box-shadow: 0 40px 120px rgba(0,0,0,0.8); }
-  dialog::backdrop { background: rgba(0,0,0,0.6); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
+  dialog { margin: auto; width: min(520px, calc(100% - 32px)); padding: 0; background: var(--panel); color: var(--w88);
+           border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 40px 120px var(--shadow); }
+  dialog::backdrop { background: rgba(var(--ink),0.35); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
   dialog form { padding: 24px; display: grid; gap: 14px; }
   .dlg-head { display: flex; justify-content: space-between; align-items: center; }
   .close { background: none; border: 0; color: var(--w40); font-size: 24px; line-height: 1; cursor: pointer; }
@@ -131,9 +147,9 @@
   dialog .hint { font-size: 14px; margin-top: -8px; color: var(--w50); }
   dialog label { display: grid; gap: 6px; font-size: 13px; color: var(--w70); }
   dialog .opt { color: var(--w30); }
-  dialog input, dialog textarea { font: 14px var(--font); color: var(--w95); background: rgba(255,255,255,0.04);
+  dialog input, dialog textarea { font: 14px var(--font); color: var(--w95); background: rgba(var(--bgc),0.7);
            border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; resize: vertical; outline: none; }
-  dialog input:focus, dialog textarea:focus { border-color: rgba(255,255,255,0.3); }
+  dialog input:focus, dialog textarea:focus { border-color: rgba(var(--ink),0.4); }
   dialog ::placeholder { color: var(--w30); }
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
   .formnote { font-size: 12px; color: var(--w40); margin-top: -4px; }
@@ -145,15 +161,15 @@
   dialog[data-kind="review"] .only-report, dialog[data-kind="idea"] .only-report, dialog:not([data-kind="review"]) .only-review { display: none; }
   .field-label { display: block; font-size: 13px; color: var(--w70); margin-bottom: 4px; }
   .stars { display: flex; gap: 4px; }
-  .stars button { background: none; border: 0; cursor: pointer; font-size: 26px; line-height: 1; color: rgba(255,255,255,0.18); padding: 0 2px; }
-  .stars button.on { color: #eeeeee; }
+  .stars button { background: none; border: 0; cursor: pointer; font-size: 26px; line-height: 1; color: rgba(var(--ink),0.18); padding: 0 2px; }
+  .stars button.on { color: var(--free); }
   dialog label.check { display: flex; align-items: center; gap: 8px; align-self: end; padding-bottom: 10px; }
-  dialog label.check input { width: 16px; height: 16px; accent-color: #eeeeee; }
+  dialog label.check input { width: 16px; height: 16px; accent-color: rgb(var(--ink)); }
 
   /* reviews */
   .rev-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
   .rev-head h2 { margin-bottom: 24px; }
-  .review .rating { color: #eeeeee; letter-spacing: 2px; font-size: 15px; margin-bottom: 10px; }
+  .review .rating { color: var(--free); letter-spacing: 2px; font-size: 15px; margin-bottom: 10px; }
   .review blockquote { color: var(--w88); font-size: 15px; }
   .review cite { display: block; margin-top: 12px; font-style: normal; font-size: 13px; color: var(--w40); }
   .review.empty { grid-column: 1 / -1; text-align: center; padding: 36px; }
@@ -172,12 +188,12 @@
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top"><img src="img/icon.png" alt="">MacBricker</a>
+    <a class="brand" href="#top"><picture><source srcset="img/icon-dark.png" media="(prefers-color-scheme: dark)"><img src="img/icon.png" alt=""></picture>MacBricker</a>
     <div class="links">
       <a href="#what">What it does</a>
       <a href="#install">Install</a>
       <a href="#reviews">Reviews</a>
-      <a class="btn small primary" href="downloads/MacBricker-2.0.dmg" download>Download</a>
+      <a class="btn small primary" href="downloads/MacBricker-2.1.dmg" download>Download</a>
     </div>
   </div>
 </nav>
@@ -189,10 +205,10 @@
       <h1>Bricks your Mac during set hours.</h1>
       <p class="lede">A screen-time blocker for macOS that you can't simply quit. When it's time to switch off, every display goes dark until the block ends.</p>
       <div class="ctas">
-        <a class="btn primary" href="downloads/MacBricker-2.0.dmg" download>Download for Mac</a>
+        <a class="btn primary" href="downloads/MacBricker-2.1.dmg" download>Download for Mac</a>
         <a class="btn" href="#install">How to install</a>
       </div>
-      <p class="fine">Free &middot; Version 2.0 &middot; macOS 14+ &middot; Apple Silicon and Intel<br>Disclaimer: doesn't actually turn your Mac into a brick. Please don't try to use it for a building.</p>
+      <p class="fine">Free &middot; Version 2.1 &middot; macOS 14+ &middot; Apple Silicon and Intel<br>Disclaimer: doesn't actually turn your Mac into a brick. Please don't try to use it for a building.</p>
     </div>
     <div class="screen" aria-label="The MacBricker block screen">
       <div class="title">Time to switch off</div>
@@ -206,7 +222,7 @@
   <section id="what">
     <h2>Pick your hours once. MacBricker cements you to them.</h2>
     <div class="what">
-    <figure class="shot"><img src="img/setup-preview.png" width="1880" height="1208" alt="The MacBricker Setup app: sleep block, smart block and settings"></figure>
+    <figure class="shot"><picture><source srcset="img/setup-preview-dark.png" media="(prefers-color-scheme: dark)"><img src="img/setup-preview.png" width="1880" height="1600" alt="The MacBricker Setup app: the week timeline with sleep blocks, smart hours and free time"></picture></figure>
     <div class="grid stack">
       <div class="card">
         <span class="label">Sleep block &middot; Hard</span>
@@ -234,8 +250,8 @@
     <ol class="steps">
       <li><b>Download</b><p>Open the DMG and drag MacBricker Setup into Applications.</p></li>
       <li><b>Open it</b><p>If macOS can't verify it, go to System Settings &rsaquo; Privacy &amp; Security and click Open Anyway.</p></li>
-      <li><b>Set your hours</b><p>Add a sleep block, pick the days and a change window. Preview shows the block screen.</p></li>
-      <li><b>Install</b><p>Enter an admin password. Then make your everyday account a Standard user.</p></li>
+      <li><b>Set your hours</b><p>Setup walks you through it, one question per screen: who holds the key, your sleep block, and smart block if you want it.</p></li>
+      <li><b>Activate</b><p>Enter an admin password. Then make your everyday account a Standard user.</p></li>
     </ol>
     <p class="quip steps-quip">Step 5: regret nothing. Step 6: try to uninstall it at 1am. See step 5.</p>
     <p class="note"><b>Optional, for maximum security:</b> create a second admin account (e.g. "keyholder"), make it the exempt account and give its password to someone else. It's also your way out if anything goes wrong. Start in testing mode until you trust your schedule.</p>
@@ -252,7 +268,7 @@
 
 <footer>
   <div class="wrap">
-    <span class="meta">MacBricker&trade; 2.0 &middot; Screen time you can’t cheat &middot; <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a> &middot; Not affiliated with Apple or Anthropic.</span>
+    <span class="meta">MacBricker&trade; 2.1 &middot; Screen time you can’t cheat &middot; <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a> &middot; Not affiliated with Apple or Anthropic.</span>
     <div class="report-btns">
       <button class="btn small" type="button" data-report="loophole">Report loophole</button>
       <button class="btn small" type="button" data-report="bug">Report bug</button>
@@ -290,7 +306,7 @@
         <input name="macos" placeholder="e.g. 15.2">
       </label>
       <label>MacBricker version
-        <input name="version" value="2.0">
+        <input name="version" value="2.1">
       </label>
     </div>
     <label><span>Your email <span class="opt">(optional, so we can reply)</span></span>
@@ -456,7 +472,7 @@
         const saved = await toSheet;
         if (saved.success !== true) throw new Error(saved.message || 'failed');
         statusEl.textContent = form.publish.checked ? 'Thanks! It will appear once approved.' : 'Thanks for the review!';
-        form.reset(); form.version.value = '2.0'; setRating(0);
+        form.reset(); form.version.value = '2.1'; setRating(0);
         setTimeout(() => dlg.close(), 2200);
         return;
       }
@@ -473,7 +489,7 @@
       const data = await res.json().catch(() => ({}));
       if (!res.ok || data.success !== true) throw new Error(data.message || 'failed');
       statusEl.textContent = 'Sent. Thank you.';
-      form.reset(); form.version.value = '2.0'; setRating(0);
+      form.reset(); form.version.value = '2.1'; setRating(0);
       setTimeout(() => dlg.close(), 1600);
     } catch (err) {
       sendBtn.disabled = false;
