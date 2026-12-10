@@ -111,6 +111,16 @@
           box-shadow: 0 30px 90px var(--shadow); align-self: center; }
   .shot picture, .shot img { display: block; width: 100%; height: auto; }
   .brand picture { display: flex; }
+  /* Light/Dark switch on the Setup preview. Starts on the visitor's own setting. */
+  .shot.preview { position: relative; }
+  .shot.preview img.dark, .shot.preview.is-dark img.light { display: none; }
+  .shot.preview.is-dark img.dark { display: block; }
+  .mode { position: absolute; top: 12px; right: 12px; z-index: 1; display: flex; padding: 3px; border-radius: 999px;
+          background: rgba(var(--bgc),0.85); border: 1px solid var(--line);
+          backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .mode button { font: 500 12.5px var(--font); color: var(--w50); background: none; border: 0; border-radius: 999px;
+                 padding: 5px 12px; cursor: pointer; }
+  .mode button[aria-pressed="true"] { background: rgb(var(--ink)); color: var(--bg); }
   .card p { color: var(--w50); font-size: 15px; }
 
   /* install: four compact steps */
@@ -203,7 +213,7 @@
     <div>
       <p class="label eyebrow">Screen time you can’t cheat</p>
       <h1>Bricks your Mac during set hours.</h1>
-      <p class="lede">A screen-time blocker for macOS that you can't simply quit. When it's time to switch off, every display goes dark until the block ends.</p>
+      <p class="lede">A screen-time blocker for macOS that you can't quit. When it's time to switch off, every display goes dark until the block ends. Plus, smart block keeps you on task during the day.</p>
       <div class="ctas">
         <a class="btn primary" href="downloads/MacBricker-2.12.dmg" download>Download for Mac</a>
         <a class="btn" href="#install">How to install</a>
@@ -222,7 +232,13 @@
   <section id="what">
     <h2>Pick your hours once. MacBricker cements you to them.</h2>
     <div class="what">
-    <figure class="shot"><picture><source srcset="img/setup-preview-dark.png" media="(prefers-color-scheme: dark)"><img src="img/setup-preview.png" width="1880" height="1600" alt="The MacBricker Setup app: the week timeline with sleep blocks, smart hours and free time"></picture></figure>
+    <figure class="shot preview">
+      <div class="mode" role="group" aria-label="Preview appearance">
+        <button type="button" data-mode="light" aria-pressed="true">Light</button><button type="button" data-mode="dark" aria-pressed="false">Dark</button>
+      </div>
+      <img class="light" src="img/setup-preview.png" width="1880" height="1600" alt="The MacBricker Setup app in light mode: the week timeline with sleep blocks, smart hours and free time">
+      <img class="dark" src="img/setup-preview-dark.png" width="1880" height="1600" alt="The MacBricker Setup app in dark mode: the week timeline with sleep blocks, smart hours and free time" loading="lazy">
+    </figure>
     <div class="grid stack">
       <div class="card">
         <span class="label">Sleep block &middot; Hard</span>
@@ -323,6 +339,17 @@
 </dialog>
 
 <script>
+  // Setup preview: Light/Dark switch, starting from the visitor's system appearance.
+  (() => {
+    const fig = document.querySelector('.shot.preview');
+    if (!fig) return;
+    const set = (mode) => {
+      fig.classList.toggle('is-dark', mode === 'dark');
+      fig.querySelectorAll('.mode button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
+    };
+    fig.querySelectorAll('.mode button').forEach(b => b.addEventListener('click', () => set(b.dataset.mode)));
+    set(matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  })();
   // Live replica of the block screen: counts down a 2 h 13 m block, then starts again.
   const total = 8000, start = 5000;
   const t0 = Date.now();
