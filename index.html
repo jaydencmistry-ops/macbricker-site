@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MacBricker: a Mac blocker you can't just quit</title>
+<meta name="copyright" content="© 2026 Jayden Mistry. All rights reserved.">
 <meta name="description" content="MacBricker covers every display on your Mac during the hours you choose. Quitting it doesn't help. Optional smart block uses Claude to keep you on task.">
 <link rel="icon" type="image/png" href="img/icon.png">
 <meta property="og:title" content="MacBricker">
@@ -33,6 +34,7 @@
     --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
+  [hidden] { display: none !important; }
   html { scroll-behavior: smooth; }
   body { background: var(--bg); color: var(--w88); font: 16px/1.55 var(--font); -webkit-font-smoothing: antialiased; }
   a { color: inherit; }
@@ -110,6 +112,7 @@
   footer .meta { font-size: 13px; color: var(--w30); }
   footer .meta a { color: var(--w50); text-decoration: none; }
   footer .meta a:hover { color: var(--w95); }
+  footer .legal { margin-top: 20px; font-size: 12px; color: var(--w30); }
   .report-btns { display: flex; gap: 10px; flex-wrap: wrap; }
 
   dialog { margin: auto; width: min(520px, calc(100% - 32px)); padding: 0; background: #141414; color: var(--w88);
@@ -248,6 +251,7 @@
       <button class="btn small" type="button" data-report="idea">Suggest an improvement</button>
     </div>
   </div>
+  <div class="wrap legal">&copy; 2026 Jayden Mistry. All rights reserved. MacBricker&trade; is a trademark of Jayden Mistry.</div>
 </footer>
 
 <dialog id="reportDialog" aria-labelledby="reportTitle">
