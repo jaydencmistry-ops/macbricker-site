@@ -19,18 +19,18 @@ During the blocked hours, a dark full-screen block screen covers every display. 
    ```bash
    ./build.sh
    ```
-4. **Open `build/MacBricker Setup.app`.** The first time, three short screens explain the app (**Welcome**, **How it works** and **Setting up**), then **Set it up** opens the main window with a **Not active yet** banner. Nothing is blocked until you press **Activate**:
+4. **Open `build/MacBricker.app`.** The first time, three short screens explain the app (**Welcome**, **How it works** and **Setting up**), then **Set it up** opens the main window with a **Not active yet** banner. Nothing is blocked until you press **Activate**:
    1. **Schedule:** drag the bars (or right-click a day) to set your sleep block and smart hours. School nights 22:30 to 06:30 and after-school smart hours are filled in to start.
    2. **Smart block:** goals and an Anthropic API key, or remove the smart hours if you only want the sleep block. Activate stays off while smart hours are set without a key.
    3. **Settings:** your way out. A first install starts in **testing mode** (⌃⌥⌘B bail) with a change window; once you trust it, turn testing mode off and pick an exempt admin account whose password someone else keeps, or rely on the change window.
    4. **Activate** (in the banner or the footer) asks for an admin password once. If the install fails, the reason appears in an alert.
 
-   Setup also copies itself to `/Applications/MacBricker Setup.app` so you can change things later. Every change goes through the admin password prompt.
+   The app also copies itself to `/Applications/MacBricker.app` so you can change things later. That is the only app in Applications: the blocker it installs lives in the root-owned `/Library/Application Support/MacBricker/MacBricker.app`, out of sight (until 2.21 there were two apps, MacBricker and MacBricker Setup). Every change goes through the admin password prompt.
 5. **Lock it in:** make your everyday account a **Standard** user, and give the exempt account's password to someone else. Leave Remote Login (SSH) off.
 
 ## Changing things later
 
-Open **MacBricker Setup** from Applications. Once active it has four tabs:
+Open **MacBricker** from Applications. Once active it has four tabs:
 - **Schedule:** the week as a timeline, with sleep blocks, smart hours and booked free time colour coded (the change window is set in Settings), and a "Now" line on today's row (it only marks the time and can't be moved). Drag a bar to move it, up or down to another day too (only that day moves), or drag its ends to change the times (in 10 minute steps, with the time shown above the bar as you drag). Drag a colour from the key below the week onto a day to add a block there, or right-click (Control-click) a day to add one where you clicked; right-clicking a bar also offers to remove it. Click a bar to see its times and days underneath: type a new start or end time (22:30, 2230 or 22) and press Return, or keep dragging. Delete removes the selected block. Remove a day with its ×, or use **Add days** to tick several days or a group at once (every day, weekdays, school nights, weekends). A day has one sleep block, so adding a day to one sleep block takes it from another. Click anywhere off a bar to deselect it. Cmd-Z undoes a change and Shift-Cmd-Z redoes it. While settings are open, drag Free time onto a day to book it straight away for the next time that day comes round (move, resize or delete it like any bar); when they're locked, dropping it opens a request on the Time off tab instead.
 - **Smart block:** goals, API key, negotiating, the weekly spend notice and the saved apps and sites.
 - **Time off:** ask Claude to pause smart block, or to lift one sleep block.
@@ -49,7 +49,7 @@ Outside the change window everything that changes the schedule is greyed out. Ed
 - **Finding out:** once a day the blocker fetches `https://macbricker.co.uk/version.json` (nothing about you is sent). When a newer version is listed it shows a notice once, with a **Download** button. **Settings > Check for updates** turns this off (written as `updates off` in `schedule.conf`). Setup also says on the Settings tab when a newer version is out, and **Check for update** there asks straight away (even with the daily check off).
 - **Installing:** open the new download. Because MacBricker is already installed, Setup skips onboarding, loads your schedule and settings, and shows **Update to X** at the top. **Update** installs the new version with the installed schedule, API key and testing/release mode exactly as they are, and replaces the old app and the old Setup in Applications.
 - **Change window:** an update that changes nothing but the app works outside the window. `install.sh` only skips the window check when the schedule file is byte-for-byte the installed one and the mode is the same; anything else still has to wait for the window.
-- **Tidying up:** after updating, **Move installers to Bin** bins every `MacBricker*.dmg` (and any `MacBricker Setup.app`) in Downloads, reopens Setup from Applications and ejects the disk image.
+- **Tidying up:** after updating, **Move installers to Bin** bins every `MacBricker*.dmg` (and any `MacBricker.app` or `MacBricker Setup.app`) in Downloads, reopens Setup from Applications and ejects the disk image.
 - **Older copies:** an older Setup won't save over a newer install, so an old download can't downgrade MacBricker by accident.
 - **Releasing (for me):** bump `CFBundleShortVersionString` in both `bundle/*.plist`, run `build.sh`, put the DMG in the site's `downloads/`, then update `version.json` (version, DMG link, one line of notes) and the download links in `index.html`.
 
@@ -119,7 +119,7 @@ Saved in `schedule.conf` as `negotiation strict` or `negotiation off` (no line =
 
 ## Sharing
 
-`./build.sh` also makes `build/MacBricker-<version>.dmg` (about 2 MB): the app, an Applications shortcut and `dist/Read me first.txt`. It runs on macOS 14 or later, on Apple Silicon and Intel. Send the DMG by AirDrop, Drive or anywhere else.
+`./build.sh` also makes `build/MacBricker-<version>.dmg` (about 2 MB): the app, an Applications shortcut and `dist/Readme.txt`. It runs on macOS 14 or later, on Apple Silicon and Intel. Send the DMG by AirDrop, Drive or anywhere else.
 
 It isn't notarized (that needs the $99/year Apple Developer Program), so the first open shows "can't verify". Recipients click Done, then **System Settings > Privacy & Security > Open Anyway**. install.sh strips the quarantine flag from what it installs, so launchd can still start the blocker. Each person brings their own API key.
 
