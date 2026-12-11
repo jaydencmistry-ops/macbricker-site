@@ -12,14 +12,14 @@
 <meta property="og:description" content="Bricks your Mac during set hours. Quitting it doesn&#39;t help. Free for macOS.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://macbricker.co.uk/">
-<meta property="og:image" content="https://macbricker.co.uk/img/og.png?v=5">
+<meta property="og:image" content="https://macbricker.co.uk/img/og.png?v=6">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="MacBricker: Screen time you can&#39;t cheat. The block screen with a countdown.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MacBricker™: Screen time you can&#39;t cheat">
 <meta name="twitter:description" content="Bricks your Mac during set hours. Quitting it doesn&#39;t help. Free for macOS.">
-<meta name="twitter:image" content="https://macbricker.co.uk/img/og.png?v=5">
+<meta name="twitter:image" content="https://macbricker.co.uk/img/og.png?v=6">
 <meta name="twitter:image:alt" content="MacBricker: Screen time you can&#39;t cheat. The block screen with a countdown.">
 <style>
   /* Paper, the app's light theme, for every visitor. Ember (dark) is kept for the block screen.
@@ -197,7 +197,7 @@
       <a href="#what">What it does</a>
       <a href="#install">Install</a>
       <a href="#reviews">Reviews</a>
-      <a class="btn small primary" href="downloads/MacBricker-2.18.dmg" download>Download</a>
+      <a class="btn small primary" href="downloads/MacBricker-2.19.dmg" download>Download</a>
     </div>
   </div>
 </nav>
@@ -209,10 +209,10 @@
       <h1>Bricks your Mac during set hours.</h1>
       <p class="lede">A screen-time blocker for macOS that you can't quit. When it's time to switch off, every display goes dark until the block ends. Plus, smart block keeps you on task during the day.</p>
       <div class="ctas">
-        <a class="btn primary" href="downloads/MacBricker-2.18.dmg" download>Download for Mac</a>
+        <a class="btn primary" href="downloads/MacBricker-2.19.dmg" download>Download for Mac</a>
         <a class="btn" href="#install">How to install</a>
       </div>
-      <p class="fine">Free &middot; Version 2.18 &middot; macOS 14+ &middot; Apple Silicon and Intel<br>Disclaimer: doesn't actually turn your Mac into a brick. Please don't try to use it for a building.</p>
+      <p class="fine">Free &middot; Version 2.19 &middot; macOS 14+ &middot; Apple Silicon and Intel<br>Disclaimer: doesn't actually turn your Mac into a brick. Please don't try to use it for a building.</p>
     </div>
     <div class="screen" aria-label="The MacBricker block screen">
       <div class="title">Time to switch off</div>
@@ -230,8 +230,8 @@
       <div class="mode" role="group" aria-label="Preview appearance">
         <button type="button" data-mode="light" aria-pressed="true">Light</button><button type="button" data-mode="dark" aria-pressed="false">Dark</button>
       </div>
-      <img class="light" src="img/setup-preview.png?v=5" width="1880" height="1600" alt="The MacBricker Setup app in light mode: the week timeline with sleep blocks, smart hours and free time">
-      <img class="dark" src="img/setup-preview-dark.png?v=5" width="1880" height="1600" alt="The MacBricker Setup app in dark mode: the week timeline with sleep blocks, smart hours and free time" loading="lazy">
+      <img class="light" src="img/setup-preview.png?v=6" width="1880" height="1600" alt="The MacBricker Setup app in light mode: the week timeline with sleep blocks, smart hours and free time">
+      <img class="dark" src="img/setup-preview-dark.png?v=6" width="1880" height="1600" alt="The MacBricker Setup app in dark mode: the week timeline with sleep blocks, smart hours and free time" loading="lazy">
     </figure>
     <div class="grid stack">
       <div class="card">
@@ -278,7 +278,7 @@
 
 <footer>
   <div class="wrap">
-    <span class="meta">MacBricker&trade; 2.18 &middot; Screen time you can’t cheat &middot; <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a> &middot; Not affiliated with Apple or Anthropic.</span>
+    <span class="meta">MacBricker&trade; 2.19 &middot; Screen time you can’t cheat &middot; <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a> &middot; Not affiliated with Apple or Anthropic.</span>
     <div class="report-btns">
       <button class="btn small" type="button" data-report="loophole">Report loophole</button>
       <button class="btn small" type="button" data-report="bug">Report bug</button>
@@ -316,7 +316,7 @@
         <input name="macos" placeholder="e.g. 15.2">
       </label>
       <label>MacBricker version
-        <input name="version" value="2.18">
+        <input name="version" value="2.19">
       </label>
     </div>
     <label><span>Your email <span class="opt">(optional, so we can reply)</span></span>
@@ -493,7 +493,7 @@
         const saved = await toSheet;
         if (saved.success !== true) throw new Error(saved.message || 'failed');
         statusEl.textContent = form.publish.checked ? 'Thanks! It will appear once approved.' : 'Thanks for the review!';
-        form.reset(); form.version.value = '2.18'; setRating(0);
+        form.reset(); form.version.value = '2.19'; setRating(0);
         setTimeout(() => dlg.close(), 2200);
         return;
       }
@@ -510,7 +510,7 @@
       const data = await res.json().catch(() => ({}));
       if (!res.ok || data.success !== true) throw new Error(data.message || 'failed');
       statusEl.textContent = 'Sent. Thank you.';
-      form.reset(); form.version.value = '2.18'; setRating(0);
+      form.reset(); form.version.value = '2.19'; setRating(0);
       setTimeout(() => dlg.close(), 1600);
     } catch (err) {
       sendBtn.disabled = false;

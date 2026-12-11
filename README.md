@@ -101,7 +101,7 @@ Saved in `schedule.conf` as `negotiation strict` or `negotiation off` (no line =
 
 ## Bail (testing mode only)
 
-- Press **Ctrl+Opt+Cmd+B** on the block screen, click **Bail** in Setup, or run `/Applications/MacBricker.app/Contents/MacOS/MacBricker --bail`.
+- Press **Ctrl+Opt+Cmd+B** anywhere (any app, the block screen or a smart block lock; no Accessibility permission needed), click **Bail** in Setup, or run `/Applications/MacBricker.app/Contents/MacOS/MacBricker --bail`.
 - A bail **pauses** blocks and cooldowns for 30 minutes, then the block comes back. It also unlocks settings for those 30 minutes, outside the change window. The pause is saved to disk, so restarting the blocker doesn't undo it.
 - It only ends the current block.
 - The block screen shows "TEST BUILD" while bail is included.
@@ -160,6 +160,7 @@ All of it is owned by root.
 
 - **Admin account:** if your daily account is admin, you can uninstall whenever you like. That's why the Standard account matters.
 - **Recovery mode or erasing the Mac:** can't be prevented on a Mac you own.
+- **"Bootstrap failed: 5: Input/output error" when activating:** macOS refused to start the background watchdog, usually because it's switched off under System Settings > General > Login Items & Extensions > Allow in the Background (it may show as MacBricker or as "sh"). Turn it on and press Activate or Save again; the error alert has an **Open Login Items** button. Setup now also re-enables a disabled job, waits for an old copy to finish stopping, and retries before giving up.
 - **Login Items setting:** **check this after installing.** As the Standard user, open System Settings > General > Login Items & Extensions and try switching off MacBricker under "Allow in the Background". If it doesn't ask for an admin password, that's a hole.
 - **Fails closed:** a broken config means 23:00-07:00. If the blocker crashes during a block, you get logged out. Either way, the exempt account is the way back in.
 - **Other users:** the block applies to every account except exempt ones.

@@ -1,5 +1,5 @@
 {
-  "version": "2.18",
-  "url": "https://macbricker.co.uk/downloads/MacBricker-2.18.dmg",
-  "notes": "Opens full screen, and typed block times now stick when you press Return"
+  "version": "2.19",
+  "url": "https://macbricker.co.uk/downloads/MacBricker-2.19.dmg",
+  "notes": "Typed block times stick, clearer locked screen, bail works from any app in testing mode, and more reliable installs"
 }
