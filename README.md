@@ -160,7 +160,7 @@ All of it is owned by root.
 
 - **Admin account:** if your daily account is admin, you can uninstall whenever you like. That's why the Standard account matters.
 - **Recovery mode or erasing the Mac:** can't be prevented on a Mac you own.
-- **"Bootstrap failed: 5: Input/output error" when activating:** macOS refused to start the background watchdog, usually because it's switched off under System Settings > General > Login Items & Extensions > Allow in the Background (it may show as MacBricker or as "sh"). Turn it on and press Activate or Save again; the error alert has an **Open Login Items** button. Setup now also re-enables a disabled job, waits for an old copy to finish stopping, and retries before giving up.
+- **"Bootstrap failed: 5: Input/output error" when activating (2.19 and earlier):** files copied off a downloaded DMG stay quarantined, and launchd won't load a quarantined launch file. From 2.20 the installer clears quarantine from everything it installs; update to 2.20 or later and press Update or Save. If it still appears, the alert says whether the launch file is still quarantined or whether MacBricker is switched off under Login Items & Extensions > Allow in the Background.
 - **Login Items setting:** **check this after installing.** As the Standard user, open System Settings > General > Login Items & Extensions and try switching off MacBricker under "Allow in the Background". If it doesn't ask for an admin password, that's a hole.
 - **Fails closed:** a broken config means 23:00-07:00. If the blocker crashes during a block, you get logged out. Either way, the exempt account is the way back in.
 - **Other users:** the block applies to every account except exempt ones.

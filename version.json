@@ -1,5 +1,5 @@
 {
-  "version": "2.19",
-  "url": "https://macbricker.co.uk/downloads/MacBricker-2.19.dmg",
-  "notes": "Typed block times stick, clearer locked screen, bail works from any app in testing mode, and more reliable installs"
+  "version": "2.20",
+  "url": "https://macbricker.co.uk/downloads/MacBricker-2.20.dmg",
+  "notes": "Fixes \"Bootstrap failed: 5\" when installing from a downloaded copy"
 }
