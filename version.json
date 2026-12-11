@@ -1,5 +1,5 @@
 {
-  "version": "2.20",
-  "url": "https://macbricker.co.uk/downloads/MacBricker-2.20.dmg",
-  "notes": "Fixes \"Bootstrap failed: 5\" when installing from a downloaded copy"
+  "version": "2.21",
+  "url": "https://macbricker.co.uk/downloads/MacBricker-2.21.dmg",
+  "notes": "Adds Cancel bail and a Check for update button"
 }
