@@ -1,16 +1,11 @@
-/* Shared style for privacy.html and terms.html, matching the main site (Paper, Ember in dark mode). */
+/* Shared style for privacy.html and terms.html, matching the main site (Paper, light). */
 :root {
   --bgc: 243,239,231; --ink: 38,35,31;
   --bg: rgb(var(--bgc)); --line: rgba(var(--ink),0.10);
   --w95: rgba(var(--ink),0.95); --w88: rgba(var(--ink),0.88); --w70: rgba(var(--ink),0.72);
   --w50: rgba(var(--ink),0.60); --w40: rgba(var(--ink),0.50); --w30: rgba(var(--ink),0.40);
   --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  color-scheme: light dark;
-}
-/* Ember when the visitor's system is dark, as in the app. */
-@media (prefers-color-scheme: dark) {
-  :root { --bgc: 24,21,20; --ink: 236,230,225; --line: rgba(var(--ink),0.08);
-          --w50: rgba(var(--ink),0.55); --w40: rgba(var(--ink),0.42); --w30: rgba(var(--ink),0.32); }
+  color-scheme: light;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { background: var(--bg); color: var(--w70); font: 16px/1.65 var(--font); -webkit-font-smoothing: antialiased; }

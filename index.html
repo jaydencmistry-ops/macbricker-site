@@ -22,7 +22,7 @@
 <meta name="twitter:image" content="https://macbricker.co.uk/img/og.png?v=4">
 <meta name="twitter:image:alt" content="MacBricker: Screen time you can&#39;t cheat. The block screen with a countdown.">
 <style>
-  /* Paper (light) by default, Ember when the visitor's system is dark: the app's two themes.
+  /* Paper, the app's light theme, for every visitor. Ember (dark) is kept for the block screen.
      --ink and --bgc are RGB triplets so any opacity can be mixed from them. */
   :root {
     --bgc: 243,239,231; --ink: 38,35,31; --panel: #ebe5da;
@@ -40,13 +40,7 @@
     --shadow: rgba(var(--ink),0.18);
     --radius: 12px;
     --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
-    color-scheme: light dark;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bgc: 24,21,20; --ink: 236,230,225; --panel: #1f1b1a;
-            --sleep: #9a86a8; --smart: #b48a6e; --free: #a9ad7f;
-            --card: rgba(var(--ink),0.03); --line: rgba(var(--ink),0.08); --shadow: rgba(0,0,0,0.6);
-            --w50: rgba(var(--ink),0.55); --w40: rgba(var(--ink),0.42); --w30: rgba(var(--ink),0.32); }
+    color-scheme: light;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   [hidden] { display: none !important; }
@@ -111,7 +105,7 @@
           box-shadow: 0 30px 90px var(--shadow); align-self: center; }
   .shot picture, .shot img { display: block; width: 100%; height: auto; }
   .brand picture { display: flex; }
-  /* Light/Dark switch on the Setup preview. Starts on the visitor's own setting. */
+  /* Light/Dark switch on the Setup preview. Always starts on Light. */
   .shot.preview { position: relative; }
   .shot.preview img.dark, .shot.preview.is-dark img.light { display: none; }
   .shot.preview.is-dark img.dark { display: block; }
@@ -198,7 +192,7 @@
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top"><picture><source srcset="img/icon-dark.png" media="(prefers-color-scheme: dark)"><img src="img/icon.png" alt=""></picture>MacBricker</a>
+    <a class="brand" href="#top"><picture><img src="img/icon.png" alt=""></picture>MacBricker</a>
     <div class="links">
       <a href="#what">What it does</a>
       <a href="#install">Install</a>
@@ -339,7 +333,7 @@
 </dialog>
 
 <script>
-  // Setup preview: Light/Dark switch, starting from the visitor's system appearance.
+  // Setup preview: Light/Dark switch, always starting on Light.
   (() => {
     const fig = document.querySelector('.shot.preview');
     if (!fig) return;
@@ -348,7 +342,7 @@
       fig.querySelectorAll('.mode button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
     };
     fig.querySelectorAll('.mode button').forEach(b => b.addEventListener('click', () => set(b.dataset.mode)));
-    set(matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    set('light');
   })();
   // Live replica of the block screen: counts down a 2 h 13 m block, then starts again.
   const total = 8000, start = 5000;
