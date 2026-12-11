@@ -1,5 +1,5 @@
 {
-  "version": "2.17",
-  "url": "https://macbricker.co.uk/downloads/MacBricker-2.17.dmg",
-  "notes": "Shorter first run, right-click to add blocks, and clear messages if activating fails"
+  "version": "2.18",
+  "url": "https://macbricker.co.uk/downloads/MacBricker-2.18.dmg",
+  "notes": "Opens full screen, and typed block times now stick when you press Return"
 }
