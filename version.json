@@ -1,5 +1,5 @@
 {
-  "version": "2.16",
-  "url": "https://macbricker.co.uk/downloads/MacBricker-2.16.dmg",
-  "notes": "Sleep block vetoes are capped at 3 a month and smart block pauses at 6 a month"
+  "version": "2.17",
+  "url": "https://macbricker.co.uk/downloads/MacBricker-2.17.dmg",
+  "notes": "Shorter first run, right-click to add blocks, and clear messages if activating fails"
 }

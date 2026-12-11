@@ -19,14 +19,11 @@ During the blocked hours, a dark full-screen block screen covers every display. 
    ```bash
    ./build.sh
    ```
-4. **Open `build/MacBricker Setup.app`.** The first time, it walks you through setup one question per screen:
-   1. **Welcome** and **How it works** (sleep block, smart block, time off).
-   2. **Your way out:** someone else holds the key (a second admin account, recommended), only you during a daily change window, or just trying it out (testing mode with the ⌃⌥⌘B bail). Continue stays off until the second admin account exists, if you pick that.
-   3. **Sleep block:** school nights, every night, or your own times, set by dragging the bars on the timeline under the choices. An overnight block belongs to the day it starts on.
-   4. **Smart block** (skippable): yes or not now, and when, with the same draggable timeline.
-   5. **Goals**, **Connect Claude** (paste the key and press **Test key**; Continue waits for a working key) and **Rules** (Standard, Extra strict or No negotiating). These drop out if you skip smart block.
-   6. **Activate:** a summary with a **Change** link on each line, previews, then **Activate**, which asks for an admin password.
-   7. **Permissions** (browser automation and window titles) and **Done**.
+4. **Open `build/MacBricker Setup.app`.** The first time, three short screens explain the app (**Welcome**, **How it works** and **Setting up**), then **Set it up** opens the main window with a **Not active yet** banner. Nothing is blocked until you press **Activate**:
+   1. **Schedule:** drag the bars (or right-click a day) to set your sleep block and smart hours. School nights 22:30 to 06:30 and after-school smart hours are filled in to start.
+   2. **Smart block:** goals and an Anthropic API key, or remove the smart hours if you only want the sleep block. Activate stays off while smart hours are set without a key.
+   3. **Settings:** your way out. A first install starts in **testing mode** (⌃⌥⌘B bail) with a change window; once you trust it, turn testing mode off and pick an exempt admin account whose password someone else keeps, or rely on the change window.
+   4. **Activate** (in the banner or the footer) asks for an admin password once. If the install fails, the reason appears in an alert.
 
    Setup also copies itself to `/Applications/MacBricker Setup.app` so you can change things later. Every change goes through the admin password prompt.
 5. **Lock it in:** make your everyday account a **Standard** user, and give the exempt account's password to someone else. Leave Remote Login (SSH) off.
@@ -34,7 +31,7 @@ During the blocked hours, a dark full-screen block screen covers every display. 
 ## Changing things later
 
 Open **MacBricker Setup** from Applications. Once active it has four tabs:
-- **Schedule:** the week as a timeline, with sleep blocks, smart hours and booked free time colour coded (the change window is set in Settings), and a "Now" line on today's row (it only marks the time and can't be moved). Drag a bar to move it, up or down to another day too (only that day moves), or drag its ends to change the times (in 10 minute steps, with the time shown above the bar as you drag). Drag a colour from the key below the week onto a day to add a block there. Click a bar to see its times and days underneath: type a new start or end time (22:30, 2230 or 22) and press Return, or keep dragging. Delete removes the selected block. Remove a day with its ×, or use **Add days** to tick several days or a group at once (every day, weekdays, school nights, weekends). A day has one sleep block, so adding a day to one sleep block takes it from another. Click anywhere off a bar to deselect it. Cmd-Z undoes a change and Shift-Cmd-Z redoes it. While settings are open, drag Free time onto a day to book it straight away for the next time that day comes round (move, resize or delete it like any bar); when they're locked, dropping it opens a request on the Time off tab instead.
+- **Schedule:** the week as a timeline, with sleep blocks, smart hours and booked free time colour coded (the change window is set in Settings), and a "Now" line on today's row (it only marks the time and can't be moved). Drag a bar to move it, up or down to another day too (only that day moves), or drag its ends to change the times (in 10 minute steps, with the time shown above the bar as you drag). Drag a colour from the key below the week onto a day to add a block there, or right-click (Control-click) a day to add one where you clicked; right-clicking a bar also offers to remove it. Click a bar to see its times and days underneath: type a new start or end time (22:30, 2230 or 22) and press Return, or keep dragging. Delete removes the selected block. Remove a day with its ×, or use **Add days** to tick several days or a group at once (every day, weekdays, school nights, weekends). A day has one sleep block, so adding a day to one sleep block takes it from another. Click anywhere off a bar to deselect it. Cmd-Z undoes a change and Shift-Cmd-Z redoes it. While settings are open, drag Free time onto a day to book it straight away for the next time that day comes round (move, resize or delete it like any bar); when they're locked, dropping it opens a request on the Time off tab instead.
 - **Smart block:** goals, API key, negotiating, the weekly spend notice and the saved apps and sites.
 - **Time off:** ask Claude to pause smart block, or to lift one sleep block.
 - **Settings:** change window, exempt account, testing mode, timezone, appearance (System, Light or Dark: Paper and Ember), Check for updates, Bail and Uninstall.
