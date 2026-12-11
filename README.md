@@ -37,7 +37,7 @@ Open **MacBricker Setup** from Applications. Once active it has four tabs:
 - **Schedule:** the week as a timeline, with sleep blocks, smart hours and booked free time colour coded (the change window is set in Settings), and a "Now" line on today's row (it only marks the time and can't be moved). Drag a bar to move it, or drag its ends to change the times (in 15 minute steps). Drag a colour from the key below the week onto a day to add a block there. Click a bar to see its times and days underneath: type a new start or end time (22:30, 2230 or 22) and press Return, or keep dragging. Delete removes the selected block. Remove a day with its ×, or use **Add days** to tick several days or a group at once (every day, weekdays, school nights, weekends). A day has one sleep block, so adding a day to one sleep block takes it from another. Click anywhere off a bar to deselect it. Cmd-Z undoes a change and Shift-Cmd-Z redoes it. While settings are open, drag Free time onto a day to book it straight away for that day this week (move, resize or delete it like any bar); when they're locked, dropping it opens a request on the Time off tab instead.
 - **Smart block:** goals, API key, negotiating, the weekly spend notice and the saved apps and sites.
 - **Time off:** ask Claude to pause smart block, or to lift one sleep block.
-- **Settings:** change window, exempt account, testing mode, timezone, appearance (System, Light or Dark: Paper and Ember), Bail and Uninstall.
+- **Settings:** change window, exempt account, testing mode, timezone, appearance (System, Light or Dark: Paper and Ember), Check for updates, Bail and Uninstall.
 
 Outside the change window everything that changes the schedule is greyed out. Edit, then click **Save changes**; it saves every tab, not just the one open.
 
@@ -46,6 +46,15 @@ Outside the change window everything that changes the schedule is greyed out. Ed
 - **Scripts:** the root install and uninstall scripts check the installed schedule's window too, so going around the app doesn't help.
 - **Exempt account:** can change things at any time. That's the emergency route.
 - **Limit:** the window can't stop someone who has the admin password and edits the files directly with `sudo`. It's only fully binding if someone else holds the admin password.
+
+## Updating
+
+- **Finding out:** once a day the blocker fetches `https://macbricker.co.uk/version.json` (nothing about you is sent). When a newer version is listed it shows a notice once, with a **Download** button. **Settings > Check for updates** turns this off (written as `updates off` in `schedule.conf`). Setup also says on the Settings tab when a newer version is out.
+- **Installing:** open the new download. Because MacBricker is already installed, Setup skips onboarding, loads your schedule and settings, and shows **Update to X** at the top. **Update** installs the new version with the installed schedule, API key and testing/release mode exactly as they are, and replaces the old app and the old Setup in Applications.
+- **Change window:** an update that changes nothing but the app works outside the window. `install.sh` only skips the window check when the schedule file is byte-for-byte the installed one and the mode is the same; anything else still has to wait for the window.
+- **Tidying up:** after updating, **Move installers to Bin** bins every `MacBricker*.dmg` (and any `MacBricker Setup.app`) in Downloads, reopens Setup from Applications and ejects the disk image.
+- **Older copies:** an older Setup won't save over a newer install, so an old download can't downgrade MacBricker by accident.
+- **Releasing (for me):** bump `CFBundleShortVersionString` in both `bundle/*.plist`, run `build.sh`, put the DMG in the site's `downloads/`, then update `version.json` (version, DMG link, one line of notes) and the download links in `index.html`.
 
 ## Smart block (Claude)
 
