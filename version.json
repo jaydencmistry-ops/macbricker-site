@@ -1,5 +1,5 @@
 {
-  "version": "2.15",
-  "url": "https://macbricker.co.uk/downloads/MacBricker-2.15.dmg",
-  "notes": "Free time on any day of the coming week, drag bars between days, 10 minute snap with a time tag, and smart block warns after 2 off-task checks"
+  "version": "2.16",
+  "url": "https://macbricker.co.uk/downloads/MacBricker-2.16.dmg",
+  "notes": "Sleep block vetoes are capped at 3 a month and smart block pauses at 6 a month"
 }
