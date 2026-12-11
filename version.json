@@ -1,5 +1,5 @@
 {
-  "version": "2.24",
-  "url": "https://macbricker.co.uk/downloads/MacBricker-2.24.dmg",
-  "notes": "Trademark and licence notices. Also: smart block locks straight away on trolling explanations"
+  "version": "2.25",
+  "url": "https://macbricker.co.uk/downloads/MacBricker-2.25.dmg",
+  "notes": "Smart block can now use a ChatGPT (OpenAI) API key as well as Claude"
 }

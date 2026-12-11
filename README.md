@@ -21,7 +21,7 @@ During the blocked hours, a dark full-screen block screen covers every display. 
    ```
 4. **Open `build/MacBricker.app`.** The first time, three short screens explain the app (**Welcome**, **How it works** and **Setting up**), then **Set it up** opens the main window with a **Not active yet** banner. Nothing is blocked until you press **Activate**:
    1. **Schedule:** drag the bars (or right-click a day) to set your sleep block and smart hours. School nights 22:30 to 06:30 and after-school smart hours are filled in to start.
-   2. **Smart block:** goals and an Anthropic API key, or remove the smart hours if you only want the sleep block. Activate stays off while smart hours are set without a key.
+   2. **Smart block:** goals and a Claude (Anthropic) or ChatGPT (OpenAI) API key, or remove the smart hours if you only want the sleep block. Activate stays off while smart hours are set without a key.
    3. **Settings:** your way out. A first install starts in **testing mode** (⌃⌥⌘B bail) with a change window; once you trust it, turn testing mode off and pick an exempt admin account whose password someone else keeps, or rely on the change window.
    4. **Activate** (in the banner or the footer) asks for an admin password once. If the install fails, the reason appears in an alert.
 
@@ -57,6 +57,8 @@ Outside the change window everything that changes the schedule is greyed out. Ed
 
 Separate from the hard sleep block. In Setup, add **smart hours** (e.g. 14:00-10:00 with the sleep block 23:00-06:00 inside it; the sleep block always wins), your **goals**, and an **Anthropic API key** from platform.claude.com (billed separately from a Claude subscription, roughly $1-3 a month). The **How to get one** button next to the key box walks through creating one.
 
+**ChatGPT instead (new in 2.25, less tested):** paste an OpenAI key (`sk-…`, from platform.openai.com) instead. Checks then go to `gpt-6-luna`, explanations and free time to `gpt-6.2-sol` and vetoes to `gpt-6.3-astra`, through OpenAI's Responses API with the same prompts. A key starting `sk-ant-` goes to Claude and `mbs_` to the MacBricker subscription.
+
 During smart hours, about once a minute (at random 40-80 s gaps, so checks can't be timed):
 1. MacBricker reads the front app, its window title and, for Safari and Chrome-family browsers, the tab URL. No screenshots. Common work apps (Xcode, VS Code, Terminal, Obsidian, Notes, Office, Preview...) are skipped without an API call.
 2. **Saved list first.** Each app (by bundle ID) and website (by host, so `www.`/`old.`/`m.` share one entry) gets a saved label: **productive**, **either** or **unproductive**. Productive and unproductive ones are settled from the list with no API call. "Either" (YouTube, Google search, Reddit, Discord...) and anything new go to Claude. Under an approved explanation, unproductive sites are still sent to Claude, since the exception might cover them. Labels are re-asked after 30 days, and cleared when you change your goals. The list lives in `~/Library/Application Support/MacBricker/categories.json`; Setup's **Saved apps and sites** (in the smart card, only while settings are unlocked) shows it, lets you change a label or forget one (Claude labels it again next time).
@@ -72,7 +74,7 @@ During smart hours, about once a minute (at random 40-80 s gaps, so checks can't
 - Internet working but Claude unreachable (e.g. `api.anthropic.com` blocked), or the key revoked: counts as unproductive, so smart hours end in cooldowns until it's fixed in the change window. A revoked key also shows a notice (once a day).
 - **Out of credit or over the Console spend limit:** a notice appears straight away with an **Open Console** button. Until you top up (which doesn't need the change window), it runs on the saved list as above. Explanations, free time and vetoes say so too.
 
-**Spend:** MacBricker estimates its own spend from the token counts in each reply (a normal API key can't read your balance). Setup shows this week's and the last 30 days' estimate, and **Weekly cost summary** (on by default) shows a notice once a week. The real figure is always at platform.claude.com.
+**Spend:** MacBricker estimates its own spend from the token counts in each reply (a normal API key can't read your balance). Setup shows this week's and the last 30 days' estimate, and **Weekly cost summary** (on by default) shows a notice once a week. The real figure is always at platform.claude.com (or platform.openai.com for a ChatGPT key).
 
 **Log:** when smart block pauses or resumes (bail, free time, hard block, end of smart hours), and everything else (verdicts, warnings, explanations and replies, cooldowns, free time) goes to `~/Library/Logs/MacBricker-smart.log`. Open it from Setup with **Smart block log**.
 
@@ -120,6 +122,8 @@ Saved in `schedule.conf` as `negotiation strict` or `negotiation off` (no line =
 ## Sharing
 
 `./build.sh` also makes `build/MacBricker-<version>.dmg` (about 2 MB): the app, an Applications shortcut and `dist/Readme.txt`. It runs on macOS 14 or later, on Apple Silicon and Intel. Send the DMG by AirDrop, Drive or anywhere else.
+
+**Legal notices in every app:** each of the three apps (MacBricker, and the test and release blockers inside it) carries `Contents/Resources/LICENSE.txt`, `Contents/Resources/AI-ANALYSIS-RESTRICTION.txt` and an `AIAnalysisRestriction` key in its `Info.plist`, so the restriction travels even when only the `.app` is shared. The bundle root (next to `Contents/`) can't hold a file: codesign refuses it as "unsealed contents".
 
 It isn't notarized (that needs the $99/year Apple Developer Program), so the first open shows "can't verify". Recipients click Done, then **System Settings > Privacy & Security > Open Anyway**. install.sh strips the quarantine flag from what it installs, so launchd can still start the blocker. Each person brings their own API key.
 
