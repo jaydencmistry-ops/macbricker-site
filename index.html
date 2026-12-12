@@ -285,7 +285,7 @@
       <button class="btn small" type="button" data-report="idea">Suggest an improvement</button>
     </div>
   </div>
-  <div class="wrap legal">&copy; 2026 Jayden Mistry. All rights reserved. MacBricker&trade; is a trademark of Jayden Mistry. Licensed under the Terms of Service: no copying, decompiling, reverse engineering, or using AI tools to extract or recreate the app. &middot; <a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms of service</a></div>
+  <div class="wrap legal">&copy; 2026 Jayden Mistry. All rights reserved. MacBricker&trade; is a trademark of Jayden Mistry. Licensed under the Terms of Service: no copying, decompiling, reverse engineering, or using AI tools to extract or recreate the app. &middot; <a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms of service</a><span id="dlCount" hidden> &middot; <span id="dlNum"></span> downloads</span></div>
 </footer>
 
 <dialog id="reportDialog" aria-labelledby="reportTitle">
@@ -419,9 +419,23 @@
   if (REVIEWS_URL) {
     fetch(REVIEWS_URL, { signal: AbortSignal.timeout(30000) })
       .then(r => r.json())
-      .then(d => showReviews(Array.isArray(d.reviews) ? d.reviews : []))
+      .then(d => {
+        showReviews(Array.isArray(d.reviews) ? d.reviews : []);
+        // Hidden until the Sheet's script returns a count. The count starts from 2.
+        if (typeof d.downloads === 'number') {
+          document.getElementById('dlNum').textContent = (d.downloads + 2).toLocaleString('en-GB');
+          document.getElementById('dlCount').hidden = false;
+        }
+      })
       .catch(() => {}); // leave the empty card if the Sheet can't be reached
   }
+
+  // Count clicks on any DMG download button. Matches every version, so releases need no change here.
+  document.addEventListener('click', e => {
+    if (REVIEWS_URL && e.target.closest('a[href$=".dmg"]')) {
+      navigator.sendBeacon(REVIEWS_URL, JSON.stringify({ action: 'download' }));
+    }
+  });
 
   const starBtns = [...document.querySelectorAll('#stars button')];
   function setRating(v) {
