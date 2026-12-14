@@ -1,7 +1,7 @@
 {
-  "version": "2.27",
-  "url": "https://macbricker.co.uk/downloads/MacBricker-2.27.dmg",
-  "notes": "Social media lock opens its page without a file prompt and pauses during bail",
+  "version": "2.28",
+  "url": "https://macbricker.co.uk/downloads/MacBricker-2.28.dmg",
+  "notes": "One last check before a cooldown locks, 6 explanations a day, and smart block keeps watching on a vetoed night",
   "windows": {
     "version": "0.1.1",
     "url": "https://macbricker.co.uk/downloads/WindowsShutter-0.1.1-beta.msi",
