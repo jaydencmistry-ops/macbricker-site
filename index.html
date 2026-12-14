@@ -188,18 +188,29 @@
     section { padding-top: 64px; }
   }
   @media (max-width: 520px) { .steps { grid-template-columns: 1fr; } }
+  nav .links a { white-space: nowrap; }
+  .brand { white-space: nowrap; }
+  @media (max-width: 520px) {
+    nav .wrap { gap: 12px; }
+    nav .links { gap: 14px; }
+    nav .wrap { padding: 0 16px; }
+    nav .links .long { display: none; }
+    nav .links a.btn.small { padding: 7px 12px; }
+    .brand img { width: 24px; height: 24px; }
+  }
+  @media (max-width: 359px) { nav .brand-name { display: none; } }
 </style>
 </head>
 <body>
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top"><picture><img src="img/icon.png" alt=""></picture>MacBricker</a>
+    <a class="brand" href="#top"><picture><img src="img/icon.png" alt=""></picture><span class="brand-name">MacBricker</span></a>
     <div class="links">
       <a href="#what">What it does</a>
       <a href="#install">Install</a>
       <a href="#reviews">Reviews</a>
-      <a href="windows.html">Windows Shutter <span class="beta-tag">Beta</span></a>
+      <a href="windows.html">Windows<span class="long"> Shutter</span> <span class="beta-tag">Beta</span></a>
       <a class="btn small primary" href="downloads/MacBricker-2.27.dmg" download>Download</a>
     </div>
   </div>
