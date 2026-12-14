@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy · MacBricker</title>
-<meta name="description" content="What data MacBricker and macbricker.co.uk collect, why, and who it goes to.">
+<meta name="description" content="What data MacBricker, Windows Shutter and macbricker.co.uk collect, why, and who it goes to.">
 <meta name="copyright" content="© 2026 Jayden Mistry. All rights reserved.">
 <link rel="icon" type="image/png" href="img/icon.png">
 <link rel="stylesheet" href="legal.css">
@@ -14,26 +14,43 @@
 <main class="wrap doc">
   <span class="label">Legal</span>
   <h1>Privacy policy</h1>
-  <p class="updated">Last updated 11 December 2026</p>
+  <p class="updated">Last updated 14 December 2026</p>
 
-  <p>MacBricker is made by Jayden Mistry ("we", "us"). This policy explains what the MacBricker app and the macbricker.co.uk website collect, why, and who it is shared with. The short version: the app keeps everything on your Mac unless you turn on Smart Block, and the website only receives what you type into its forms.</p>
+  <p>MacBricker is made by Jayden Mistry ("we", "us"). This policy explains what the MacBricker app (Mac), the Windows Shutter app (Windows, beta) and the macbricker.co.uk website collect, why, and who it is shared with. The short version: the apps keep everything on your computer unless you turn on Smart Block, and the website only receives what you type into its forms.</p>
 
   <h2>The MacBricker app</h2>
   <h3>Without Smart Block</h3>
-  <p>The sleep block runs entirely on your Mac. Your schedule, settings and logs are stored in local files on your Mac. The app contains no analytics or tracking, and sends nothing to us apart from the daily update check described below.</p>
+  <p>The sleep block runs entirely on your computer. Your schedule, settings and logs are stored in local files on your computer. The app contains no analytics or tracking, and sends nothing to us apart from the daily update check described below.</p>
   <p>To tell whether your Mac is offline, the app may occasionally load a small test page from apple.com. This sends no information about you beyond what any web request does (such as your IP address).</p>
   <p>Once a day the app checks macbricker.co.uk for a newer version by loading a small file that lists the latest version number. Like any visit to the website, this request is received by our host, GitHub Pages (see below), which records technical information such as your IP address. The app sends nothing else, and you can turn this off in Setup under Settings, Check for updates.</p>
 
   <h3>With Smart Block (optional)</h3>
-  <p>Smart Block is off unless you turn it on and enter your own Anthropic API key. When it is on, during the hours you choose, the app checks what you are doing against your goals by sending the following to Anthropic's Claude API:</p>
+  <p>Smart Block is off unless you turn it on and enter an API key. When it is on, during the hours you choose, the app checks what you are doing against your goals by sending the following to an AI provider:</p>
   <ul>
     <li>the name of the app in front, its window title and, for supported browsers, the address of the current tab;</li>
     <li>the goals you enter in setup;</li>
     <li>any explanation you type when you challenge a block, and any free-time or exception request you make.</li>
   </ul>
-  <p>This is sent directly from your Mac to Anthropic using your API key. It never passes through us and we cannot see it. Anthropic handles it under its own terms and privacy policy, which you agree to when you create an API key. Your API key is stored on your Mac and is only sent to Anthropic.</p>
-  <p>Smart Block needs macOS permissions (such as Accessibility and browser Automation) to read window titles and tab addresses. You can withdraw these at any time in System Settings, which stops Smart Block from working.</p>
-  <p>The app keeps a local log of Smart Block decisions and API usage on your Mac so you can see what happened. It stays on your Mac.</p>
+  <p>Which company receives it depends on your key:</p>
+  <ul>
+    <li><b>A Claude key</b> (starting <code>sk-ant-</code>): sent directly from your computer to Anthropic's API. See <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a> and its <a href="https://privacy.anthropic.com/">API data usage terms</a>.</li>
+    <li><b>A ChatGPT key</b> (other keys starting <code>sk-</code>): sent directly from your computer to OpenAI's API. See <a href="https://openai.com/policies/privacy-policy/">OpenAI's privacy policy</a> and <a href="https://openai.com/enterprise-privacy/">how OpenAI handles API data</a>.</li>
+    <li><b>A MacBricker subscription key</b> (starting <code>mbs_</code>), if we offer subscriptions: sent to our server (a Cloudflare Worker run by us), which forwards it to Anthropic. Our server keeps only your account token, subscription status, a random device ID made by the app (not from your hardware) and token counts for the daily limit. It does not keep what you were doing. Payments are handled by Stripe; we never see your card details.</li>
+  </ul>
+  <p>With your own key, nothing passes through us and we cannot see it. The provider handles it under its own terms and privacy policy, which you agree to when you create an API key. Your API key is stored on your computer and only sent to that provider (or to our server, for a subscription key).</p>
+  <p>On a Mac, Smart Block needs macOS permissions (such as Accessibility and browser Automation) to read window titles and tab addresses. You can withdraw these at any time in System Settings, which stops Smart Block from working.</p>
+  <p>The app keeps a local log of Smart Block decisions and API usage on your computer so you can see what happened. It stays on your computer.</p>
+
+  <h3>Windows Shutter (beta)</h3>
+  <p>Windows Shutter works like MacBricker, with these Windows differences:</p>
+  <ul>
+    <li><b>Where things are kept:</b> your schedule, Smart Block state, logs and a record of attempts to get round it (the tamper record) are kept in <code>C:\ProgramData\WindowsShutter</code> on your PC, written by the Windows Shutter service. Your API key is encrypted with Windows' data protection and only the system account can read it. Nothing here is sent to us.</li>
+    <li><b>The service:</b> a Windows service runs as the system account so the block can't be closed. It reads which account is signed in, which app is in front and, for Chrome, Edge and Opera, the address of the current tab, using Windows' accessibility interface (UI Automation). It takes no screenshots and doesn't record keystrokes. During a block it intercepts keys like the Windows key and Alt+Tab so they can't switch away; it doesn't store them.</li>
+    <li><b>Browser settings:</b> while installed it turns off secure DNS in Chrome and Edge by policy, and during a social media lock adds the sites you listed to the Windows hosts file. Both are removed when you uninstall through Setup.</li>
+    <li><b>Offline check:</b> to tell whether your PC is offline it may load Microsoft's connectivity test page (msftconnecttest.com), as Windows itself does.</li>
+    <li><b>Logs for testing:</b> Setup can save your logs to a zip file on your Desktop. It's only sent to anyone if you choose to send it, and it never includes your API key.</li>
+    <li><b>Update check:</b> the same daily check of macbricker.co.uk as MacBricker, which you can turn off.</li>
+  </ul>
 
   <h2>The website</h2>
   <h3>Visiting the site</h3>
@@ -51,7 +68,7 @@
   <p>We use form submissions to fix problems, improve MacBricker, reply to you and, for reviews you have agreed to share, show them on the site. Under UK data protection law our lawful bases are our legitimate interest in running and improving MacBricker and, for published reviews, your consent. We do not sell your information or use it for advertising.</p>
 
   <h2>How long we keep it</h2>
-  <p>We keep form messages and reviews only as long as they are useful, and delete them on request. Data kept on your Mac by the app stays until you delete it or uninstall MacBricker.</p>
+  <p>We keep form messages and reviews only as long as they are useful, and delete them on request. Data kept on your computer by the apps stays until you delete it or uninstall the app.</p>
 
   <h2>Your rights</h2>
   <p>You can ask to see, correct or delete information you have sent us, withdraw consent to a published review, or object to how we use it. Email <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a>. If you are unhappy with how we handle your data you can complain to the Information Commissioner's Office (ico.org.uk).</p>
@@ -65,6 +82,6 @@
   <h2>Contact</h2>
   <p>Jayden Mistry, <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a>.</p>
 </main>
-<footer><div class="wrap">&copy; 2026 Jayden Mistry. All rights reserved. MacBricker&trade; is a trademark of Jayden Mistry. &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></div></footer>
+<footer><div class="wrap">&copy; 2026 Jayden Mistry. All rights reserved. MacBricker&trade; and Windows Shutter&trade; are trademarks of Jayden Mistry. &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></div></footer>
 </body>
 </html>

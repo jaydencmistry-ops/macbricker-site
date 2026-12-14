@@ -67,6 +67,8 @@
   .btn.primary:hover { background: rgba(var(--ink),0.85); }
   nav .links a.btn.primary { color: var(--bg); }
   .btn.small { padding: 7px 16px; font-size: 13px; }
+  .beta-tag { display: inline-block; margin-left: 4px; padding: 1px 6px; border: 1px solid rgba(var(--ink),0.45); border-radius: 4px;
+              font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; vertical-align: 1px; color: var(--w70); }
 
   .label { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--w40); }
   h1 { font-size: clamp(38px, 5vw, 58px); line-height: 1.05; font-weight: 600; letter-spacing: -0.03em; color: var(--w95); }
@@ -182,7 +184,7 @@
   @media (max-width: 860px) {
     .hero, .grid, .what { grid-template-columns: 1fr; }
     .steps { grid-template-columns: 1fr 1fr; }
-    nav .links a:not(.btn) { display: none; }
+    nav .links a:not(.btn):not([href="windows.html"]) { display: none; }
     section { padding-top: 64px; }
   }
   @media (max-width: 520px) { .steps { grid-template-columns: 1fr; } }
@@ -197,6 +199,7 @@
       <a href="#what">What it does</a>
       <a href="#install">Install</a>
       <a href="#reviews">Reviews</a>
+      <a href="windows.html">Windows Shutter <span class="beta-tag">Beta</span></a>
       <a class="btn small primary" href="downloads/MacBricker-2.27.dmg" download>Download</a>
     </div>
   </div>

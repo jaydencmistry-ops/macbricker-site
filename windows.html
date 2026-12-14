@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows Shutter™ (Beta) · MacBricker for Windows 11</title>
+<meta name="copyright" content="© 2026 Jayden Mistry. All rights reserved.">
+<meta name="description" content="Windows Shutter is the Windows 11 version of MacBricker, in beta testing. How to install an unsigned beta, and where it falls short of MacBricker.">
+<link rel="icon" type="image/png" href="img/icon.png">
+<style>
+  /* Same Paper look as index.html. */
+  :root {
+    --bgc: 243,239,231; --ink: 38,35,31; --panel: #ebe5da;
+    --sleep: #5d6f8f; --smart: #8b9a68; --free: #c59a5e; --ember: #181514; --ember-ink: 236,230,225;
+    --bg: rgb(var(--bgc)); --card: rgba(var(--ink),0.035); --line: rgba(var(--ink),0.10);
+    --w95: rgba(var(--ink),0.95); --w88: rgba(var(--ink),0.88); --w70: rgba(var(--ink),0.72);
+    --w50: rgba(var(--ink),0.60); --w40: rgba(var(--ink),0.50); --w30: rgba(var(--ink),0.40);
+    --radius: 12px; --font: "Helvetica Neue", Helvetica, Arial, sans-serif; color-scheme: light;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--w88); font: 16px/1.55 var(--font); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(var(--bgc),0.82); border-bottom: 1px solid var(--line);
+        backdrop-filter: saturate(150%) blur(16px); -webkit-backdrop-filter: saturate(150%) blur(16px); }
+  nav .wrap { display: flex; align-items: center; height: 60px; gap: 28px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; color: var(--w95); }
+  .brand img { width: 28px; height: 28px; border-radius: 7px; }
+  nav .links { display: flex; align-items: center; gap: 24px; margin-left: auto; font-size: 14px; }
+  nav .links a { text-decoration: none; color: var(--w50); }
+  nav .links a:hover, nav .links a.on { color: var(--w95); }
+  .beta-tag { display: inline-block; margin-left: 4px; padding: 1px 6px; border: 1px solid rgba(var(--ink),0.45); border-radius: 4px;
+              font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; vertical-align: 1px; color: var(--w70); }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 22px; border-radius: 999px; font: 500 15px var(--font);
+         text-decoration: none; cursor: pointer; background: rgba(var(--ink),0.07); color: var(--w95); border: 1px solid var(--line); }
+  .btn:hover { background: rgba(var(--ink),0.12); }
+  .btn.primary { background: rgb(var(--ink)); color: var(--bg); border-color: transparent; }
+  nav .links a.btn.primary { color: var(--bg); }
+  .btn.small { padding: 7px 16px; font-size: 13px; }
+  .label { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--w40); }
+  h1 { font-size: clamp(38px, 5vw, 58px); line-height: 1.05; font-weight: 600; letter-spacing: -0.03em; color: var(--w95); }
+  h2 { font-size: clamp(26px, 3vw, 34px); line-height: 1.15; font-weight: 600; letter-spacing: -0.02em; color: var(--w95); margin-bottom: 24px; }
+  h3 { font-size: 17px; font-weight: 600; color: var(--w95); margin-bottom: 6px; }
+  .lede { font-size: 18px; color: var(--w50); }
+  section { padding: 80px 0 0; }
+  .hero { padding: 64px 0 0; max-width: 760px; }
+  .hero .lede { margin: 18px 0 28px; }
+  .hero .eyebrow { display: block; margin-bottom: 16px; }
+  .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+  .fine { margin-top: 14px; font-size: 13px; color: var(--w30); }
+  /* The beta warning: a hard ink box, like the app's stamp. */
+  .beta { margin-top: 36px; border: 2px solid rgb(var(--ink)); padding: 22px 24px; max-width: 760px; }
+  .beta b { color: var(--w95); }
+  .beta p + p { margin-top: 8px; }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(3, 1fr); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+  .card p { color: var(--w50); font-size: 15px; }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-bottom: 12px; }
+  ol.install { list-style: none; counter-reset: s; display: grid; gap: 14px; max-width: 820px; }
+  ol.install > li { counter-increment: s; display: grid; grid-template-columns: 40px 1fr; gap: 6px 14px;
+                    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; }
+  ol.install > li::before { content: counter(s); grid-row: span 2; display: grid; place-items: center; width: 30px; height: 30px;
+                    border-radius: 50%; background: rgb(var(--ink)); color: var(--bg); font-size: 13px; font-weight: 600; }
+  ol.install b { color: var(--w95); }
+  ol.install p, ol.install ul { color: var(--w70); font-size: 15px; }
+  ol.install ul { padding-left: 18px; margin-top: 6px; }
+  ol.install li li { margin-bottom: 4px; }
+  .path { font-weight: 600; color: var(--w88); }
+  code { font: 13.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: rgba(var(--ink),0.06); padding: 1px 5px; border-radius: 4px; }
+  table { width: 100%; max-width: 900px; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+  th { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--w40); }
+  td:first-child { font-weight: 600; color: var(--w95); width: 26%; }
+  td { color: var(--w70); }
+  .note { margin-top: 16px; font-size: 14px; color: var(--w50); max-width: 820px; }
+  footer { margin-top: 88px; border-top: 1px solid var(--line); padding: 32px 0 40px; font-size: 12px; color: var(--w30); }
+  footer a { color: var(--w50); text-decoration: none; }
+  @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } nav .links a:not(.btn):not(.on) { display: none; } section { padding-top: 60px; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="./"><picture style="display:flex"><img src="img/icon.png" alt=""></picture>MacBricker</a>
+    <div class="links">
+      <a href="./">Mac</a>
+      <a class="on" href="windows.html">Windows Shutter <span class="beta-tag">Beta</span></a>
+      <a class="btn small primary" href="downloads/WindowsShutter-0.1.0-beta.msi" download>Download beta</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header class="hero" id="top">
+    <p class="label eyebrow">Windows 11 &middot; Beta testing version</p>
+    <h1>Windows Shutter. MacBricker for your PC.</h1>
+    <p class="lede">The same sleep block and smart block as MacBricker, rebuilt for Windows 11. Every display goes dark during the hours you set, and closing it doesn't help.</p>
+    <div class="ctas">
+      <a class="btn primary" href="downloads/WindowsShutter-0.1.0-beta.msi" download>Download the beta for Windows 11</a>
+      <a class="btn" href="#install">How to install</a>
+      <a class="btn" href="#short">Where it falls short</a>
+    </div>
+    <p class="fine">Free &middot; Version 0.1.0 beta &middot; 54 MB &middot; Windows 11, 64-bit &middot; Chrome, Edge and Opera<br>Read <a href="#install">How to install</a> first: Windows will warn you, because it isn't signed yet.</p>
+
+    <div class="beta" role="note">
+      <p><b>This is a beta.</b> Windows Shutter is new and hasn't had anything like the testing MacBricker has. Expect rough edges, and possibly a bug that stops it blocking or blocks when it shouldn't. Install it only if you're happy to test it, start in testing mode, and keep an administrator account you can sign in to.</p>
+      <p><b>It isn't code signed yet,</b> so Windows will warn you before it runs. The steps below say exactly what you'll see. Only download it from this site.</p>
+      <p>Something broken? In Setup, go to Settings &gt; <b>Save logs for testing</b> and email the file to <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a>.</p>
+    </div>
+  </header>
+
+  <section id="what">
+    <p class="label">What's the same</p>
+    <h2>Everything that makes MacBricker work.</h2>
+    <div class="grid">
+      <div class="card"><span class="dot" style="background:var(--sleep)"></span><h3>Sleep block</h3><p>Covers every display at the hours you choose. It runs as part of Windows, so ending it in Task Manager doesn't work, and trying too often signs you out.</p></div>
+      <div class="card"><span class="dot" style="background:var(--smart)"></span><h3>Smart block</h3><p>AI checks what's in front about once a minute against your goals. Drift off task and you get a 5 minute warning, then a 10 minute lock. Works with a Claude or a ChatGPT API key.</p></div>
+      <div class="card"><span class="dot" style="background:var(--free)"></span><h3>Time off</h3><p>Ask the AI for free time or to lift one sleep block. It decides if the reason is fair, within hard limits set in code.</p></div>
+    </div>
+    <p class="note">Same schedule, same change window, same warning panels and the same Setup app, in Paper (light) and Ember (dark). Any API key: a Claude key from <a href="https://platform.claude.com">platform.claude.com</a> or a ChatGPT key from <a href="https://platform.openai.com">platform.openai.com</a>. A ChatGPT Plus or Claude subscription doesn't cover the API; it's pay-as-you-go, roughly $1 to $3 a month.</p>
+  </section>
+
+  <section id="install">
+    <p class="label">Install</p>
+    <h2>Installing an unsigned beta, step by step.</h2>
+    <ol class="install">
+      <li>
+        <b>Check you're on Windows 11 and set up the accounts</b>
+        <p>Start &gt; Settings &gt; System &gt; About should say Windows 11. Then pick how strict you want it:</p>
+        <ul>
+          <li><b>Strict</b> (recommended): your everyday account is a <b>Standard user</b>, and a separate administrator account's password is kept by someone else, like a parent or a friend. Make one in <span class="path">Settings &gt; Accounts &gt; Other users &gt; Add account</span>, then change your own account's type to Standard user there.</li>
+          <li><b>Soft:</b> your account stays an administrator. You could force Windows Shutter open, but every time you do it's recorded and shown on the block screen.</li>
+        </ul>
+      </li>
+      <li>
+        <b>Turn off Smart App Control</b>
+        <p>Smart App Control blocks every app that isn't signed, with no way past it, so it has to be off. Open <span class="path">Start &gt; Windows Security &gt; App &amp; browser control &gt; Smart App Control settings</span> and choose <b>Off</b>. If it already says Off, skip this.</p>
+        <p>Turning it off makes Windows less strict about unknown apps in general. On older Windows 11 versions it couldn't be turned back on without resetting Windows; recent updates let you turn it back on, but Windows Shutter won't run while it's on. This step goes away once Windows Shutter is signed.</p>
+      </li>
+      <li>
+        <b>Download the installer</b>
+        <p>Your browser may say the file "isn't commonly downloaded". In Edge: hover the download, click <b>&hellip;</b> &gt; <b>Keep</b> &gt; <b>Show more</b> &gt; <b>Keep anyway</b>. In Chrome: click <b>Keep</b>.</p>
+        <p>Optional check: in PowerShell, <code>Get-FileHash .\WindowsShutter-0.1.0-beta.msi</code> should match the SHA-256 shown <a href="#get">below the download button</a>.</p>
+      </li>
+      <li>
+        <b>Run it and get past SmartScreen</b>
+        <p>Double-click the installer. A blue box says "Windows protected your PC". Click <b>More info</b>, check the app name is <b>WindowsShutter-0.1.0-beta.msi</b>, then click <b>Run anyway</b>.</p>
+      </li>
+      <li>
+        <b>Enter the administrator password</b>
+        <p>Windows asks for permission. On a Standard account it asks for an administrator's name and password: in strict mode, that's the person keeping it. Windows Shutter installs its service and opens Setup.</p>
+      </li>
+      <li>
+        <b>Set it up and Activate</b>
+        <p>Follow the welcome screens, choose Strict or Soft, drag your sleep block and smart hours into place, add your goals and API key if you want smart block, and press <b>Activate</b> (one more administrator password). Testing mode is on at first: <b>Ctrl+Alt+Win+B</b> pauses a block for 30 minutes. Turn it off in Settings once you trust it.</p>
+      </li>
+    </ol>
+    <p class="note">To uninstall: Setup &gt; Settings &gt; <b>Uninstall</b>, inside your change window (or from the exempt account). It puts back every Windows setting it changed. Uninstalling from Windows' Installed apps list won't work while it's active: that's on purpose.</p>
+  </section>
+
+  <section id="short">
+    <p class="label">Honest list</p>
+    <h2>Where it falls short of MacBricker.</h2>
+    <table>
+      <thead><tr><th>What</th><th>Windows Shutter beta</th></tr></thead>
+      <tbody>
+        <tr><td>Testing</td><td>Far less tested than MacBricker. Treat every block as something that might not hold, and tell us when it doesn't.</td></tr>
+        <tr><td>Signing</td><td>Not code signed: Smart App Control has to be off and SmartScreen warns on install. MacBricker only needs one "Open Anyway".</td></tr>
+        <tr><td>Browsers</td><td>Only Chrome, Edge and Opera can be read. During smart hours any other browser (Firefox, Brave, Vivaldi, and so on) counts as off task. Address bars are read through Windows' accessibility interface, which can miss in some browser states; then you're asked to explain.</td></tr>
+        <tr><td>Ctrl+Alt+Del</td><td>No app can block it. During a block Task Manager, Lock and Switch user are taken off its menu, but Sign out stays (the block is back when you sign in).</td></tr>
+        <tr><td>Administrator accounts</td><td>An administrator can undo anything, as on the Mac. On Windows it's more common for everyday accounts to be administrators, which is why soft mode records rather than stops.</td></tr>
+        <tr><td>Smart block</td><td>The part that reads your screen runs as you. Someone technical could fool smart block (not the sleep block, which runs as part of Windows).</td></tr>
+        <tr><td>Windows versions</td><td>Windows 11 only. Not Windows 10, and not Windows in S mode.</td></tr>
+        <tr><td>Size</td><td>About 54 MB to download, against MacBricker's 2 MB, because it carries its own copy of .NET.</td></tr>
+        <tr><td>Name</td><td>"Windows Shutter" is a working name. Windows is Microsoft's trademark, so it'll change before a full release.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="get">
+    <p class="label">Download</p>
+    <h2>Windows Shutter 0.1.0 beta.</h2>
+    <p class="lede" style="max-width:720px">Beta testing version for Windows 11. Read <a href="#install">the install steps</a> first, and send your logs to <a href="mailto:macbrickerofficial@gmail.com?subject=Windows%20Shutter%20beta">macbrickerofficial@gmail.com</a> when something breaks.</p>
+    <div class="ctas" style="margin-top:24px"><a class="btn primary" href="downloads/WindowsShutter-0.1.0-beta.msi" download>Download WindowsShutter-0.1.0-beta.msi (54 MB)</a></div>
+    <p class="note">SHA-256: <code style="word-break:break-all">6b8805987c5b114a062c6728c176e73d39ef92a209ed0e30298fae1f8dc2180a</code></p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Jayden Mistry. All rights reserved. MacBricker&trade; and Windows Shutter&trade; are trademarks of Jayden Mistry. Windows is a trademark of the Microsoft group of companies; Windows Shutter is not made or endorsed by Microsoft. Not affiliated with Anthropic or OpenAI. &middot; <a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms of service</a></div>
+</footer>
+</body>
+</html>
