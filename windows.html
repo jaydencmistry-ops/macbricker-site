@@ -14,7 +14,7 @@
     --sleep: #5d6f8f; --smart: #8b9a68; --free: #c59a5e; --ember: #181514; --ember-ink: 236,230,225;
     --bg: rgb(var(--bgc)); --card: rgba(var(--ink),0.035); --line: rgba(var(--ink),0.10);
     --w95: rgba(var(--ink),0.95); --w88: rgba(var(--ink),0.88); --w70: rgba(var(--ink),0.72);
-    --w50: rgba(var(--ink),0.60); --w40: rgba(var(--ink),0.50); --w30: rgba(var(--ink),0.40);
+    --w50: rgba(var(--ink),0.66); --w40: rgba(var(--ink),0.64); --w30: rgba(var(--ink),0.64);
     --radius: 12px; --font: "Helvetica Neue", Helvetica, Arial, sans-serif; color-scheme: light;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -91,6 +91,7 @@
     .brand img { width: 24px; height: 24px; }
   }
   @media (max-width: 359px) { nav .brand-name { display: none; } }
+  a:focus-visible, button:focus-visible, .btn:focus-visible { outline: 2px solid rgb(var(--ink)); outline-offset: 2px; }
 </style>
 </head>
 <body>

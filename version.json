@@ -1,7 +1,7 @@
 {
-  "version": "2.30",
-  "url": "https://macbricker.co.uk/downloads/MacBricker-2.30.dmg",
-  "notes": "Fixes Setup not opening when an older copy was left running or installed unreadable",
+  "version": "2.40",
+  "url": "https://macbricker.co.uk/downloads/MacBricker-2.40.dmg",
+  "notes": "UI improvements",
   "windows": {
     "version": "0.1.1",
     "url": "https://macbricker.co.uk/downloads/WindowsShutter-0.1.1-beta.msi",
