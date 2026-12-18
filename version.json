@@ -3,9 +3,9 @@
   "url": "https://macbricker.co.uk/downloads/MacBricker-2.40.dmg",
   "notes": "UI improvements",
   "windows": {
-    "version": "0.1.1",
-    "url": "https://macbricker.co.uk/downloads/WindowsShutter-0.1.1-beta.msi",
-    "sha256": "558a7abaa538f9f0ad10416bde505cf20fe5c417fed13c8768a670acdda5544d",
-    "notes": "Beta testing version. Final check before the lock, 6 explanations a day, smart block keeps watching on a vetoed night"
+    "version": "0.1.2",
+    "url": "https://macbricker.co.uk/downloads/WindowsShutter-0.1.2-beta.msi",
+    "sha256": "5a4098e714f5a55d530251f2af0174cce23b4ce9ad69b7918fc49109576c9c6d",
+    "notes": "Beta testing version. Bail shortcut fixed, plus a Bail link on the block screen that shows why if a bail is refused"
   }
 }
