@@ -3,9 +3,9 @@
   "url": "https://macbricker.co.uk/downloads/MacBricker-2.42.dmg",
   "notes": "Explanation boxes grow to show everything you type and clear once sent, plus newer AI models",
   "windows": {
-    "version": "0.1.4",
-    "url": "https://macbricker.co.uk/downloads/WindowsShutter-0.1.4-beta.msi",
-    "sha256": "c9a353cca70557986ed7894ad4c71243a52fd112586d8ac10ff64fd7a76b9c24",
-    "notes": "Beta testing version. A 5-minute warning before the sleep block with a Shut down now button, and the newer AI models"
+    "version": "0.1.5",
+    "url": "https://macbricker.co.uk/downloads/WindowsShutter-0.1.5-beta.msi",
+    "sha256": "dcda9769b35d6a75f4f192cd5ece8b0a5859dc436a241a4e25e7393d9aa38f36",
+    "notes": "Beta testing version. Fixes a new install blocking the screen at night before setup was finished"
   }
 }
