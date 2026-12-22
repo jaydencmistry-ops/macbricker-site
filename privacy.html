@@ -14,9 +14,9 @@
 <main class="wrap doc">
   <span class="label">Legal</span>
   <h1>Privacy policy</h1>
-  <p class="updated">Last updated 14 December 2026</p>
+  <p class="updated">Last updated 22 December 2026</p>
 
-  <p>MacBricker is made by Jayden Mistry ("we", "us"). This policy explains what the MacBricker app (Mac), the Windows Shutter app (Windows, beta) and the macbricker.co.uk website collect, why, and who it is shared with. The short version: the apps keep everything on your computer unless you turn on Smart Block, and the website only receives what you type into its forms.</p>
+  <p>MacBricker is made by Jayden Mistry ("we", "us"). This policy explains what the MacBricker app (Mac), the Windows Shutter app (Windows, beta) and the macbricker.co.uk website collect, why, and who it is shared with. The short version: the apps keep everything on your computer unless you turn on Smart Block, and the website only receives what you type into its forms. If you use a MacBricker subscription, Smart Block requests also pass through our server.</p>
 
   <h2>The MacBricker app</h2>
   <h3>Without Smart Block</h3>
@@ -35,11 +35,21 @@
   <ul>
     <li><b>A Claude key</b> (starting <code>sk-ant-</code>): sent directly from your computer to Anthropic's API. See <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a> and its <a href="https://privacy.anthropic.com/">API data usage terms</a>.</li>
     <li><b>A ChatGPT key</b> (other keys starting <code>sk-</code>): sent directly from your computer to OpenAI's API. See <a href="https://openai.com/policies/privacy-policy/">OpenAI's privacy policy</a> and <a href="https://openai.com/enterprise-privacy/">how OpenAI handles API data</a>.</li>
-    <li><b>A MacBricker subscription key</b> (starting <code>mbs_</code>), if we offer subscriptions: sent to our server (a Cloudflare Worker run by us), which forwards it to Anthropic. Our server keeps only your account token, subscription status, a random device ID made by the app (not from your hardware) and token counts for the daily limit. It does not keep what you were doing. Payments are handled by Stripe; we never see your card details.</li>
+    <li><b>A MacBricker subscription key</b> (starting <code>mbs_</code>): sent to our server at api.macbricker.co.uk, which runs on Cloudflare, and forwarded to Anthropic. See "With a MacBricker subscription" below.</li>
   </ul>
   <p>With your own key, nothing passes through us and we cannot see it. The provider handles it under its own terms and privacy policy, which you agree to when you create an API key. Your API key is stored on your computer and only sent to that provider (or to our server, for a subscription key).</p>
   <p>On a Mac, Smart Block needs macOS permissions (such as Accessibility and browser Automation) to read window titles and tab addresses. You can withdraw these at any time in System Settings, which stops Smart Block from working.</p>
   <p>The app keeps a local log of Smart Block decisions and API usage on your computer so you can see what happened. It stays on your computer.</p>
+
+  <h3>With a MacBricker subscription</h3>
+  <p>This applies only if you have a MacBricker subscription key. Subscriptions aren't generally on sale yet.</p>
+  <ul>
+    <li><b>What passes through our server:</b> the Smart Block information listed above, plus the AI's answer. Our server forwards it and doesn't store it. Anthropic processes it under our account with them; see <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>. Cloudflare, which runs the server, also handles your IP address, as any web host does.</li>
+    <li><b>What our server stores:</b> a scrambled (hashed) copy of your key and when it was made; your Stripe subscription and customer numbers, plan and status; how many AI requests you made that day and what your AI use cost over the last 31 days; and an ID for each computer that used the key, with the day it was last seen.</li>
+    <li><b>The computer ID:</b> used to apply your plan's limit on computers. On a Mac it's a one-way hash of the Mac's hardware ID, and the hardware ID itself is never sent. On Windows it's a random ID made by the app.</li>
+    <li><b>Collecting your key:</b> after you pay, our server keeps a readable copy of your key for 24 hours, so that the app or the confirmation page can show it to you, and a reference linking your payment to the app for up to 2 days.</li>
+    <li><b>Payment:</b> Stripe takes payments and collects the details you enter at checkout, such as your name, email address and card. We can see your contact details and payment history in Stripe, but never your full card number. See <a href="https://stripe.com/gb/privacy">Stripe's privacy policy</a>.</li>
+  </ul>
 
   <h3>Windows Shutter (beta)</h3>
   <p>Windows Shutter works like MacBricker, with these Windows differences:</p>
@@ -65,13 +75,13 @@
   <p>A review is only shown on the site if you ticked "OK to show on the website" and we approve it. Only the rating, review text and the name you gave are shown. Your email address is never published.</p>
 
   <h2>Why we use your information</h2>
-  <p>We use form submissions to fix problems, improve MacBricker, reply to you and, for reviews you have agreed to share, show them on the site. Under UK data protection law our lawful bases are our legitimate interest in running and improving MacBricker and, for published reviews, your consent. We do not sell your information or use it for advertising.</p>
+  <p>We use form submissions to fix problems, improve MacBricker, reply to you and, for reviews you have agreed to share, show them on the site. If you have a subscription, we use the information described above to provide it, take payment and apply its limits. Under UK data protection law our lawful bases are our legitimate interest in running and improving MacBricker and preventing misuse; our contract with you, for subscriptions; our legal obligations, for payment records; and, for published reviews, your consent. We do not sell your information or use it for advertising.</p>
 
   <h2>How long we keep it</h2>
-  <p>We keep form messages and reviews only as long as they are useful, and delete them on request. Data kept on your computer by the apps stays until you delete it or uninstall the app.</p>
+  <p>We keep form messages and reviews only as long as they are useful, and delete them on request. On our subscription server, requests are counted by day, AI costs drop out after 31 days and a computer ID after 7 days without use; these old entries are cleared the next time the subscription is used. We keep the record of your key and subscription status until you ask us to delete it, and Stripe and we keep payment records for as long as the law requires. Several of our suppliers (including Anthropic, Cloudflare, Stripe, GitHub and Google) may handle information outside the UK, including in the United States. Data kept on your computer by the apps stays until you delete it or uninstall the app.</p>
 
   <h2>Your rights</h2>
-  <p>You can ask to see, correct or delete information you have sent us, withdraw consent to a published review, or object to how we use it. Email <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a>. If you are unhappy with how we handle your data you can complain to the Information Commissioner's Office (ico.org.uk).</p>
+  <p>You can ask to see, correct or delete information you have sent us or that we hold about your subscription, withdraw consent to a published review, or object to how we use it. Email <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a>. If you are unhappy with how we handle your data you can complain to the Information Commissioner's Office (ico.org.uk).</p>
 
   <h2>Children</h2>
   <p>MacBricker is often used by students. If you are under 13, ask a parent or guardian before sending us anything through the forms or setting up Smart Block.</p>
