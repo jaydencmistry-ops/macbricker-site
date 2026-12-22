@@ -1,7 +1,7 @@
 {
-  "version": "2.40",
-  "url": "https://macbricker.co.uk/downloads/MacBricker-2.40.dmg",
-  "notes": "UI improvements",
+  "version": "2.42",
+  "url": "https://macbricker.co.uk/downloads/MacBricker-2.42.dmg",
+  "notes": "Explanation boxes grow to show everything you type and clear once sent, plus newer AI models",
   "windows": {
     "version": "0.1.4",
     "url": "https://macbricker.co.uk/downloads/WindowsShutter-0.1.4-beta.msi",
