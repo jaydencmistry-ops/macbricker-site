@@ -21,7 +21,7 @@ During the blocked hours, a dark full-screen block screen covers every display. 
    ```
 4. **Open `build/MacBricker-<version>.dmg` and run MacBricker from it** (build.sh leaves no loose app in `build/`, so Spotlight and Launchpad don't fill up with copies). The first time, three short screens explain the app (**Welcome**, **How it works** and **Setting up**), then **Set it up** opens the main window with a **Not active yet** banner. Nothing is blocked until you press **Activate**:
    1. **Schedule:** drag the bars (or right-click a day) to set your sleep block and smart hours. School nights 22:30 to 06:30 and after-school smart hours are filled in to start.
-   2. **Smart block:** goals and a Claude (Anthropic) or ChatGPT (OpenAI) API key, or remove the smart hours if you only want the sleep block. Activate stays off while smart hours are set without a key.
+   2. **Smart block:** your goals and a MacBricker subscription, or remove the smart hours if you only want the sleep block. Activate stays off while smart hours are set without one.
    3. **Settings:** your way out. A first install starts in **testing mode** (⌃⌥⌘B bail) with a change window; once you trust it, turn testing mode off and pick an exempt admin account whose password someone else keeps, or rely on the change window.
    4. **Activate** (in the banner or the footer) asks for an admin password once. If the install fails, the reason appears in an alert.
 
@@ -32,7 +32,7 @@ During the blocked hours, a dark full-screen block screen covers every display. 
 
 Open **MacBricker** from Applications. Once active it has four tabs:
 - **Schedule:** the week as a timeline, with sleep blocks, smart hours and booked free time colour coded (the change window is set in Settings), and a "Now" line on today's row (it only marks the time and can't be moved). Drag a bar to move it, up or down to another day too (only that day moves), or drag its ends to change the times (in 10 minute steps, with the time shown above the bar as you drag). Drag a colour from the key below the week onto a day to add a block there, or right-click (Control-click) a day to add one where you clicked; right-clicking a bar also offers to remove it. Click a bar to see its times and days underneath: type a new start or end time (22:30, 2230 or 22) and press Return, or keep dragging. Backspace or Delete removes the selected block. Click the days under it to turn them on or off. A day has one sleep block, so adding a day to one sleep block takes it from another. Click anywhere off a bar to deselect it. Cmd-Z undoes a change and Shift-Cmd-Z redoes it. While settings are open, drag Free time onto a day to book it straight away for the next time that day comes round (move, resize or delete it like any bar); when they're locked, dropping it opens a request on the Time off tab instead.
-- **Smart block:** goals, API key, negotiating, the weekly spend notice and the saved apps and sites.
+- **Smart block:** goals, subscription (Subscribe, Unsubscribe, Copy subscription key), negotiating, the weekly spend notice and the saved apps and sites.
 - **Time off:** ask Claude to pause smart block, or to lift one sleep block.
 - **Settings:** change window, exempt account, testing mode, timezone, appearance (System, Light or Dark: Paper and Ember), Check for updates (plus a **Check for update** button), Bail and Uninstall.
 
@@ -51,13 +51,13 @@ Outside the change window everything that changes the schedule is greyed out. Ed
 - **Change window:** an update that changes nothing but the app works outside the window. `install.sh` only skips the window check when the schedule file is byte-for-byte the installed one and the mode is the same; anything else still has to wait for the window.
 - **Tidying up:** after updating, **Move installers to Bin** bins every `MacBricker*.dmg` (and any `MacBricker.app` or `MacBricker Setup.app`) in Downloads, reopens Setup from Applications and ejects the disk image.
 - **Older copies:** an older Setup won't save over a newer install, so an old download can't downgrade MacBricker by accident.
-- **Releasing (for me):** bump `CFBundleShortVersionString` in both `bundle/*.plist`, run `build.sh`, put the DMG in the site's `downloads/`, then update `version.json` (version, DMG link, one line of notes) and the download links in `index.html`.
+- **Releasing (for me):** bump `CFBundleShortVersionString` in both `bundle/*.plist`, run `build.sh` (the regular edition; `--all` also builds Developer, which takes your own API key and stays off the site), put the DMG in the site's `downloads/`, then update `version.json` (version, DMG link, one line of notes) and the download links in `index.html`.
 
 ## Smart block (Claude)
 
-Separate from the hard sleep block. In Setup, add **smart hours** (e.g. 14:00-10:00 with the sleep block 23:00-06:00 inside it; the sleep block always wins), your **goals**, and an **Anthropic API key** from platform.claude.com (billed separately from a Claude subscription, roughly $1-3 a month). The **How to get one** button next to the key box walks through creating one.
+Separate from the hard sleep block. In Setup, add **smart hours** (e.g. 14:00-10:00 with the sleep block 23:00-06:00 inside it; the sleep block always wins), your **goals**, and a **MacBricker subscription**: £2.80 a month, or £3.60 for up to 3 computers. **Subscribe** opens Stripe, and Setup picks the key up by itself. **Unsubscribe** is on the same tab and works even while settings are locked.
 
-**ChatGPT instead (new in 2.25, less tested):** paste an OpenAI key (`sk-…`, from platform.openai.com) instead. Checks then go to `gpt-6-luna`, explanations and free time to `gpt-6.2-sol` and vetoes to `gpt-6.3-astra`, through OpenAI's Responses API with the same prompts. A key starting `sk-ant-` goes to Claude and `mbs_` to the MacBricker subscription.
+**Your own API key (2.42 and older):** a Claude or ChatGPT key that's already installed carries on working after updating to 3.0, but can't be added or replaced there. With an OpenAI key (`sk-…`), checks go to `gpt-6-luna`, explanations and free time to `gpt-6.2-sol` and vetoes to `gpt-6.3-astra`, through OpenAI's Responses API with the same prompts. A key starting `sk-ant-` goes to Claude and `mbs_` to the MacBricker subscription.
 
 During smart hours, about once a minute (at random 40-80 s gaps, so checks can't be timed):
 1. MacBricker reads the front app, its window title and, for Safari and Chrome-family browsers, the tab URL. No screenshots. Common work apps (Xcode, VS Code, Terminal, Obsidian, Notes, Office, Preview...) are skipped without an API call.
@@ -125,7 +125,7 @@ Saved in `schedule.conf` as `negotiation strict` or `negotiation off` (no line =
 
 **Legal notices in every app:** each of the three apps (MacBricker, and the test and release blockers inside it) carries `Contents/Resources/LICENSE.txt`, `Contents/Resources/AI-ANALYSIS-RESTRICTION.txt` and an `AIAnalysisRestriction` key in its `Info.plist`, so the restriction travels even when only the `.app` is shared. The bundle root (next to `Contents/`) can't hold a file: codesign refuses it as "unsealed contents".
 
-It isn't notarized (that needs the $99/year Apple Developer Program), so the first open shows "can't verify". Recipients click Done, then **System Settings > Privacy & Security > Open Anyway**. install.sh strips the quarantine flag from what it installs, so launchd can still start the blocker. Each person brings their own API key.
+It isn't notarized (that needs the $99/year Apple Developer Program), so the first open shows "can't verify". Recipients click Done, then **System Settings > Privacy & Security > Open Anyway**. install.sh strips the quarantine flag from what it installs, so launchd can still start the blocker. Smart block needs a subscription for each person.
 
 ## Layout
 

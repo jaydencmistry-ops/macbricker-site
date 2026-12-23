@@ -1,7 +1,7 @@
 {
-  "version": "2.42",
-  "url": "https://macbricker.co.uk/downloads/MacBricker-2.42.dmg",
-  "notes": "Explanation boxes grow to show everything you type and clear once sent, plus newer AI models",
+  "version": "3.0",
+  "url": "https://macbricker.co.uk/downloads/MacBricker-3.0.dmg",
+  "notes": "Smart block subscriptions, a clearer Schedule tab and messages that talk to you. If you use your own API key, it keeps working but can't be changed in this version",
   "windows": {
     "version": "0.1.5",
     "url": "https://macbricker.co.uk/downloads/WindowsShutter-0.1.5-beta.msi",
