@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy · MacBricker</title>
-<meta name="description" content="What data MacBricker, Windows Shutter and macbricker.co.uk collect, why, and who it goes to.">
+<meta name="description" content="What data MacBricker, PCBricker and macbricker.co.uk collect, why, and who it goes to.">
 <meta name="copyright" content="© 2026 Jayden Mistry. All rights reserved.">
 <link rel="icon" type="image/png" href="img/icon.png">
 <link rel="stylesheet" href="legal.css">
@@ -16,7 +16,7 @@
   <h1>Privacy policy</h1>
   <p class="updated">Last updated 23 December 2026</p>
 
-  <p>MacBricker is made by Jayden Mistry ("we", "us"). This policy explains what the MacBricker app (Mac), the Windows Shutter app (Windows, beta) and the macbricker.co.uk website collect, why, and who it is shared with. The short version: the apps keep everything on your computer unless you turn on Smart Block, and the website only receives what you type into its forms. If you use a MacBricker subscription, Smart Block requests also pass through our server.</p>
+  <p>MacBricker is made by Jayden Mistry ("we", "us"). This policy explains what the MacBricker app (Mac), the PCBricker app (Windows, beta, called Windows Shutter before version 0.2.0) and the macbricker.co.uk website collect, why, and who it is shared with. The short version: the apps keep everything on your computer unless you turn on Smart Block, and the website only receives what you type into its forms. If you use a MacBricker subscription, Smart Block requests also pass through our server.</p>
 
   <h2>The MacBricker app</h2>
   <h3>Without Smart Block</h3>
@@ -25,7 +25,7 @@
   <p>Once a day the app checks macbricker.co.uk for a newer version by loading a small file that lists the latest version number. Like any visit to the website, this request is received by our host, GitHub Pages (see below), which records technical information such as your IP address. The app sends nothing else, and you can turn this off in Setup under Settings, Check for updates.</p>
 
   <h3>With Smart Block (optional)</h3>
-  <p>Smart Block is off unless you turn it on, with a MacBricker subscription or, in Windows Shutter and on Macs already set up with one, your own API key. When it is on, during the hours you choose, the app checks what you are doing against your goals by sending the following to an AI provider:</p>
+  <p>Smart Block is off unless you turn it on, with a MacBricker subscription or, in PCBricker and on Macs already set up with one, your own API key. When it is on, during the hours you choose, the app checks what you are doing against your goals by sending the following to an AI provider:</p>
   <ul>
     <li>the name of the app in front, its window title and, for supported browsers, the address of the current tab;</li>
     <li>the goals you enter in setup;</li>
@@ -54,10 +54,10 @@
     <li><b>Emails about your subscription:</b> we email you when you subscribe, before some renewals and when your subscription ends, because UK rules require it. Our server reads your email address from Stripe and passes it with the message to Resend, which sends the emails. Resend stores account data and email records, including your address, in the United States. We don't use these emails for marketing. Our server keeps a note of which emails were sent, not your address. See <a href="https://resend.com/legal/privacy-policy">Resend's privacy policy</a>. If you reply, Cloudflare forwards your message to our Gmail inbox (Google).</li>
   </ul>
 
-  <h3>Windows Shutter (beta)</h3>
-  <p>Windows Shutter works like MacBricker, with these Windows differences:</p>
+  <h3>PCBricker (beta)</h3>
+  <p>PCBricker works like MacBricker, with these Windows differences:</p>
   <ul>
-    <li><b>Where things are kept:</b> your schedule, Smart Block state, logs and a record of attempts to get round it (the tamper record) are kept in <code>C:\ProgramData\WindowsShutter</code> on your PC, written by the Windows Shutter service. Your API key is encrypted with Windows' data protection and only the system account can read it. Nothing here is sent to us.</li>
+    <li><b>Where things are kept:</b> your schedule, Smart Block state, logs and a record of attempts to get round it (the tamper record) are kept in <code>C:\ProgramData\WindowsShutter</code> on your PC, written by the PCBricker service. Your API key is encrypted with Windows' data protection and only the system account can read it. Nothing here is sent to us.</li>
     <li><b>The service:</b> a Windows service runs as the system account so the block can't be closed. It reads which account is signed in, which app is in front and, for Chrome, Edge and Opera, the address of the current tab, using Windows' accessibility interface (UI Automation). It takes no screenshots and doesn't record keystrokes. During a block it intercepts keys like the Windows key and Alt+Tab so they can't switch away; it doesn't store them.</li>
     <li><b>Browser settings:</b> while installed it turns off secure DNS in Chrome and Edge by policy, and during a social media lock adds the sites you listed to the Windows hosts file. Both are removed when you uninstall through Setup.</li>
     <li><b>Offline check:</b> to tell whether your PC is offline it may load Microsoft's connectivity test page (msftconnecttest.com), as Windows itself does.</li>
@@ -95,6 +95,6 @@
   <h2>Contact</h2>
   <p>Jayden Mistry, <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a>.</p>
 </main>
-<footer><div class="wrap">&copy; 2026 Jayden Mistry. All rights reserved. MacBricker&trade; and Windows Shutter&trade; are trademarks of Jayden Mistry. &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></div></footer>
+<footer><div class="wrap">&copy; 2026 Jayden Mistry. All rights reserved. MacBricker&trade; and PCBricker&trade; are trademarks of Jayden Mistry. &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></div></footer>
 </body>
 </html>

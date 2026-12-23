@@ -3,9 +3,9 @@
   "url": "https://macbricker.co.uk/downloads/MacBricker-3.1.dmg",
   "notes": "Smart block is now only for people aged 18 or over, so you'll need to confirm that before you next save changes. Your schedule stays the same",
   "windows": {
-    "version": "0.1.5",
-    "url": "https://macbricker.co.uk/downloads/WindowsShutter-0.1.5-beta.msi",
-    "sha256": "dcda9769b35d6a75f4f192cd5ece8b0a5859dc436a241a4e25e7393d9aa38f36",
-    "notes": "Beta testing version. Fixes a new install blocking the screen at night before setup was finished"
+    "version": "0.2.0",
+    "url": "https://macbricker.co.uk/downloads/PCBricker-0.2.0-beta.msi",
+    "sha256": "72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3",
+    "notes": "Windows Shutter is now PCBricker, with clearer settings and a new look. Your schedule and settings stay"
   }
 }
