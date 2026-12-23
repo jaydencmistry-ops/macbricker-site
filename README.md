@@ -20,8 +20,8 @@ During the blocked hours, a dark full-screen block screen covers every display. 
    ./build.sh
    ```
 4. **Open `build/MacBricker-<version>.dmg` and run MacBricker from it** (build.sh leaves no loose app in `build/`, so Spotlight and Launchpad don't fill up with copies). The first time, three short screens explain the app (**Welcome**, **How it works** and **Setting up**), then **Set it up** opens the main window with a **Not active yet** banner. Nothing is blocked until you press **Activate**:
-   1. **Schedule:** drag the bars (or right-click a day) to set your sleep block and smart hours. School nights 22:30 to 06:30 and after-school smart hours are filled in to start.
-   2. **Smart block:** your goals and a MacBricker subscription, or remove the smart hours if you only want the sleep block. Activate stays off while smart hours are set without one.
+   1. **Schedule:** drag the bars (or right-click a day) to set your sleep block and smart hours. Sunday to Thursday nights, 22:30 to 06:30, and smart hours from 16:00 to 22:00 are filled in to start.
+   2. **Smart block:** confirm you're 18 or over, then add your goals and a MacBricker subscription, or remove the smart hours if you only want the sleep block. Activate stays off while smart hours are set without one.
    3. **Settings:** your way out. A first install starts in **testing mode** (⌃⌥⌘B bail) with a change window; once you trust it, turn testing mode off and pick an exempt admin account whose password someone else keeps, or rely on the change window.
    4. **Activate** (in the banner or the footer) asks for an admin password once. If the install fails, the reason appears in an alert.
 
@@ -90,7 +90,7 @@ For a genuinely exceptional night, like an overnight competition, the **Lift one
 
 **Negotiating with Claude** in Setup's settings card (locked outside the change window like everything else) sets how hard Claude is to talk round, for free time, sleep block vetoes and warning explanations:
 - **Standard:** reasonable requests and explanations are taken at face value.
-- **Extra strict:** Claude wants a specific, concrete reason and refuses anything vague or borderline ("going out with friends" or "revising" get refused; "revising integration by parts for further maths, working the examples" passes). Approved explanations last at most 30 minutes instead of 60. Claude can still ask one free follow-up question.
+- **Extra strict:** Claude wants a specific, concrete reason and refuses anything vague or borderline ("going out with friends" or "working" get refused; "finishing the costs section of the quarterly report" passes). Approved explanations last at most 30 minutes instead of 60. Claude can still ask one free follow-up question.
 - **Off:** no negotiating at all. Claude isn't asked; the free time and veto cards and the block screen's **Request veto** link disappear, and the warning panel has no explanation box, so every warning runs its full 5 minutes. A check Claude is unsure about counts as an ordinary unproductive check instead of asking you to explain.
 
 Saved in `schedule.conf` as `negotiation strict` or `negotiation off` (no line = standard).
