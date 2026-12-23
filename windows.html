@@ -90,7 +90,21 @@
     nav .links a.btn.small { padding: 7px 12px; }
     .brand img { width: 24px; height: 24px; }
   }
+  @media (max-width: 430px) { nav .beta-tag { display: none; } }
   @media (max-width: 359px) { nav .brand-name { display: none; } }
+  .send-note { margin-top: 14px; font-size: 14px; color: var(--w70); }
+  /* Phones and tablets: text you can read, and controls a thumb can hit (44px is Apple's minimum).
+     Fields are 16px because iPhones zoom the page into anything smaller. */
+  @media (max-width: 860px), (pointer: coarse) {
+    .btn, nav .links a.btn.small { min-height: 44px; justify-content: center; }
+    .brand, nav .links a { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; }
+    nav .links a:not(.btn) { gap: 0.3em; }
+    .label, .beta-tag, th { font-size: 12px; }
+    footer a { display: inline-block; padding: 12px 0; }
+    footer { font-size: 13px; }
+    .btn.small { font-size: 14px; }
+    code { overflow-wrap: anywhere; }
+  }
   a:focus-visible, button:focus-visible, .btn:focus-visible { outline: 2px solid rgb(var(--ink)); outline-offset: 2px; }
 </style>
 </head>
@@ -102,7 +116,7 @@
     <div class="links">
       <a href="./">Mac</a>
       <a class="on" href="windows.html">Windows<span class="long"> Shutter</span> <span class="beta-tag">Beta</span></a>
-      <a class="btn small primary" href="downloads/WindowsShutter-0.1.5-beta.msi" download><span>Download<span class="long"> beta</span></span></a>
+      <a class="btn small primary" href="downloads/WindowsShutter-0.1.5-beta.msi" download data-send="Send link" data-url="https://macbricker.co.uk/windows.html"><span>Download<span class="long"> beta</span></span></a>
     </div>
   </div>
 </nav>
@@ -113,10 +127,11 @@
     <h1>Windows Shutter. MacBricker for your PC.</h1>
     <p class="lede">The same sleep block and smart block as MacBricker, rebuilt for Windows 11. Every display goes dark during the hours you set, and closing it doesn't help.</p>
     <div class="ctas">
-      <a class="btn primary" href="downloads/WindowsShutter-0.1.5-beta.msi" download>Download the beta for Windows 11</a>
+      <a class="btn primary" href="downloads/WindowsShutter-0.1.5-beta.msi" download data-send="Send link to my PC" data-url="https://macbricker.co.uk/windows.html">Download the beta for Windows 11</a>
       <a class="btn" href="#install">How to install</a>
       <a class="btn" href="#short">Where it falls short</a>
     </div>
+    <p class="send-note" hidden>Windows Shutter runs on a Windows 11 PC, not on a phone or tablet. Send yourself the link and open it there, or <a href="downloads/WindowsShutter-0.1.5-beta.msi" download>download the file anyway</a>.</p>
     <p class="fine">Free &middot; Version 0.1.5 beta &middot; 54 MB &middot; Windows 11, 64-bit &middot; Chrome, Edge and Opera<br>Read <a href="#install">How to install</a> first: Windows will warn you, because it isn't signed yet.</p>
 
     <div class="beta" role="note">
@@ -198,7 +213,7 @@
     <p class="label">Download</p>
     <h2>Windows Shutter 0.1.5 beta.</h2>
     <p class="lede" style="max-width:720px">Beta testing version for Windows 11. Read <a href="#install">the install steps</a> first, and send your logs to <a href="mailto:macbrickerofficial@gmail.com?subject=Windows%20Shutter%20beta">macbrickerofficial@gmail.com</a> when something breaks.</p>
-    <div class="ctas" style="margin-top:24px"><a class="btn primary" href="downloads/WindowsShutter-0.1.5-beta.msi" download>Download WindowsShutter-0.1.5-beta.msi (54 MB)</a></div>
+    <div class="ctas" style="margin-top:24px"><a class="btn primary" href="downloads/WindowsShutter-0.1.5-beta.msi" download data-send="Send link to my PC" data-url="https://macbricker.co.uk/windows.html">Download WindowsShutter-0.1.5-beta.msi (54 MB)</a></div>
     <p class="note">SHA-256: <code style="word-break:break-all">dcda9769b35d6a75f4f192cd5ece8b0a5859dc436a241a4e25e7393d9aa38f36</code></p>
   </section>
 </main>
@@ -206,5 +221,6 @@
 <footer>
   <div class="wrap">&copy; 2026 Jayden Mistry. All rights reserved. MacBricker&trade; and Windows Shutter&trade; are trademarks of Jayden Mistry. Windows is a trademark of the Microsoft group of companies; Windows Shutter is not made or endorsed by Microsoft. Not affiliated with Anthropic or OpenAI. &middot; <a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms of service</a></div>
 </footer>
+<script src="send-link.js"></script>
 </body>
 </html>

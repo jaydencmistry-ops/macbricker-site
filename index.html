@@ -55,6 +55,7 @@
         border-bottom: 1px solid var(--line); }
   nav .wrap { display: flex; align-items: center; height: 60px; gap: 28px; }
   .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; color: var(--w95); }
+  .brand picture { display: flex; }
   .brand img { width: 28px; height: 28px; border-radius: 7px; }
   nav .links { display: flex; align-items: center; gap: 24px; margin-left: auto; font-size: 14px; }
   nav .links a { text-decoration: none; color: var(--w50); }
@@ -100,33 +101,25 @@
   .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
   .card .label { display: block; margin-bottom: 12px; }
 
-  /* setup screenshot beside the feature cards */
-  .what { display: grid; grid-template-columns: 1.55fr 1fr; gap: 16px; align-items: stretch; }
-  .grid.stack { grid-template-columns: 1fr; }
-  .grid.stack .card { padding: 20px 22px; }
-  .shot { margin: 0; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line);
-          box-shadow: 0 30px 90px var(--shadow); align-self: center; }
-  .shot picture, .shot img { display: block; width: 100%; height: auto; }
-  .brand picture { display: flex; }
-  /* Light/Dark switch on the Setup preview. Always starts on Light. */
-  .shot.preview { position: relative; }
-  .shot.preview img.dark, .shot.preview.is-dark img.light { display: none; }
-  .shot.preview.is-dark img.dark { display: block; }
-  .mode { position: absolute; top: 12px; right: 12px; z-index: 1; display: flex; padding: 3px; border-radius: 999px;
-          background: rgba(var(--bgc),0.85); border: 1px solid var(--line);
-          backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
-  .mode button { font: 500 12.5px var(--font); color: var(--w50); background: none; border: 0; border-radius: 999px;
-                 padding: 5px 12px; cursor: pointer; }
-  .mode button[aria-pressed="true"] { background: rgb(var(--ink)); color: var(--bg); }
   .card p { color: var(--w50); font-size: 15px; }
-  /* how the schedule works: a silent film with its own button. Phones get a taller cut. */
-  .film { margin: 48px 0 0; }
-  .film h3 { font-size: 22px; letter-spacing: -0.01em; }
-  .film .row { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 18px; }
+  /* How the schedule works: a silent film over a still. The still shows until the film is really playing,
+     and stays if it can't. Phones held upright get a taller cut (same query in the HTML and the script). */
+  .film { margin: 0 0 32px; }
+  .film .row { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 16px; }
   .film .row p { color: var(--w50); font-size: 15px; }
   .film .btn { flex: none; min-width: 84px; justify-content: center; }
-  .film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: var(--radius); border: 1px solid var(--line);
-                background: var(--panel); box-shadow: 0 30px 90px var(--shadow); }
+  .film .view { position: relative; aspect-ratio: 16 / 9; margin: 0 auto; border-radius: var(--radius); overflow: hidden;
+                border: 1px solid var(--line); background: var(--panel); box-shadow: 0 30px 90px var(--shadow); }
+  .film .view img, .film .view video { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+  .film.js .view { cursor: pointer; }
+  .film.js video { opacity: 0; }
+  .film.js.on video { opacity: 1; }
+  @media (max-width: 600px) and (orientation: portrait) { .film .view { aspect-ratio: 4 / 5; } }
+  /* A phone on its side: fit the whole film, and the whole block screen, under the menu bar. */
+  @media (max-height: 500px) and (orientation: landscape) {
+    .film .view { max-width: calc((100vh - 76px) * 16 / 9); max-width: calc((100svh - 76px) * 16 / 9); }
+    .screen { width: 100%; max-width: calc((100vh - 92px) * 16 / 10); max-width: calc((100svh - 92px) * 16 / 10); margin: 0 auto; }
+  }
 
   /* install: four compact steps */
   .steps { list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
@@ -154,19 +147,20 @@
   dialog { margin: auto; width: min(520px, calc(100% - 32px)); padding: 0; background: var(--panel); color: var(--w88);
            border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 40px 120px var(--shadow); }
   dialog::backdrop { background: rgba(var(--ink),0.35); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
-  dialog form { padding: 24px; display: grid; gap: 14px; }
+  dialog form { padding: 24px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .dlg-head { display: flex; justify-content: space-between; align-items: center; }
   .close { background: none; border: 0; color: var(--w40); font-size: 24px; line-height: 1; cursor: pointer; }
   .close:hover { color: var(--w95); }
   dialog h3 { margin: 0; }
   dialog .hint { font-size: 14px; margin-top: -8px; color: var(--w50); }
-  dialog label { display: grid; gap: 6px; font-size: 13px; color: var(--w70); }
+  dialog label { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; font-size: 13px; color: var(--w70); }
   dialog .opt { color: var(--w30); }
   dialog input, dialog textarea { font: 14px var(--font); color: var(--w95); background: rgba(var(--bgc),0.7);
            border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; resize: vertical; outline: none; }
   dialog input:focus, dialog textarea:focus { border-color: rgba(var(--ink),0.4); }
   dialog ::placeholder { color: var(--w30); }
-  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  dialog label input:not([type="checkbox"]), dialog textarea { width: 100%; }
   .formnote { font-size: 12px; color: var(--w40); margin-top: -4px; }
   .formnote a { color: var(--w70); }
   .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
@@ -194,13 +188,12 @@
   dialog input:focus-visible, dialog textarea:focus-visible { outline: 2px solid rgb(var(--ink)); outline-offset: 1px; }
 
   @media (max-width: 860px) {
-    .hero, .grid, .what { grid-template-columns: 1fr; }
+    .hero, .grid { grid-template-columns: 1fr; }
     .steps { grid-template-columns: 1fr 1fr; }
     nav .links a:not(.btn):not([href="windows.html"]) { display: none; }
     section { padding-top: 64px; }
   }
-  @media (max-width: 520px) { .steps { grid-template-columns: 1fr; } }
-  @media (max-width: 600px) { .film.cut video { aspect-ratio: 4 / 5; } }
+  @media (max-width: 520px) { .steps { grid-template-columns: 1fr; } .two { grid-template-columns: minmax(0, 1fr); } }
   nav .links a { white-space: nowrap; }
   .brand { white-space: nowrap; }
   @media (max-width: 520px) {
@@ -211,7 +204,33 @@
     nav .links a.btn.small { padding: 7px 12px; }
     .brand img { width: 24px; height: 24px; }
   }
-  @media (max-width: 359px) { nav .brand-name { display: none; } }
+  @media (max-width: 430px) { nav .beta-tag { display: none; } }
+  @media (max-width: 359px) {
+    nav .brand-name { display: none; }
+    .screen .count { font-size: 38px; }
+    .screen .bar { margin: 8px 0 8px; }
+    .screen .clock { bottom: 3%; }
+  }
+  .send-note { margin-top: 14px; font-size: 14px; color: var(--w70); }
+  /* Phones and tablets: text you can read, and controls a thumb can hit (44px is Apple's minimum).
+     Fields are 16px because iPhones zoom the page into anything smaller. */
+  @media (max-width: 860px), (pointer: coarse) {
+    .btn, nav .links a.btn.small { min-height: 44px; justify-content: center; }
+    .brand, nav .links a { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; }
+    nav .links a:not(.btn) { gap: 0.3em; }
+    .label, .beta-tag, th { font-size: 12px; }
+    footer a { display: inline-block; padding: 12px 0; }
+    footer .legal { font-size: 13px; }
+    .screen .unlock, .screen .clock { font-size: 12px; }
+    .btn.small { font-size: 14px; }
+    dialog input, dialog textarea { font-size: 16px; }
+    .formnote { font-size: 13px; }
+    .close, .stars button { min-width: 44px; min-height: 44px; }
+    .close { margin: -10px -12px -10px 0; }
+    .stars { gap: 0; margin-left: -9px; }
+    dialog label.check { min-height: 44px; padding-bottom: 0; }
+    dialog label.check input { width: 22px; height: 22px; flex: none; }
+  }
 </style>
 </head>
 <body>
@@ -224,7 +243,7 @@
       <a href="#install">Install</a>
       <a href="#reviews">Reviews</a>
       <a href="windows.html">Windows<span class="long"> Shutter</span> <span class="beta-tag">Beta</span></a>
-      <a class="btn small primary" href="downloads/MacBricker-3.0.dmg" download>Download</a>
+      <a class="btn small primary" href="downloads/MacBricker-3.0.dmg" download data-send="Send link" data-url="https://macbricker.co.uk/">Download</a>
     </div>
   </div>
 </nav>
@@ -236,9 +255,10 @@
       <h1>Bricks your Mac during set hours.</h1>
       <p class="lede">A screen-time blocker for macOS that you can't quit. When it's time to switch off, every display goes dark until the block ends. Plus, smart block keeps you on task during the day.</p>
       <div class="ctas">
-        <a class="btn primary" href="downloads/MacBricker-3.0.dmg" download>Download for Mac</a>
+        <a class="btn primary" href="downloads/MacBricker-3.0.dmg" download data-send="Send link to my Mac" data-url="https://macbricker.co.uk/">Download for Mac</a>
         <a class="btn" href="#install">How to install</a>
       </div>
+      <p class="send-note" hidden>MacBricker runs on a Mac, not on a phone or tablet. Send yourself the link and open it there, or <a href="downloads/MacBricker-3.0.dmg" download>download the file anyway</a>.</p>
       <p class="fine">Free sleep block &middot; Smart block from £2.80 a month &middot; Version 3.0 &middot; macOS 14+ &middot; Apple Silicon and Intel<br>Disclaimer: doesn't actually turn your Mac into a brick. Please don't try to use it for a building.</p>
     </div>
     <div class="screen" aria-label="The MacBricker block screen">
@@ -252,15 +272,24 @@
 
   <section id="what">
     <h2>Pick your hours once. MacBricker cements you to them.</h2>
-    <div class="what">
-    <figure class="shot preview">
-      <div class="mode" role="group" aria-label="Preview appearance">
-        <button type="button" data-mode="light" aria-pressed="true">Light</button><button type="button" data-mode="dark" aria-pressed="false">Dark</button>
+    <figure class="film" id="schedule">
+      <div class="row">
+        <figcaption><p>Draw your week. How the schedule works, in 20 seconds.</p></figcaption>
+        <button class="btn small" type="button" id="filmBtn" hidden>Play</button>
       </div>
-      <img class="light" src="img/setup-preview.png?v=7" width="1880" height="1600" alt="The MacBricker app in light mode: the week timeline with sleep blocks, smart hours and free time">
-      <img class="dark" src="img/setup-preview-dark.png?v=7" width="1880" height="1600" alt="The MacBricker app in dark mode: the week timeline with sleep blocks, smart hours and free time" loading="lazy">
+      <div class="view">
+        <picture>
+          <source media="(max-width: 600px) and (orientation: portrait)" srcset="img/schedule-phone-poster.jpg?v=1">
+          <img src="img/schedule-poster.jpg?v=1" alt="The MacBricker schedule: a week of days, with sleep blocks drawn as coloured bars">
+        </picture>
+        <video id="film" muted playsinline controls preload="none"
+               aria-label="Silent animation of the MacBricker schedule: drag a colour onto a day, drag an end to resize it, click days to repeat it, drag to move it, type an exact time, right-click to add or remove, delete, undo, then save.">
+          <source media="(max-width: 600px) and (orientation: portrait)" src="img/schedule-phone.mp4?v=1" type="video/mp4">
+          <source src="img/schedule-light.mp4?v=1" type="video/mp4">
+        </video>
+      </div>
     </figure>
-    <div class="grid stack">
+    <div class="grid">
       <div class="card">
         <span class="label">Sleep block &middot; Hard</span>
         <h3>The screen is covered.</h3>
@@ -279,18 +308,6 @@
         <p class="quip">Claude can see you're scrolling. Claude is not angry, just disappointed.</p>
       </div>
     </div>
-    </div>
-    <figure class="film" id="schedule">
-      <div class="row">
-        <figcaption>
-          <h3>Draw your week.</h3>
-          <p>How the schedule works, in 20 seconds.</p>
-        </figcaption>
-        <button class="btn small" type="button" id="filmBtn" hidden>Play</button>
-      </div>
-      <video id="film" src="img/schedule-light.mp4?v=1" poster="img/schedule-poster.jpg?v=1" width="1920" height="1080" muted playsinline controls preload="none"
-             aria-label="Silent animation of the MacBricker schedule: drag a colour onto a day, drag an end to resize it, click days to repeat it, drag to move it, type an exact time, right-click to add or remove, delete, undo, then save."></video>
-    </figure>
   </section>
 
   <section id="install">
@@ -370,38 +387,32 @@
   </form>
 </dialog>
 
+<script src="send-link.js"></script>
 <script>
-  // Setup preview: Light/Dark switch, always starting on Light.
-  (() => {
-    const fig = document.querySelector('.shot.preview');
-    if (!fig) return;
-    const set = (mode) => {
-      fig.classList.toggle('is-dark', mode === 'dark');
-      fig.querySelectorAll('.mode button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
-    };
-    fig.querySelectorAll('.mode button').forEach(b => b.addEventListener('click', () => set(b.dataset.mode)));
-    set('light');
-  })();
   // Schedule film: plays while it's on screen, unless the visitor paused it or asked for less motion.
   (() => {
-    const film = document.getElementById('film'), btn = document.getElementById('filmBtn');
-    if (matchMedia('(max-width: 600px)').matches) {
-      film.closest('.film').classList.add('cut');
-      film.width = 1080; film.height = 1350;
-      film.poster = 'img/schedule-phone-poster.jpg?v=1';
-      film.src = 'img/schedule-phone.mp4?v=1';
-    }
-    film.controls = false; film.muted = true; btn.hidden = false;
-    let held = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const film = document.getElementById('film'), btn = document.getElementById('filmBtn'), box = film.closest('.film');
+    const upright = matchMedia('(max-width: 600px) and (orientation: portrait)');
+    let held = matchMedia('(prefers-reduced-motion: reduce)').matches, seen = false;
+    film.controls = false; film.muted = true; btn.hidden = false; box.classList.add('js');
     const label = () => { btn.textContent = !film.paused ? 'Pause' : film.ended ? 'Replay' : 'Play'; };
-    // A browser that won't autoplay (Low Power Mode on iPhone) just leaves the Play button.
+    // No autoplay (Low Power Mode on iPhone) just leaves the Play button.
     const play = () => film.play().catch(label);
-    const toggle = () => { held = !film.paused; held ? film.pause() : play(); };
-    ['play', 'pause', 'ended'].forEach(e => film.addEventListener(e, label));
+    // If the last source fails too, the film can't play: leave the still, without a button.
+    film.querySelector('source:last-of-type').addEventListener('error', () => { btn.hidden = true; });
+    const toggle = () => { if (btn.hidden) return; held = !film.paused; held ? film.pause() : play(); };
+    ['play', 'pause', 'ended', 'emptied'].forEach(e => film.addEventListener(e, label));
+    film.addEventListener('timeupdate', () => { if (film.currentTime > 0) box.classList.add('on'); });
     film.addEventListener('ended', () => { held = true; });
     btn.addEventListener('click', toggle); film.addEventListener('click', toggle);
+    // Turning a phone changes which cut fits, so load the other one from the start.
+    upright.addEventListener('change', () => {
+      box.classList.remove('on'); film.load(); label();
+      if (seen && !held) play();
+    });
     new IntersectionObserver(([e]) => {
-      if (!e.isIntersecting) film.pause(); else if (!held) play();
+      seen = e.isIntersecting;
+      if (!seen) film.pause(); else if (!held) play();
     }, { threshold: 0.5 }).observe(film);
   })();
   // Live replica of the block screen: counts down a 2 h 13 m block, then starts again.
