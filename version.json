@@ -1,7 +1,7 @@
 {
-  "version": "3.0",
-  "url": "https://macbricker.co.uk/downloads/MacBricker-3.0.dmg",
-  "notes": "Smart block subscriptions, a clearer Schedule tab and messages that talk to you. If you use your own API key, it keeps working but can't be changed in this version",
+  "version": "3.1",
+  "url": "https://macbricker.co.uk/downloads/MacBricker-3.1.dmg",
+  "notes": "Smart block is now only for people aged 18 or over, so you'll need to confirm that before you next save changes. Your schedule stays the same",
   "windows": {
     "version": "0.1.5",
     "url": "https://macbricker.co.uk/downloads/WindowsShutter-0.1.5-beta.msi",
