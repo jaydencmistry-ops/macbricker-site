@@ -243,7 +243,7 @@
       <a href="#install">Install</a>
       <a href="#reviews">Reviews</a>
       <a href="windows.html">Windows <span class="beta-tag">Beta</span></a>
-      <a class="btn small primary" href="downloads/MacBricker-3.1.dmg" download data-send="Send link" data-url="https://macbricker.co.uk/">Download</a>
+      <a class="btn small primary" href="downloads/MacBricker-3.2.dmg" download data-send="Send link" data-url="https://macbricker.co.uk/">Download</a>
     </div>
   </div>
 </nav>
@@ -255,11 +255,11 @@
       <h1>Bricks your Mac during set hours.</h1>
       <p class="lede">A screen-time blocker for macOS that you can't quit. When it's time to switch off, every display goes dark until the block ends. Plus, smart block keeps you on task during the day.</p>
       <div class="ctas">
-        <a class="btn primary" href="downloads/MacBricker-3.1.dmg" download data-send="Send link to my Mac" data-url="https://macbricker.co.uk/">Download for Mac</a>
+        <a class="btn primary" href="downloads/MacBricker-3.2.dmg" download data-send="Send link to my Mac" data-url="https://macbricker.co.uk/">Download for Mac</a>
         <a class="btn" href="#install">How to install</a>
       </div>
-      <p class="send-note" hidden>MacBricker runs on a Mac, not on a phone or tablet. Send yourself the link and open it there, or <a href="downloads/MacBricker-3.1.dmg" download>download the file anyway</a>.</p>
-      <p class="fine">Free sleep block &middot; Smart block (18+) from £2.80 a month &middot; Version 3.1 &middot; macOS 14+ &middot; Apple Silicon and Intel<br>Disclaimer: doesn't actually turn your Mac into a brick. Please don't try to use it for a building.</p>
+      <p class="send-note" hidden>MacBricker runs on a Mac, not on a phone or tablet. Send yourself the link and open it there, or <a href="downloads/MacBricker-3.2.dmg" download>download the file anyway</a>.</p>
+      <p class="fine">Free sleep block &middot; Smart block (18+) from £2.80 a month &middot; Version 3.2 &middot; macOS 14+ &middot; Apple Silicon and Intel<br>Disclaimer: doesn't actually turn your Mac into a brick. Please don't try to use it for a building.</p>
     </div>
     <div class="screen" aria-label="The MacBricker block screen">
       <div class="title">Time to switch off</div>
@@ -333,7 +333,7 @@
 
 <footer>
   <div class="wrap">
-    <span class="meta">MacBricker&trade; 3.1 &middot; Screen time you can’t cheat &middot; <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a> &middot; Not affiliated with Apple or Anthropic.</span>
+    <span class="meta">MacBricker&trade; 3.2 &middot; Screen time you can’t cheat &middot; <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a> &middot; Not affiliated with Apple or Anthropic.</span>
     <div class="report-btns">
       <button class="btn small" type="button" data-report="loophole">Report loophole</button>
       <button class="btn small" type="button" data-report="bug">Report bug</button>
@@ -371,7 +371,7 @@
         <input name="macos" placeholder="e.g. 15.2">
       </label>
       <label>MacBricker version
-        <input name="version" value="3.1">
+        <input name="version" value="3.2">
       </label>
     </div>
     <label><span>Your email <span class="opt">(optional, so we can reply)</span></span>
@@ -578,7 +578,7 @@
         const saved = await toSheet;
         if (saved.success !== true) throw new Error(saved.message || 'failed');
         statusEl.textContent = form.publish.checked ? 'Thanks! It will appear once approved.' : 'Thanks for the review!';
-        form.reset(); form.version.value = '3.1'; setRating(0);
+        form.reset(); form.version.value = '3.2'; setRating(0);
         setTimeout(() => dlg.close(), 2200);
         return;
       }
@@ -595,7 +595,7 @@
       const data = await res.json().catch(() => ({}));
       if (!res.ok || data.success !== true) throw new Error(data.message || 'failed');
       statusEl.textContent = 'Sent. Thank you.';
-      form.reset(); form.version.value = '3.1'; setRating(0);
+      form.reset(); form.version.value = '3.2'; setRating(0);
       setTimeout(() => dlg.close(), 1600);
     } catch (err) {
       sendBtn.disabled = false;
