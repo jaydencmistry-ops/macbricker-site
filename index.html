@@ -115,6 +115,15 @@
   .film.js video { opacity: 0; }
   .film.js.on video { opacity: 1; }
   @media (max-width: 600px) and (orientation: portrait) { .film .view { aspect-ratio: 4 / 5; } }
+  /* The trailer: our own still, a link to YouTube until it's pressed, then YouTube's player in its place. */
+  .trailer .view { background: #000; }
+  .trailer .view a, .trailer .view iframe { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; }
+  .trailer .btn { position: absolute; left: 16px; bottom: 16px; background: var(--bg); }
+  .trailer .btn::before { content: ""; border-style: solid; border-width: 6px 0 6px 10px; border-color: transparent transparent transparent currentColor; }
+  .trailer a:hover .btn { background: #fff; }
+  .trailer .view a:focus-visible { outline-offset: -6px; outline-color: var(--bg); }
+  .trailer .by { margin-top: 12px; font-size: 13px; color: var(--w30); }
+  @media (max-width: 600px) and (orientation: portrait) { .film.trailer .view { aspect-ratio: 16 / 9; } }
   /* A phone on its side: fit the whole film, and the whole block screen, under the menu bar. */
   @media (max-height: 500px) and (orientation: landscape) {
     .film .view { max-width: calc((100vh - 76px) * 16 / 9); max-width: calc((100svh - 76px) * 16 / 9); }
@@ -289,6 +298,19 @@
         </video>
       </div>
     </figure>
+    <figure class="film trailer" id="trailer">
+      <div class="row">
+        <figcaption><p>Introducing: a brick. The trailer, one minute with sound.</p></figcaption>
+      </div>
+      <div class="view">
+        <a href="https://www.youtube.com/watch?v=MOdKuAkszeU" id="trailerPlay" aria-label="Play the MacBricker trailer (one minute, with sound, from YouTube)">
+          <img src="img/trailer-poster-1600.jpg" srcset="img/trailer-poster-800.jpg 800w, img/trailer-poster-1600.jpg 1600w" sizes="(max-width: 1080px) 100vw, 1024px"
+               width="1600" height="900" alt="" loading="lazy">
+          <span class="btn">Play trailer</span>
+        </a>
+      </div>
+      <p class="by">Pressing play loads the video from YouTube. You can also <a href="https://www.youtube.com/watch?v=MOdKuAkszeU">watch it on YouTube</a>.</p>
+    </figure>
     <div class="grid">
       <div class="card">
         <span class="label">Sleep block &middot; Hard</span>
@@ -340,7 +362,7 @@
       <button class="btn small" type="button" data-report="idea">Suggest an improvement</button>
     </div>
   </div>
-  <div class="wrap legal">&copy; 2026 Jayden Mistry. All rights reserved. MacBricker&trade; is a trademark of Jayden Mistry. Licensed under the Terms of Service: no copying, decompiling, reverse engineering, or using AI tools to extract or recreate the app. &middot; <a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms of service</a> &middot; <a href="https://billing.stripe.com/p/login/bJe9AUdmpfvM4BZ4mT6sw00">Cancel a subscription</a><span id="dlCount" hidden> &middot; <span id="dlNum"></span> downloads</span></div>
+  <div class="wrap legal">&copy; 2026 Jayden Mistry. All rights reserved. MacBricker&trade; is a trademark of Jayden Mistry. Mac is a trademark of Apple Inc. Licensed under the Terms of Service: no copying, decompiling, reverse engineering, or using AI tools to extract or recreate the app. &middot; <a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms of service</a> &middot; <a href="https://billing.stripe.com/p/login/bJe9AUdmpfvM4BZ4mT6sw00">Cancel a subscription</a><span id="dlCount" hidden> &middot; <span id="dlNum"></span> downloads</span></div>
 </footer>
 
 <dialog id="reportDialog" aria-labelledby="reportTitle">
@@ -405,6 +427,7 @@
     film.addEventListener('timeupdate', () => { if (film.currentTime > 0) box.classList.add('on'); });
     film.addEventListener('ended', () => { held = true; });
     btn.addEventListener('click', toggle); film.addEventListener('click', toggle);
+    document.addEventListener('trailerplay', () => { held = true; film.pause(); }); // one film at a time
     // Turning a phone changes which cut fits, so load the other one from the start.
     upright.addEventListener('change', () => {
       box.classList.remove('on'); film.load(); label();
@@ -415,6 +438,20 @@
       if (!seen) film.pause(); else if (!held) play();
     }, { threshold: 0.5 }).observe(film);
   })();
+  // Trailer: nothing is fetched from YouTube until someone presses play. YouTube refuses to play without a referrer.
+  document.getElementById('trailerPlay').addEventListener('click', e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return; // opening YouTube in a new tab
+    e.preventDefault();
+    const player = document.createElement('iframe');
+    player.src = 'https://www.youtube-nocookie.com/embed/MOdKuAkszeU?autoplay=1&playsinline=1&rel=0';
+    player.title = 'MacBricker trailer';
+    player.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+    player.allowFullscreen = true;
+    player.referrerPolicy = 'strict-origin-when-cross-origin';
+    e.currentTarget.replaceWith(player);
+    player.focus();
+    document.dispatchEvent(new Event('trailerplay'));
+  });
   // Live replica of the block screen: counts down a 2 h 13 m block, then starts again.
   const total = 8000, start = 5000;
   const t0 = Date.now();
