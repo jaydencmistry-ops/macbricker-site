@@ -79,23 +79,23 @@
   .lede { font-size: 18px; color: var(--w50); }
   section { padding: 88px 0 0; }
 
-  /* hero: copy left, live block screen right */
+  /* hero: copy left, trailer right */
   .hero { padding: 64px 0 0; display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: center; }
   .hero .lede { margin: 18px 0 28px; max-width: 460px; }
   .hero .eyebrow { display: block; margin-bottom: 16px; }
   .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
   .fine { margin-top: 14px; font-size: 13px; color: var(--w30); }
-  /* The block screen is always Ember, as in the app. */
+  /* The block screen, live, under the schedule film. Always Ember, as in the app. */
   .screen { --w88: rgba(var(--ember-ink),0.88); --w70: rgba(var(--ember-ink),0.70); --w40: rgba(var(--ember-ink),0.40);
-            aspect-ratio: 16 / 10; background: var(--ember); border-radius: 12px; border: 1px solid rgba(var(--ink),0.18);
+            aspect-ratio: 16 / 9; margin: 41px 9px 41px; background: var(--ember); border-radius: 12px; border: 1px solid rgba(var(--ink),0.18);
             box-shadow: 0 30px 90px var(--shadow), 0 0 0 8px #2b2725, 0 0 0 9px rgba(var(--ink),0.18);
             position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; }
-  .screen .title { font-size: clamp(12px, 1.4vw, 17px); font-weight: 300; color: var(--w88); }
-  .screen .count { font-size: clamp(44px, 6.6vw, 80px); font-weight: 100; color: rgb(var(--ember-ink)); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .screen .title { font-size: clamp(12px, 2vw, 22px); font-weight: 300; color: var(--w88); }
+  .screen .count { font-size: clamp(44px, 11vw, 124px); font-weight: 100; color: rgb(var(--ember-ink)); font-variant-numeric: tabular-nums; line-height: 1.15; }
   .screen .bar { width: 46%; height: 2px; background: rgba(var(--ember-ink),0.1); margin: 12px 0 14px; border-radius: 2px; overflow: hidden; }
   .screen .bar i { display: block; height: 100%; background: #9a86a8; width: 0; }
-  .screen .unlock { font-size: clamp(10px, 1vw, 13px); color: var(--w70); }
-  .screen .clock { position: absolute; bottom: 5%; font-size: 11px; color: var(--w40); font-variant-numeric: tabular-nums; }
+  .screen .unlock { font-size: clamp(10px, 1.4vw, 15px); color: var(--w70); }
+  .screen .clock { position: absolute; bottom: 5%; font-size: clamp(11px, 1.1vw, 14px); color: var(--w40); font-variant-numeric: tabular-nums; }
 
   .grid { display: grid; gap: 16px; grid-template-columns: repeat(3, 1fr); }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
@@ -104,7 +104,7 @@
   .card p { color: var(--w50); font-size: 15px; }
   /* How the schedule works: a silent film over a still. The still shows until the film is really playing,
      and stays if it can't. Phones held upright get a taller cut (same query in the HTML and the script). */
-  .film { margin: 0 0 32px; }
+  .film { margin: 0; }
   .film .row { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 16px; }
   .film .row p { color: var(--w50); font-size: 15px; }
   .film .btn { flex: none; min-width: 84px; justify-content: center; }
@@ -116,6 +116,7 @@
   .film.js.on video { opacity: 1; }
   @media (max-width: 600px) and (orientation: portrait) { .film .view { aspect-ratio: 4 / 5; } }
   /* The trailer: our own still, a link to YouTube until it's pressed, then YouTube's player in its place. */
+  .film.trailer { margin: 0; min-width: 0; }
   .trailer .view { background: #000; }
   .trailer .view a, .trailer .view iframe { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; }
   .trailer .btn { position: absolute; left: 16px; bottom: 16px; background: var(--bg); }
@@ -127,7 +128,8 @@
   /* A phone on its side: fit the whole film, and the whole block screen, under the menu bar. */
   @media (max-height: 500px) and (orientation: landscape) {
     .film .view { max-width: calc((100vh - 76px) * 16 / 9); max-width: calc((100svh - 76px) * 16 / 9); }
-    .screen { width: 100%; max-width: calc((100vh - 92px) * 16 / 10); max-width: calc((100svh - 92px) * 16 / 10); margin: 0 auto; }
+    .screen { max-width: calc((100vh - 92px) * 16 / 9); max-width: calc((100svh - 92px) * 16 / 9); margin-left: auto; margin-right: auto; }
+    .screen .count { font-size: 60px; }
   }
 
   /* install: four compact steps */
@@ -202,7 +204,7 @@
     nav .links a:not(.btn):not([href="windows.html"]) { display: none; }
     section { padding-top: 64px; }
   }
-  @media (max-width: 520px) { .steps { grid-template-columns: 1fr; } .two { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 520px) { .screen { aspect-ratio: 16 / 10; } .steps { grid-template-columns: 1fr; } .two { grid-template-columns: minmax(0, 1fr); } }
   nav .links a { white-space: nowrap; }
   .brand { white-space: nowrap; }
   @media (max-width: 520px) {
@@ -270,13 +272,16 @@
       <p class="send-note" hidden>MacBricker runs on a Mac, not on a phone or tablet. Send yourself the link and open it there, or <a href="downloads/MacBricker-3.2.dmg" download>download the file anyway</a>.</p>
       <p class="fine">Free sleep block &middot; Smart block (18+) from £2.80 a month &middot; Version 3.2 &middot; macOS 14+ &middot; Apple Silicon and Intel<br>Disclaimer: doesn't actually turn your Mac into a brick. Please don't try to use it for a building.</p>
     </div>
-    <div class="screen" aria-label="The MacBricker block screen">
-      <div class="title">Time to switch off</div>
-      <div class="count" id="count">1:23:20</div>
-      <div class="bar"><i id="bar"></i></div>
-      <div class="unlock" id="unlock">Unlocks at 07:00</div>
-      <div class="clock" id="clock"></div>
-    </div>
+    <figure class="film trailer" id="trailer">
+      <div class="view">
+        <a href="https://www.youtube.com/watch?v=MOdKuAkszeU" id="trailerPlay" aria-label="Play the MacBricker trailer (one minute, with sound, from YouTube)">
+          <img src="img/trailer-poster-1600.jpg" srcset="img/trailer-poster-800.jpg 800w, img/trailer-poster-1600.jpg 1600w" sizes="(max-width: 860px) 100vw, 512px"
+               width="1600" height="900" alt="" fetchpriority="high">
+          <span class="btn">Play trailer</span>
+        </a>
+      </div>
+      <figcaption class="by">Introducing: a brick. The trailer, one minute with sound. Pressing play loads it from YouTube, or you can <a href="https://www.youtube.com/watch?v=MOdKuAkszeU">watch it there</a>.</figcaption>
+    </figure>
   </header>
 
   <section id="what">
@@ -298,19 +303,13 @@
         </video>
       </div>
     </figure>
-    <figure class="film trailer" id="trailer">
-      <div class="row">
-        <figcaption><p>Introducing: a brick. The trailer, one minute with sound.</p></figcaption>
-      </div>
-      <div class="view">
-        <a href="https://www.youtube.com/watch?v=MOdKuAkszeU" id="trailerPlay" aria-label="Play the MacBricker trailer (one minute, with sound, from YouTube)">
-          <img src="img/trailer-poster-1600.jpg" srcset="img/trailer-poster-800.jpg 800w, img/trailer-poster-1600.jpg 1600w" sizes="(max-width: 1080px) 100vw, 1024px"
-               width="1600" height="900" alt="" loading="lazy">
-          <span class="btn">Play trailer</span>
-        </a>
-      </div>
-      <p class="by">Pressing play loads the video from YouTube. You can also <a href="https://www.youtube.com/watch?v=MOdKuAkszeU">watch it on YouTube</a>.</p>
-    </figure>
+    <div class="screen" aria-label="The MacBricker block screen">
+      <div class="title">Time to switch off</div>
+      <div class="count" id="count">1:23:20</div>
+      <div class="bar"><i id="bar"></i></div>
+      <div class="unlock" id="unlock">Unlocks at 07:00</div>
+      <div class="clock" id="clock"></div>
+    </div>
     <div class="grid">
       <div class="card">
         <span class="label">Sleep block &middot; Hard</span>
