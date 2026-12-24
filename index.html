@@ -132,6 +132,14 @@
     .screen .count { font-size: 60px; }
   }
 
+  /* Privacy note: a hard ink box, so it's easy to spot. Every line has to match privacy.html. */
+  .promise { border: 2px solid rgb(var(--ink)); padding: 28px 32px; }
+  .promise h2 { margin-bottom: 12px; }
+  .promise p { max-width: 760px; color: var(--w70); }
+  .promise p + p { margin-top: 10px; }
+  .promise b { color: var(--w95); font-weight: 600; }
+  @media (max-width: 520px) { .promise { padding: 22px 20px; } }
+
   /* install: four compact steps */
   .steps { list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
   .steps li { counter-increment: s; }
@@ -328,6 +336,15 @@
         <p>During work hours Claude checks what you're on against your goals. Drift off and you get a warning, then a short lock. It's an optional subscription for people aged 18 or over: £2.80 a month, or £3.60 for up to 3 computers. Cancel any time in the app.</p>
         <p class="quip">Claude can see you're scrolling. Claude is not angry, just disappointed.</p>
       </div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="promise" role="note">
+      <h2>We don't watch what you do.</h2>
+      <p><b>The sleep block runs entirely on your Mac.</b> Its schedule, settings and logs stay there, and the app has no analytics or tracking.</p>
+      <p><b>Smart block is optional, and has to check what you're on.</b> While it's on, it sends the app you're using, its window title, the web address, your goals and anything you type to it to Anthropic's AI. That goes through our server, which doesn't keep a copy.</p>
+      <p>If you have a subscription or trial, we hold account details, such as your email address or name, but not what you were doing. <a href="privacy.html">Read the privacy policy</a>.</p>
     </div>
   </section>
 
