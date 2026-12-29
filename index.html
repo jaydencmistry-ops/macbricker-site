@@ -21,6 +21,19 @@
 <meta name="twitter:description" content="Bricks your Mac during set hours. Quitting it doesn&#39;t help. Free for macOS.">
 <meta name="twitter:image" content="https://macbricker.co.uk/img/og.png?v=6">
 <meta name="twitter:image:alt" content="MacBricker: Screen time you can&#39;t cheat. The block screen with a countdown.">
+<!-- languages: head -->
+<link rel="canonical" href="https://macbricker.co.uk/">
+<link rel="alternate" hreflang="en" href="https://macbricker.co.uk/">
+<link rel="alternate" hreflang="de" href="https://macbricker.co.uk/de/">
+<link rel="alternate" hreflang="es" href="https://macbricker.co.uk/es/">
+<link rel="alternate" hreflang="fr" href="https://macbricker.co.uk/fr/">
+<link rel="alternate" hreflang="it" href="https://macbricker.co.uk/it/">
+<link rel="alternate" hreflang="pl" href="https://macbricker.co.uk/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://macbricker.co.uk/pt-br/">
+<link rel="alternate" hreflang="zh-Hans" href="https://macbricker.co.uk/zh/">
+<link rel="alternate" hreflang="x-default" href="https://macbricker.co.uk/">
+<!-- /languages -->
+<link rel="stylesheet" href="lang.css">
 <style>
   /* Paper, the app's light theme, for every visitor. Ember (dark) is kept for the block screen.
      --ink and --bgc are RGB triplets so any opacity can be mixed from them. */
@@ -264,6 +277,10 @@
       <a href="#install">Install</a>
       <a href="#reviews">Reviews</a>
       <a href="windows.html">Windows <span class="beta-tag">Beta</span></a>
+      <!-- languages: menu -->
+<details class="lang"><summary aria-label="Language: English"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="8" cy="8" r="6.4"/><ellipse cx="8" cy="8" rx="2.8" ry="6.4"/><path d="M1.6 8h12.8"/></svg><span class="code">EN</span></summary>
+<ul><li><a href="/" lang="en" hreflang="en" aria-current="true">English</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/" lang="es" hreflang="es">Español</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="/it/" lang="it" hreflang="it">Italiano</a></li><li><a href="/pl/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li></ul></details>
+      <!-- /languages -->
       <a class="btn small primary" href="downloads/MacBricker-3.2.dmg" download data-send="Send link" data-url="https://macbricker.co.uk/">Download</a>
     </div>
   </div>
@@ -427,15 +444,46 @@
   </form>
 </dialog>
 
+<script id="strings">
+  // Every phrase the scripts show. tools/build_languages.py swaps in each language, so keep this valid JSON.
+  const T = {
+    "linkCopied": "Link copied",
+    "play": "Play", "pause": "Pause", "replay": "Replay",
+    "unlocks": "Unlocks at {time}",
+    "noReviews": "No reviews yet. Our early users are asleep, which is sort of the point.",
+    "leaveReview": "Leave a review",
+    "outOf5": "{n} out of 5",
+    "pickStars": "Pick a star rating.",
+    "sending": "Sending... this can take a few seconds.",
+    "thanksPending": "Thanks! It will appear once approved.",
+    "thanksReview": "Thanks for the review!",
+    "sent": "Sent. Thank you.",
+    "slow": "Taking too long to send.",
+    "failed": "Couldn't send.",
+    "emailInstead": "Email it instead",
+    "forms": {
+      "loophole": { "kind": "Loophole", "title": "Report a loophole", "hint": "How did you get around a block? Step by step is most useful. Reports are never published.",
+                    "field": "What happened", "ph": "1. During a block I...\n2. Then...\n3. The screen...", "send": "Send report" },
+      "bug": { "kind": "Bug", "title": "Report a bug", "hint": "What went wrong, and what did you expect to happen?",
+               "field": "What happened", "ph": "1. I opened...\n2. Then...\n3. Expected... but got...", "send": "Send report" },
+      "idea": { "kind": "Suggestion", "title": "Suggest an improvement", "hint": "What would make MacBricker better for you?",
+                "field": "Your idea", "ph": "It would be great if...", "send": "Send suggestion" },
+      "review": { "kind": "Review", "title": "Leave a review", "hint": "How has MacBricker worked for you? Reviews are checked before they appear here.",
+                  "field": "Your review", "ph": "What changed since you started using it?", "send": "Send review" }
+    }
+  };
+</script>
+<script src="lang.js"></script>
 <script src="send-link.js"></script>
 <script>
+  const locale = document.documentElement.lang === 'en' ? 'en-GB' : document.documentElement.lang;
   // Schedule film: plays while it's on screen, unless the visitor paused it or asked for less motion.
   (() => {
     const film = document.getElementById('film'), btn = document.getElementById('filmBtn'), box = film.closest('.film');
     const upright = matchMedia('(max-width: 600px) and (orientation: portrait)');
     let held = matchMedia('(prefers-reduced-motion: reduce)').matches, seen = false;
     film.controls = false; film.muted = true; btn.hidden = false; box.classList.add('js');
-    const label = () => { btn.textContent = !film.paused ? 'Pause' : film.ended ? 'Replay' : 'Play'; };
+    const label = () => { btn.textContent = !film.paused ? T.pause : film.ended ? T.replay : T.play; };
     // No autoplay (Low Power Mode on iPhone) just leaves the Play button.
     const play = () => film.play().catch(label);
     // If the last source fails too, the film can't play: leave the still, without a button.
@@ -475,8 +523,7 @@
   const t0 = Date.now();
   const pad = n => String(n).padStart(2, '0');
   const fmtTime = d => pad(d.getHours()) + ':' + pad(d.getMinutes());
-  const days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
-  const months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const today = new Intl.DateTimeFormat(locale, { weekday: 'long', day: 'numeric', month: 'long' });
   function tick() {
     const elapsed = Math.floor((Date.now() - t0) / 1000);
     const left = ((start - elapsed) % total + total) % total;
@@ -484,12 +531,12 @@
     document.getElementById('count').textContent = h + ':' + pad(m) + ':' + pad(s);
     document.getElementById('bar').style.width = ((1 - left / total) * 100).toFixed(2) + '%';
     const now = new Date();
-    document.getElementById('unlock').textContent = 'Unlocks at ' + fmtTime(new Date(now.getTime() + left * 1000));
-    document.getElementById('clock').textContent = fmtTime(now) + '  ·  ' + days[now.getDay()] + ' ' + now.getDate() + ' ' + months[now.getMonth()];
+    document.getElementById('unlock').textContent = T.unlocks.replace('{time}', fmtTime(new Date(now.getTime() + left * 1000)));
+    document.getElementById('clock').textContent = fmtTime(now) + '  ·  ' + today.format(now);
   }
   tick(); setInterval(tick, 1000);
 
-  // Reports, suggestions and reviews. Sent through Web3Forms to the address the key was made for;
+  // Reports, suggestions and reviews (always labelled in English in our inbox). Sent through Web3Forms to the address the key was made for;
   // falls back to the visitor's mail app. The access key is meant to be public.
   const WEB3FORMS_KEY = 'd04394fc-7dfe-4ef7-b98e-2dea3feb4460';
   const REPORT_TO = 'macbrickerofficial@gmail.com';
@@ -497,16 +544,6 @@
   const form = document.getElementById('reportForm');
   const statusEl = document.getElementById('reportStatus');
   const sendBtn = document.getElementById('reportSend');
-  const copy = {
-    loophole: { kind: 'Loophole', title: 'Report a loophole', hint: 'How did you get around a block? Step by step is most useful. Reports are never published.',
-                field: 'What happened', ph: '1. During a block I...\n2. Then...\n3. The screen...', send: 'Send report' },
-    bug: { kind: 'Bug', title: 'Report a bug', hint: 'What went wrong, and what did you expect to happen?',
-           field: 'What happened', ph: '1. I opened...\n2. Then...\n3. Expected... but got...', send: 'Send report' },
-    idea: { kind: 'Suggestion', title: 'Suggest an improvement', hint: 'What would make MacBricker better for you?',
-            field: 'Your idea', ph: 'It would be great if...', send: 'Send suggestion' },
-    review: { kind: 'Review', title: 'Leave a review', hint: 'How has MacBricker worked for you? Reviews are checked before they appear here.',
-              field: 'Your review', ph: 'What changed since you started using it?', send: 'Send review' }
-  };
   let kind = 'loophole';
   let rating = 0;
 
@@ -518,8 +555,8 @@
   const headBtn = document.getElementById('reviewHeadBtn');
   function showEmpty() {
     headBtn.hidden = true;
-    list.innerHTML = '<div class="card review empty"><p class="muted">No reviews yet. Our early users are asleep, which is sort of the point.</p>' +
-      '<button class="btn small primary" type="button" data-report="review">Leave a review</button></div>';
+    list.innerHTML = '<div class="card review empty"><p class="muted">' + T.noReviews + '</p>' +
+      '<button class="btn small primary" type="button" data-report="review">' + T.leaveReview + '</button></div>';
   }
   function showReviews(reviews) {
     if (!reviews.length) return showEmpty();
@@ -531,7 +568,7 @@
       card.className = 'card review';
       const stars = document.createElement('div');
       stars.className = 'rating';
-      stars.setAttribute('aria-label', n + ' out of 5');
+      stars.setAttribute('aria-label', T.outOf5.replace('{n}', n));
       stars.textContent = '\u2605'.repeat(n) + '\u2606'.repeat(5 - n);
       const q = document.createElement('blockquote');
       q.textContent = r.text;
@@ -549,7 +586,7 @@
         showReviews(Array.isArray(d.reviews) ? d.reviews : []);
         // Hidden until the Sheet's script returns a count. The count starts from 2.
         if (typeof d.downloads === 'number') {
-          document.getElementById('dlNum').textContent = (d.downloads + 2).toLocaleString('en-GB');
+          document.getElementById('dlNum').textContent = (d.downloads + 2).toLocaleString(locale);
           document.getElementById('dlCount').hidden = false;
         }
       })
@@ -575,12 +612,12 @@
     if (!b) return;
     kind = b.dataset.report;
     dlg.dataset.kind = kind;
-    document.getElementById('reportKind').textContent = copy[kind].kind;
-    document.getElementById('reportTitle').textContent = copy[kind].title;
-    document.getElementById('reportHint').textContent = copy[kind].hint;
-    document.getElementById('detailsLabel').textContent = copy[kind].field;
-    form.details.placeholder = copy[kind].ph;
-    sendBtn.textContent = copy[kind].send;
+    document.getElementById('reportKind').textContent = T.forms[kind].kind;
+    document.getElementById('reportTitle').textContent = T.forms[kind].title;
+    document.getElementById('reportHint').textContent = T.forms[kind].hint;
+    document.getElementById('detailsLabel').textContent = T.forms[kind].field;
+    form.details.placeholder = T.forms[kind].ph;
+    sendBtn.textContent = T.forms[kind].send;
     statusEl.textContent = '';
     sendBtn.disabled = false;
     dlg.showModal();
@@ -592,10 +629,10 @@
   form.addEventListener('submit', async e => {
     e.preventDefault();
     if (form._honey.value) return;
-    if (kind === 'review' && !rating) { statusEl.textContent = 'Pick a star rating.'; return; }
+    if (kind === 'review' && !rating) { statusEl.textContent = T.pickStars; return; }
     const subject = kind === 'review' ? 'MacBricker review (' + rating + '/5)'
                   : kind === 'idea' ? 'MacBricker suggestion'
-                  : 'MacBricker ' + copy[kind].kind.toLowerCase() + ' report';
+                  : 'MacBricker ' + kind + ' report';
     const fields = kind === 'review' ? {
       Type: 'Review',
       Rating: rating + ' / 5',
@@ -608,7 +645,7 @@
       Idea: form.details.value.trim(),
       'Reply to': form.email.value.trim() || 'not given'
     } : {
-      Type: copy[kind].kind,
+      Type: kind === 'bug' ? 'Bug' : 'Loophole',
       Details: form.details.value.trim(),
       'macOS version': form.macos.value.trim() || 'not given',
       'MacBricker version': form.version.value.trim() || 'not given',
@@ -616,7 +653,7 @@
     };
     const body = Object.entries(fields).map(([k, v]) => k + ': ' + v).join('\n\n');
     sendBtn.disabled = true;
-    statusEl.textContent = 'Sending... this can take a few seconds.';
+    statusEl.textContent = T.sending;
     try {
       if (kind === 'review' && REVIEWS_URL) {
         // Store in the Sheet (needed for it to appear) and email a copy; the email is best effort.
@@ -632,8 +669,8 @@
         }).catch(() => {});
         const saved = await toSheet;
         if (saved.success !== true) throw new Error(saved.message || 'failed');
-        statusEl.textContent = form.publish.checked ? 'Thanks! It will appear once approved.' : 'Thanks for the review!';
-        form.reset(); form.version.value = '3.2'; setRating(0);
+        statusEl.textContent = form.publish.checked ? T.thanksPending : T.thanksReview;
+        form.reset(); setRating(0);
         setTimeout(() => dlg.close(), 2200);
         return;
       }
@@ -649,14 +686,14 @@
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok || data.success !== true) throw new Error(data.message || 'failed');
-      statusEl.textContent = 'Sent. Thank you.';
-      form.reset(); form.version.value = '3.2'; setRating(0);
+      statusEl.textContent = T.sent;
+      form.reset(); setRating(0);
       setTimeout(() => dlg.close(), 1600);
     } catch (err) {
       sendBtn.disabled = false;
       const link = 'mailto:' + REPORT_TO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-      const why = err && err.name === 'TimeoutError' ? 'Taking too long to send.' : 'Couldn\'t send.';
-      statusEl.innerHTML = why + ' <a href="' + link + '">Email it instead</a>.';
+      const why = err && err.name === 'TimeoutError' ? T.slow : T.failed;
+      statusEl.innerHTML = why + ' <a href="' + link + '">' + T.emailInstead + '</a>.';
     }
   });
 </script>

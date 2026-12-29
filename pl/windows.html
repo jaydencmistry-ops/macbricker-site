@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<!-- Built from /windows.html by tools/build_languages.py. Edit that and i18n/, not this. -->
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PCBricker™ (Beta) · MacBricker na Windows 11</title>
+<meta name="copyright" content="© 2026 Jayden Mistry. All rights reserved.">
+<meta name="description" content="PCBricker to wersja MacBrickera na Windows 11, w fazie beta. Jak zainstalować niepodpisaną wersję beta i w czym ustępuje MacBrickerowi.">
+<link rel="icon" type="image/png" href="/img/icon.png">
+<!-- languages: head -->
+<link rel="canonical" href="https://macbricker.co.uk/pl/windows.html">
+<link rel="alternate" hreflang="en" href="https://macbricker.co.uk/windows.html">
+<link rel="alternate" hreflang="de" href="https://macbricker.co.uk/de/windows.html">
+<link rel="alternate" hreflang="es" href="https://macbricker.co.uk/es/windows.html">
+<link rel="alternate" hreflang="fr" href="https://macbricker.co.uk/fr/windows.html">
+<link rel="alternate" hreflang="it" href="https://macbricker.co.uk/it/windows.html">
+<link rel="alternate" hreflang="pl" href="https://macbricker.co.uk/pl/windows.html">
+<link rel="alternate" hreflang="pt-BR" href="https://macbricker.co.uk/pt-br/windows.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://macbricker.co.uk/zh/windows.html">
+<link rel="alternate" hreflang="x-default" href="https://macbricker.co.uk/windows.html">
+<!-- /languages -->
+<link rel="stylesheet" href="/lang.css">
+<style>
+  /* Same Paper look as index.html. */
+  :root {
+    --bgc: 243,239,231; --ink: 38,35,31; --panel: #ebe5da;
+    --sleep: #5d6f8f; --smart: #8b9a68; --free: #c59a5e; --ember: #181514; --ember-ink: 236,230,225;
+    --bg: rgb(var(--bgc)); --card: rgba(var(--ink),0.035); --line: rgba(var(--ink),0.10);
+    --w95: rgba(var(--ink),0.95); --w88: rgba(var(--ink),0.88); --w70: rgba(var(--ink),0.72);
+    --w50: rgba(var(--ink),0.66); --w40: rgba(var(--ink),0.64); --w30: rgba(var(--ink),0.64);
+    --radius: 12px; --font: "Helvetica Neue", Helvetica, Arial, sans-serif; color-scheme: light;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--w88); font: 16px/1.55 var(--font); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(var(--bgc),0.82); border-bottom: 1px solid var(--line);
+        backdrop-filter: saturate(150%) blur(16px); -webkit-backdrop-filter: saturate(150%) blur(16px); }
+  nav .wrap { display: flex; align-items: center; height: 60px; gap: 28px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; color: var(--w95); }
+  .brand img { width: 28px; height: 28px; border-radius: 7px; }
+  nav .links { display: flex; align-items: center; gap: 24px; margin-left: auto; font-size: 14px; }
+  nav .links a { text-decoration: none; color: var(--w50); }
+  nav .links a:hover, nav .links a.on { color: var(--w95); }
+  .beta-tag { display: inline-block; margin-left: 4px; padding: 1px 6px; border: 1px solid rgba(var(--ink),0.45); border-radius: 4px;
+              font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; vertical-align: 1px; color: var(--w70); }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 22px; border-radius: 999px; font: 500 15px var(--font);
+         text-decoration: none; cursor: pointer; background: rgba(var(--ink),0.07); color: var(--w95); border: 1px solid var(--line); }
+  .btn:hover { background: rgba(var(--ink),0.12); }
+  .btn.primary { background: rgb(var(--ink)); color: var(--bg); border-color: transparent; }
+  nav .links a.btn.primary { color: var(--bg); }
+  .btn.small { padding: 7px 16px; font-size: 13px; }
+  .label { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--w40); }
+  h1 { font-size: clamp(38px, 5vw, 58px); line-height: 1.05; font-weight: 600; letter-spacing: -0.03em; color: var(--w95); }
+  h2 { font-size: clamp(26px, 3vw, 34px); line-height: 1.15; font-weight: 600; letter-spacing: -0.02em; color: var(--w95); margin-bottom: 24px; }
+  h3 { font-size: 17px; font-weight: 600; color: var(--w95); margin-bottom: 6px; }
+  .lede { font-size: 18px; color: var(--w50); }
+  section { padding: 80px 0 0; }
+  .hero { padding: 64px 0 0; max-width: 760px; }
+  .hero .lede { margin: 18px 0 28px; }
+  .hero .eyebrow { display: block; margin-bottom: 16px; }
+  .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+  .fine { margin-top: 14px; font-size: 13px; color: var(--w30); }
+  /* The beta warning: a hard ink box, like the app's stamp. */
+  .beta { margin-top: 36px; border: 2px solid rgb(var(--ink)); padding: 22px 24px; max-width: 760px; }
+  .beta b { color: var(--w95); }
+  .beta p + p { margin-top: 8px; }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(3, 1fr); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+  .card p { color: var(--w50); font-size: 15px; }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-bottom: 12px; }
+  ol.install { list-style: none; counter-reset: s; display: grid; gap: 14px; max-width: 820px; }
+  ol.install > li { counter-increment: s; position: relative;
+                    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px 22px 78px; }
+  ol.install > li::before { content: counter(s); position: absolute; left: 24px; top: 20px; display: grid; place-items: center; width: 30px; height: 30px;
+                    border-radius: 50%; background: rgb(var(--ink)); color: var(--bg); font-size: 13px; font-weight: 600; }
+  ol.install b { color: var(--w95); }
+  ol.install > li > b:first-child { display: block; margin: 4px 0 6px; }
+  ol.install > li > p + p, ol.install > li > ul + p { margin-top: 8px; }
+  ol.install p, ol.install ul { color: var(--w70); font-size: 15px; }
+  ol.install ul { padding-left: 18px; margin-top: 6px; }
+  ol.install li li { margin-bottom: 4px; }
+  .path { font-weight: 600; color: var(--w88); }
+  code { font: 13.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: rgba(var(--ink),0.06); padding: 1px 5px; border-radius: 4px; }
+  table { width: 100%; max-width: 900px; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+  th { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--w40); }
+  td:first-child { font-weight: 600; color: var(--w95); width: 26%; }
+  td { color: var(--w70); }
+  .note { margin-top: 16px; font-size: 14px; color: var(--w50); max-width: 820px; }
+  footer { margin-top: 88px; border-top: 1px solid var(--line); padding: 32px 0 40px; font-size: 12px; color: var(--w30); }
+  footer a { color: var(--w50); text-decoration: none; }
+  @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } nav .links a:not(.btn):not(.on) { display: none; } section { padding-top: 60px; } }
+  nav .links a { white-space: nowrap; }
+  .brand { white-space: nowrap; }
+  @media (max-width: 520px) {
+    ol.install > li { padding: 18px 18px 18px 62px; }
+    ol.install > li::before { left: 18px; top: 17px; }
+    nav .wrap { gap: 12px; }
+    nav .links { gap: 14px; }
+    nav .wrap { padding: 0 16px; }
+    nav .links .long { display: none; }
+    nav .links a.btn.small { padding: 7px 12px; }
+    .brand img { width: 24px; height: 24px; }
+  }
+  @media (max-width: 430px) { nav .beta-tag { display: none; } }
+  @media (max-width: 359px) { nav .brand-name { display: none; } }
+  .send-note { margin-top: 14px; font-size: 14px; color: var(--w70); }
+  /* Phones and tablets: text you can read, and controls a thumb can hit (44px is Apple's minimum).
+     Fields are 16px because iPhones zoom the page into anything smaller. */
+  @media (max-width: 860px), (pointer: coarse) {
+    .btn, nav .links a.btn.small { min-height: 44px; justify-content: center; }
+    .brand, nav .links a { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; }
+    nav .links a:not(.btn) { gap: 0.3em; }
+    .label, .beta-tag, th { font-size: 12px; }
+    footer a { display: inline-block; padding: 12px 0; }
+    footer { font-size: 13px; }
+    .btn.small { font-size: 14px; }
+    code { overflow-wrap: anywhere; }
+  }
+  a:focus-visible, button:focus-visible, .btn:focus-visible { outline: 2px solid rgb(var(--ink)); outline-offset: 2px; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="./"><picture style="display:flex"><img src="/img/icon.png" alt=""></picture><span class="brand-name">MacBricker</span></a>
+    <div class="links">
+      <a href="./">Mac</a> <a class="on" href="windows.html">Windows <span class="beta-tag">Beta</span></a>
+      <!-- languages: menu -->
+<details class="lang"><summary aria-label="Language: Polski"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="8" cy="8" r="6.4"/><ellipse cx="8" cy="8" rx="2.8" ry="6.4"/><path d="M1.6 8h12.8"/></svg><span class="code">PL</span></summary>
+<ul><li><a href="/windows.html" lang="en" hreflang="en">English</a></li><li><a href="/de/windows.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/windows.html" lang="es" hreflang="es">Español</a></li><li><a href="/fr/windows.html" lang="fr" hreflang="fr">Français</a></li><li><a href="/it/windows.html" lang="it" hreflang="it">Italiano</a></li><li><a href="/pl/windows.html" lang="pl" hreflang="pl" aria-current="true">Polski</a></li><li><a href="/pt-br/windows.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/zh/windows.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li></ul></details>
+      <!-- /languages -->
+      <a class="btn small primary" href="/downloads/PCBricker-0.2.0-beta.msi" download data-send="Wyślij link" data-url="https://macbricker.co.uk/pl/windows.html"><span>Pobierz<span class="long"> wersję beta</span></span></a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header class="hero" id="top">
+    <p class="label eyebrow">Windows 11 · Testowa wersja beta · Dawniej Windows Shutter</p>
+    <h1>PCBricker. MacBricker na Twojego peceta.</h1>
+    <p class="lede">Ta sama blokada snu i ta sama inteligentna blokada co w MacBrickerze, zbudowane od nowa dla Windows 11. Wszystkie ekrany gasną w ustawionych godzinach, a zamykanie nic nie daje.</p>
+    <div class="ctas">
+      <a class="btn primary" href="/downloads/PCBricker-0.2.0-beta.msi" download data-send="Wyślij link na mój komputer" data-url="https://macbricker.co.uk/pl/windows.html">Pobierz wersję beta na Windows 11</a> <a class="btn" href="#install">Jak zainstalować</a> <a class="btn" href="#short">W czym ustępuje</a>
+    </div>
+    <p class="send-note" hidden>PCBricker działa na komputerze z Windows 11, nie na telefonie ani tablecie. Wyślij sobie link i otwórz go tam albo <a href="/downloads/PCBricker-0.2.0-beta.msi" download>mimo to pobierz plik</a>.</p>
+    <p class="fine">Za darmo · Wersja 0.2.0 beta · Aplikacja tylko po angielsku · 54 MB · Windows 11, 64-bitowy · Chrome, Edge i Opera<br>Najpierw przeczytaj <a href="#install">Jak zainstalować</a>: Windows wyświetli ostrzeżenie, bo aplikacja nie jest jeszcze podpisana.</p>
+
+    <div class="beta" role="note">
+      <p><b>To jest wersja beta.</b> PCBricker jest nowy i nie był testowany nawet w przybliżeniu tak jak MacBricker. Spodziewaj się niedoróbek, a może i błędu, przez który nie zablokuje albo zablokuje wtedy, gdy nie powinien. Instaluj tylko, jeśli chcesz go testować, zacznij w trybie testowym i zachowaj konto administratora, na które możesz się zalogować.</p>
+      <p><b>Nie ma jeszcze podpisu cyfrowego,</b> więc Windows ostrzeże Cię przed uruchomieniem. Kroki poniżej dokładnie opisują, co zobaczysz. Pobieraj go tylko z tej strony.</p>
+      <p>Coś nie działa? W Setup przejdź do Settings &gt; <b>Save logs for testing</b> i wyślij plik e-mailem na adres <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a>.</p>
+    </div>
+  </header>
+
+  <section id="what">
+    <p class="label">Co jest takie samo</p>
+    <h2>Wszystko, dzięki czemu działa MacBricker.</h2>
+    <div class="grid">
+      <div class="card"><span class="dot" style="background:var(--sleep)"></span><h3>Blokada snu</h3><p>Zasłania wszystkie ekrany w wybranych godzinach. Działa jako część Windows, więc zakończenie jej w Menedżerze zadań nic nie daje, a zbyt częste próby kończą się wylogowaniem.</p></div>
+      <div class="card"><span class="dot" style="background:var(--smart)"></span><h3>Inteligentna blokada</h3><p>AI mniej więcej raz na minutę porównuje to, co masz na pierwszym planie, z Twoimi celami. Jeśli się rozproszysz, dostaniesz 5 minut ostrzeżenia, a potem 10 minut blokady. Działa z kluczem API Claude'a lub ChatGPT. Dla osób, które mają co najmniej 18 lat.</p></div>
+      <div class="card"><span class="dot" style="background:var(--free)"></span><h3>Przerwa</h3><p>Poproś AI o czas wolny albo o zdjęcie jednej blokady snu. Zdecyduje, czy powód jest uczciwy, w sztywnych granicach zapisanych w kodzie.</p></div>
+    </div>
+    <p class="note">Ten sam harmonogram, to samo okno zmian, te same ostrzeżenia i ta sama aplikacja Setup, w wersjach Paper (jasna) i Ember (ciemna). Dowolny klucz API: klucz Claude'a z <a href="https://platform.claude.com">platform.claude.com</a> lub klucz ChatGPT z <a href="https://platform.openai.com">platform.openai.com</a>. Subskrypcja ChatGPT Plus ani Claude'a nie obejmuje API: płaci się za zużycie, mniej więcej od $1 do $3 miesięcznie.</p>
+  </section>
+
+  <section id="install">
+    <p class="label">Instalacja</p>
+    <h2>Instalacja niepodpisanej wersji beta, krok po kroku.</h2>
+    <ol class="install">
+      <li>
+        <b>Sprawdź, czy masz Windows 11, i przygotuj konta</b>
+        <p>Start &gt; Ustawienia &gt; System &gt; Informacje powinno pokazywać Windows 11. Setup zapyta, <b>kto ma hasło administratora</b>, więc zdecyduj o tym teraz:</p>
+        <ul>
+          <li><b>Ktoś inny</b> (trudniej obejść): Twoje codzienne konto to <b>Użytkownik standardowy</b>, a zaufana osoba trzyma hasło do osobnego konta administratora. Utwórz je w <span class="path">Ustawienia &gt; Konta &gt; Inni użytkownicy &gt; Dodaj konto</span>, a potem zmień tam typ własnego konta na Użytkownik standardowy.</li>
+          <li><b>Ja:</b> nic nie trzeba zmieniać. Możesz wymusić zamknięcie PCBrickera, ale za każdym razem zostanie to zapisane i pokazane na ekranie blokady.</li>
+        </ul>
+      </li>
+      <li>
+        <b>Wyłącz Smart App Control</b>
+        <p>Smart App Control blokuje każdą niepodpisaną aplikację, bez wyjątków, więc musi być wyłączone. Otwórz <span class="path">Start &gt; Zabezpieczenia Windows &gt; Kontrola aplikacji i przeglądarki &gt; Ustawienia Smart App Control</span> i wybierz <b>Wyłączone</b>. Jeśli już jest wyłączone, pomiń ten krok.</p>
+        <p>Po wyłączeniu Windows jest ogólnie mniej rygorystyczny wobec nieznanych aplikacji. W starszych wersjach Windows 11 nie dało się włączyć tego z powrotem bez resetowania Windows; po ostatnich aktualizacjach się da, ale PCBricker nie działa, gdy ta funkcja jest włączona. Ten krok zniknie, gdy PCBricker będzie podpisany.</p>
+      </li>
+      <li>
+        <b>Pobierz instalator</b>
+        <p>Przeglądarka może powiedzieć, że plik nie jest często pobierany. W Edge: najedź na pobrany plik i kliknij <b>…</b> &gt; <b>Zachowaj</b> &gt; <b>Pokaż więcej</b> &gt; <b>Zachowaj mimo to</b>. W Chrome: kliknij <b>Zachowaj</b>.</p>
+        <p>Opcjonalne sprawdzenie: w PowerShell wynik <code>Get-FileHash .\PCBricker-0.2.0-beta.msi</code> powinien być zgodny z SHA-256 podanym <a href="#get">pod przyciskiem pobierania</a>.</p>
+      </li>
+      <li>
+        <b>Uruchom go i przejdź przez SmartScreen</b>
+        <p>Kliknij instalator dwukrotnie. Niebieskie okno pokaże komunikat „System Windows ochronił ten komputer”. Kliknij <b>Więcej informacji</b>, sprawdź, czy nazwa aplikacji to <b>PCBricker-0.2.0-beta.msi</b>, a potem kliknij <b>Uruchom mimo to</b>.</p>
+      </li>
+      <li>
+        <b>Wpisz hasło administratora</b>
+        <p>Windows poprosi o zgodę. Na koncie standardowym zapyta o nazwę i hasło administratora: jeśli trzyma je ktoś inny, to zadanie dla tej osoby. PCBricker zainstaluje swoją usługę i otworzy Setup.</p>
+      </li>
+      <li>
+        <b>Skonfiguruj i aktywuj</b>
+        <p>Przejdź przez ekrany powitalne, wskaż, kto ma hasło administratora, przeciągnij blokadę snu i inteligentne godziny na miejsce, dodaj swoje cele i klucz API, jeśli chcesz inteligentną blokadę (tylko od 18 lat), i kliknij <b>Activate</b> (jeszcze raz hasło administratora). Na początku włączony jest tryb testowy: <b>Ctrl+Alt+Win+B</b> albo mały link <b>Bail</b> w lewym górnym rogu ekranu blokady wstrzymuje blokadę na 30 minut. Wyłącz go w ustawieniach, gdy zaufasz aplikacji.</p>
+      </li>
+    </ol>
+    <p class="note">Masz już Windows Shutter? PCBricker to ta sama aplikacja pod nową nazwą. Uruchom nowy instalator bez usuwania starej wersji: harmonogram, klucz API i ustawienia zostaną.</p>
+    <p class="note">Aby odinstalować: Setup &gt; Settings &gt; <b>Uninstall</b>, w Twoim oknie zmian (albo z konta zwolnionego z blokad). Przywraca to wszystkie zmienione ustawienia Windows. Odinstalowanie z listy zainstalowanych aplikacji Windows nie zadziała, gdy jest aktywny: to celowe.</p>
+  </section>
+
+  <section id="short">
+    <p class="label">Uczciwa lista</p>
+    <h2>W czym ustępuje MacBrickerowi.</h2>
+    <table>
+      <thead><tr><th>Co</th><th>PCBricker beta</th></tr></thead>
+      <tbody>
+        <tr><td>Testy</td><td>Znacznie mniej przetestowany niż MacBricker. Zakładaj, że każda blokada może zawieść, i daj nam znać, gdy tak się stanie.</td></tr>
+        <tr><td>Podpis</td><td>Brak podpisu cyfrowego: Smart App Control musi być wyłączone, a SmartScreen ostrzega przy instalacji. MacBricker wymaga tylko jednego „Otwórz mimo to”.</td></tr>
+        <tr><td>Przeglądarki</td><td>Odczytać można tylko Chrome, Edge i Operę. W inteligentnych godzinach każda inna przeglądarka (Firefox, Brave, Vivaldi i tak dalej) liczy się jako rozproszenie. Paski adresu są odczytywane przez interfejs ułatwień dostępu Windows, który czasem może zawieść; wtedy poprosimy Cię o wyjaśnienie.</td></tr>
+        <tr><td>Ctrl+Alt+Del</td><td>Żadna aplikacja nie może tego zablokować. Podczas blokady z menu znikają Menedżer zadań, Zablokuj i Przełącz użytkownika, ale Wyloguj zostaje (blokada wraca po zalogowaniu). Możesz zdecydować, żeby Menedżer zadań był dostępny.</td></tr>
+        <tr><td>Konta administratora</td><td>Administrator może cofnąć wszystko, tak jak na Macu. W Windows codzienne konta częściej są kontami administratora, więc jeśli hasło jest u Ciebie, obejście blokady jest zapisywane, a nie uniemożliwiane.</td></tr>
+        <tr><td>Inteligentna blokada</td><td>Część, która sprawdza, co robisz, działa na Twoim koncie. Ktoś z wiedzą techniczną mógłby oszukać inteligentną blokadę (ale nie blokadę snu, która działa jako część Windows).</td></tr>
+        <tr><td>Wersje Windows</td><td>Tylko Windows 11. Nie Windows 10 ani Windows w trybie S.</td></tr>
+        <tr><td>Rozmiar</td><td>Około 54 MB do pobrania wobec 2 MB MacBrickera, bo zawiera własną kopię .NET.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="get">
+    <p class="label">Pobierz</p>
+    <h2>PCBricker 0.2.0 beta.</h2>
+    <p class="lede" style="max-width:720px">Testowa wersja beta na Windows 11. Najpierw przeczytaj <a href="#install">kroki instalacji</a>, a gdy coś się zepsuje, wyślij dzienniki na adres <a href="mailto:macbrickerofficial@gmail.com?subject=PCBricker%20beta">macbrickerofficial@gmail.com</a>.</p>
+    <div class="ctas" style="margin-top:24px"><a class="btn primary" href="/downloads/PCBricker-0.2.0-beta.msi" download data-send="Wyślij link na mój komputer" data-url="https://macbricker.co.uk/pl/windows.html">Pobierz PCBricker-0.2.0-beta.msi (54 MB)</a></div>
+    <p class="note">SHA-256: <code style="word-break:break-all">72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3</code></p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Jayden Mistry. Wszelkie prawa zastrzeżone. MacBricker™ i PCBricker™ są znakami towarowymi Jayden Mistry. Mac jest znakiem towarowym Apple Inc. Windows jest znakiem towarowym grupy firm Microsoft; PCBricker nie jest tworzony ani wspierany przez Microsoft. Bez powiązań z Anthropic ani OpenAI. · <a href="/privacy.html?lang=pl">Polityka prywatności (po angielsku)</a> · <a href="/terms.html?lang=pl">Warunki korzystania (po angielsku)</a></div>
+</footer>
+<script id="strings">
+  // Phrases the scripts show. Same rules as index.html.
+  const T = {"linkCopied": "Link skopiowany"};
+</script>
+<script src="/lang.js"></script>
+<script src="/send-link.js"></script>
+</body>
+</html>

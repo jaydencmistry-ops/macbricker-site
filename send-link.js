@@ -26,7 +26,7 @@
         try { return await navigator.share({ url }); }
         catch (err) { if (err.name === 'AbortError') return; } // they closed the share sheet
       }
-      try { await navigator.clipboard.writeText(url); say('Link copied'); }
+      try { await navigator.clipboard.writeText(url); say(T.linkCopied); }
       catch { location.href = 'mailto:?body=' + encodeURIComponent(url); }
     });
   });

@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<!-- Built from /index.html by tools/build_languages.py. Edit that and i18n/, not this. -->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MacBricker™ · Le temps d’écran sans triche</title>
+<meta name="copyright" content="© 2026 Jayden Mistry. All rights reserved.">
+<meta name="description" content="Le temps d’écran sans triche. MacBricker couvre tous les écrans de votre Mac aux heures que vous choisissez. Le quitter ne sert à rien. En option, le blocage intelligent utilise Claude pour vous aider à rester concentré.">
+<link rel="icon" type="image/png" href="/img/icon.png">
+<meta property="og:site_name" content="MacBricker">
+<meta property="og:title" content="MacBricker™ : le temps d’écran sans triche">
+<meta property="og:description" content="Transforme votre Mac en brique aux heures prévues. Le quitter ne sert à rien. Gratuit pour macOS.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://macbricker.co.uk/fr/">
+<meta property="og:image" content="https://macbricker.co.uk/img/og.png?v=6">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MacBricker : le temps d’écran sans triche. L’écran de blocage avec un compte à rebours.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MacBricker™ : le temps d’écran sans triche">
+<meta name="twitter:description" content="Transforme votre Mac en brique aux heures prévues. Le quitter ne sert à rien. Gratuit pour macOS.">
+<meta name="twitter:image" content="https://macbricker.co.uk/img/og.png?v=6">
+<meta name="twitter:image:alt" content="MacBricker : le temps d’écran sans triche. L’écran de blocage avec un compte à rebours.">
+<!-- languages: head -->
+<link rel="canonical" href="https://macbricker.co.uk/fr/">
+<link rel="alternate" hreflang="en" href="https://macbricker.co.uk/">
+<link rel="alternate" hreflang="de" href="https://macbricker.co.uk/de/">
+<link rel="alternate" hreflang="es" href="https://macbricker.co.uk/es/">
+<link rel="alternate" hreflang="fr" href="https://macbricker.co.uk/fr/">
+<link rel="alternate" hreflang="it" href="https://macbricker.co.uk/it/">
+<link rel="alternate" hreflang="pl" href="https://macbricker.co.uk/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://macbricker.co.uk/pt-br/">
+<link rel="alternate" hreflang="zh-Hans" href="https://macbricker.co.uk/zh/">
+<link rel="alternate" hreflang="x-default" href="https://macbricker.co.uk/">
+<!-- /languages -->
+<link rel="stylesheet" href="/lang.css">
+<style>
+  /* Paper, the app's light theme, for every visitor. Ember (dark) is kept for the block screen.
+     --ink and --bgc are RGB triplets so any opacity can be mixed from them. */
+  :root {
+    --bgc: 243,239,231; --ink: 38,35,31; --panel: #ebe5da;
+    --sleep: #5d6f8f; --smart: #8b9a68; --free: #c59a5e;
+    --ember: #181514; --ember-ink: 236,230,225;
+    --bg: rgb(var(--bgc));
+    --card: rgba(var(--ink),0.035);
+    --line: rgba(var(--ink),0.10);
+    --w95: rgba(var(--ink),0.95);
+    --w88: rgba(var(--ink),0.88);
+    --w70: rgba(var(--ink),0.72);
+    /* Secondary text: every grey here is at least 4.5:1 on the paper ground (2.40). */
+    --w50: rgba(var(--ink),0.66);
+    --w40: rgba(var(--ink),0.64);
+    --w30: rgba(var(--ink),0.64);
+    --shadow: rgba(var(--ink),0.18);
+    --radius: 12px;
+    --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  [hidden] { display: none !important; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--w88); font: 16px/1.55 var(--font); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(var(--bgc),0.82);
+        backdrop-filter: saturate(150%) blur(16px); -webkit-backdrop-filter: saturate(150%) blur(16px);
+        border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; height: 60px; gap: 28px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; color: var(--w95); }
+  .brand picture { display: flex; }
+  .brand img { width: 28px; height: 28px; border-radius: 7px; }
+  nav .links { display: flex; align-items: center; gap: 24px; margin-left: auto; font-size: 14px; }
+  nav .links a { text-decoration: none; color: var(--w50); }
+  nav .links a:hover { color: var(--w95); }
+
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 22px; border-radius: 999px;
+         font: 500 15px var(--font); text-decoration: none; cursor: pointer;
+         background: rgba(var(--ink),0.07); color: var(--w95); border: 1px solid var(--line); transition: background .15s; }
+  .btn:hover { background: rgba(var(--ink),0.12); }
+  .btn.primary { background: rgb(var(--ink)); color: var(--bg); border-color: transparent; }
+  .btn.primary:hover { background: rgba(var(--ink),0.85); }
+  nav .links a.btn.primary { color: var(--bg); }
+  .btn.small { padding: 7px 16px; font-size: 13px; }
+  .beta-tag { display: inline-block; margin-left: 4px; padding: 1px 6px; border: 1px solid rgba(var(--ink),0.45); border-radius: 4px;
+              font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; vertical-align: 1px; color: var(--w70); }
+
+  .label { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--w40); }
+  h1 { font-size: clamp(38px, 5vw, 58px); line-height: 1.05; font-weight: 600; letter-spacing: -0.03em; color: var(--w95); }
+  h2 { font-size: clamp(26px, 3vw, 34px); line-height: 1.15; font-weight: 600; letter-spacing: -0.02em; color: var(--w95); margin-bottom: 24px; }
+  h3 { font-size: 17px; font-weight: 600; color: var(--w95); margin-bottom: 6px; }
+  .lede { font-size: 18px; color: var(--w50); }
+  section { padding: 88px 0 0; }
+
+  /* hero: copy left, trailer right */
+  .hero { padding: 64px 0 0; display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: center; }
+  .hero .lede { margin: 18px 0 28px; max-width: 460px; }
+  .hero .eyebrow { display: block; margin-bottom: 16px; }
+  .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+  .fine { margin-top: 14px; font-size: 13px; color: var(--w30); }
+  /* The block screen, live, under the schedule film. Always Ember, as in the app. */
+  .screen { --w88: rgba(var(--ember-ink),0.88); --w70: rgba(var(--ember-ink),0.70); --w40: rgba(var(--ember-ink),0.40);
+            aspect-ratio: 16 / 9; margin: 41px 9px 41px; background: var(--ember); border-radius: 12px; border: 1px solid rgba(var(--ink),0.18);
+            box-shadow: 0 30px 90px var(--shadow), 0 0 0 8px #2b2725, 0 0 0 9px rgba(var(--ink),0.18);
+            position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .screen .title { font-size: clamp(12px, 2vw, 22px); font-weight: 300; color: var(--w88); }
+  .screen .count { font-size: clamp(44px, 11vw, 124px); font-weight: 100; color: rgb(var(--ember-ink)); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .screen .bar { width: 46%; height: 2px; background: rgba(var(--ember-ink),0.1); margin: 12px 0 14px; border-radius: 2px; overflow: hidden; }
+  .screen .bar i { display: block; height: 100%; background: #9a86a8; width: 0; }
+  .screen .unlock { font-size: clamp(10px, 1.4vw, 15px); color: var(--w70); }
+  .screen .clock { position: absolute; bottom: 5%; font-size: clamp(11px, 1.1vw, 14px); color: var(--w40); font-variant-numeric: tabular-nums; }
+
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(3, 1fr); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
+  .card .label { display: block; margin-bottom: 12px; }
+
+  .card p { color: var(--w50); font-size: 15px; }
+  /* How the schedule works: a silent film over a still. The still shows until the film is really playing,
+     and stays if it can't. Phones held upright get a taller cut (same query in the HTML and the script). */
+  .film { margin: 0; }
+  .film .row { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 16px; }
+  .film .row p { color: var(--w50); font-size: 15px; }
+  .film .btn { flex: none; min-width: 84px; justify-content: center; }
+  .film .view { position: relative; aspect-ratio: 16 / 9; margin: 0 auto; border-radius: var(--radius); overflow: hidden;
+                border: 1px solid var(--line); background: var(--panel); box-shadow: 0 30px 90px var(--shadow); }
+  .film .view img, .film .view video { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+  .film.js .view { cursor: pointer; }
+  .film.js video { opacity: 0; }
+  .film.js.on video { opacity: 1; }
+  @media (max-width: 600px) and (orientation: portrait) { .film .view { aspect-ratio: 4 / 5; } }
+  /* The trailer: our own still, a link to YouTube until it's pressed, then YouTube's player in its place. */
+  .film.trailer { margin: 0; min-width: 0; }
+  .trailer .view { background: #000; }
+  .trailer .view a, .trailer .view iframe { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; }
+  .trailer .btn { position: absolute; left: 16px; bottom: 16px; background: var(--bg); }
+  .trailer .btn::before { content: ""; border-style: solid; border-width: 6px 0 6px 10px; border-color: transparent transparent transparent currentColor; }
+  .trailer a:hover .btn { background: #fff; }
+  .trailer .view a:focus-visible { outline-offset: -6px; outline-color: var(--bg); }
+  .trailer .by { margin-top: 12px; font-size: 14px; color: var(--w70); }
+  @media (max-width: 600px) and (orientation: portrait) { .film.trailer .view { aspect-ratio: 16 / 9; } }
+  /* A phone on its side: fit the whole film, and the whole block screen, under the menu bar. */
+  @media (max-height: 500px) and (orientation: landscape) {
+    .film .view { max-width: calc((100vh - 76px) * 16 / 9); max-width: calc((100svh - 76px) * 16 / 9); }
+    .screen { max-width: calc((100vh - 92px) * 16 / 9); max-width: calc((100svh - 92px) * 16 / 9); margin-left: auto; margin-right: auto; }
+    .screen .count { font-size: 60px; }
+  }
+
+  /* Privacy note: a hard ink box, so it's easy to spot. Every line has to match privacy.html. */
+  .promise { border: 2px solid rgb(var(--ink)); padding: 28px 32px; }
+  .promise h2 { margin-bottom: 12px; }
+  .promise p { max-width: 760px; color: var(--w70); }
+  .promise p + p { margin-top: 10px; }
+  .promise b { color: var(--w95); font-weight: 600; }
+  @media (max-width: 520px) { .promise { padding: 22px 20px; } }
+
+  /* install: four compact steps */
+  .steps { list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .steps li { counter-increment: s; }
+  .steps li::before { content: counter(s); display: grid; place-items: center; width: 28px; height: 28px; margin-bottom: 14px;
+                      border-radius: 50%; border: 1px solid rgba(var(--ink),0.22); font-size: 13px; font-weight: 600; color: var(--w88); }
+  .steps b { display: block; color: var(--w95); font-weight: 600; margin-bottom: 4px; }
+  .steps p { color: var(--w50); font-size: 14px; }
+  .card p.quip { margin-top: 10px; font-size: 13.5px; font-style: italic; color: var(--w40); }
+  .steps-quip { margin-top: 18px; font-size: 14px; font-style: italic; color: var(--w40); }
+  .note { margin-top: 16px; font-size: 14px; color: var(--w50); }
+  .note b { color: var(--w88); font-weight: 600; }
+
+  /* footer with report buttons */
+  footer { margin-top: 88px; border-top: 1px solid var(--line); padding: 32px 0 40px; }
+  footer .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  footer .meta { font-size: 13px; color: var(--w30); }
+  footer .meta a { color: var(--w50); text-decoration: none; }
+  footer .meta a:hover { color: var(--w95); }
+  footer .legal { display: block; margin-top: 20px; font-size: 12px; color: var(--w30); }
+  footer .legal a { color: var(--w50); text-decoration: none; }
+  footer .legal a:hover { color: var(--w95); }
+  .report-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+
+  dialog { margin: auto; width: min(520px, calc(100% - 32px)); padding: 0; background: var(--panel); color: var(--w88);
+           border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 40px 120px var(--shadow); }
+  dialog::backdrop { background: rgba(var(--ink),0.35); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
+  dialog form { padding: 24px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .dlg-head { display: flex; justify-content: space-between; align-items: center; }
+  .close { background: none; border: 0; color: var(--w40); font-size: 24px; line-height: 1; cursor: pointer; }
+  .close:hover { color: var(--w95); }
+  dialog h3 { margin: 0; }
+  dialog .hint { font-size: 14px; margin-top: -8px; color: var(--w50); }
+  dialog label { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; font-size: 13px; color: var(--w70); }
+  dialog .opt { color: var(--w30); }
+  dialog input, dialog textarea { font: 14px var(--font); color: var(--w95); background: rgba(var(--bgc),0.7);
+           border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; resize: vertical; outline: none; }
+  dialog input:focus, dialog textarea:focus { border-color: rgba(var(--ink),0.4); }
+  dialog ::placeholder { color: var(--w30); }
+  .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  dialog label input:not([type="checkbox"]), dialog textarea { width: 100%; }
+  .formnote { font-size: 12px; color: var(--w40); margin-top: -4px; }
+  .formnote a { color: var(--w70); }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .dlg-foot { display: flex; align-items: center; gap: 8px; margin-top: 4px; }
+  .dlg-foot .status { margin-right: auto; font-size: 13px; color: var(--w50); }
+  .dlg-foot .status a { color: var(--w88); }
+  dialog[data-kind="review"] .only-report, dialog[data-kind="idea"] .only-report, dialog:not([data-kind="review"]) .only-review { display: none; }
+  .field-label { display: block; font-size: 13px; color: var(--w70); margin-bottom: 4px; }
+  .stars { display: flex; gap: 4px; }
+  .stars button { background: none; border: 0; cursor: pointer; font-size: 26px; line-height: 1; color: rgba(var(--ink),0.18); padding: 0 2px; }
+  .stars button.on { color: var(--free); }
+  dialog label.check { display: flex; align-items: center; gap: 8px; align-self: end; padding-bottom: 10px; }
+  dialog label.check input { width: 16px; height: 16px; accent-color: rgb(var(--ink)); }
+
+  /* reviews */
+  .rev-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
+  .rev-head h2 { margin-bottom: 24px; }
+  .review .rating { color: var(--free); letter-spacing: 2px; font-size: 15px; margin-bottom: 10px; }
+  .review blockquote { color: var(--w88); font-size: 15px; }
+  .review cite { display: block; margin-top: 12px; font-style: normal; font-size: 13px; color: var(--w40); }
+  .review.empty { grid-column: 1 / -1; text-align: center; padding: 36px; }
+  .review.empty p { margin-bottom: 16px; }
+
+  a:focus-visible, button:focus-visible, .btn:focus-visible, summary:focus-visible { outline: 2px solid rgb(var(--ink)); outline-offset: 2px; }
+  dialog input:focus-visible, dialog textarea:focus-visible { outline: 2px solid rgb(var(--ink)); outline-offset: 1px; }
+
+  @media (max-width: 860px) {
+    .hero, .grid { grid-template-columns: 1fr; }
+    .steps { grid-template-columns: 1fr 1fr; }
+    nav .links a:not(.btn):not([href="windows.html"]) { display: none; }
+    section { padding-top: 64px; }
+  }
+  @media (max-width: 520px) { .screen { aspect-ratio: 16 / 10; } .steps { grid-template-columns: 1fr; } .two { grid-template-columns: minmax(0, 1fr); } }
+  nav .links a { white-space: nowrap; }
+  .brand { white-space: nowrap; }
+  @media (max-width: 520px) {
+    nav .wrap { gap: 12px; }
+    nav .links { gap: 14px; }
+    nav .wrap { padding: 0 16px; }
+    nav .links .long { display: none; }
+    nav .links a.btn.small { padding: 7px 12px; }
+    .brand img { width: 24px; height: 24px; }
+  }
+  @media (max-width: 430px) { nav .beta-tag { display: none; } }
+  @media (max-width: 359px) {
+    nav .brand-name { display: none; }
+    .screen .count { font-size: 38px; }
+    .screen .bar { margin: 8px 0 8px; }
+    .screen .clock { bottom: 3%; }
+  }
+  .send-note { margin-top: 14px; font-size: 14px; color: var(--w70); }
+  /* Phones and tablets: text you can read, and controls a thumb can hit (44px is Apple's minimum).
+     Fields are 16px because iPhones zoom the page into anything smaller. */
+  @media (max-width: 860px), (pointer: coarse) {
+    .btn, nav .links a.btn.small { min-height: 44px; justify-content: center; }
+    .brand, nav .links a { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; }
+    nav .links a:not(.btn) { gap: 0.3em; }
+    .label, .beta-tag, th { font-size: 12px; }
+    footer a { display: inline-block; padding: 12px 0; }
+    .trailer .by { margin-top: 0; }
+    .trailer .by a { display: inline-block; padding: 12px 0; }
+    footer .legal { font-size: 13px; }
+    .screen .unlock, .screen .clock { font-size: 12px; }
+    .btn.small { font-size: 14px; }
+    dialog input, dialog textarea { font-size: 16px; }
+    .formnote { font-size: 13px; }
+    .close, .stars button { min-width: 44px; min-height: 44px; }
+    .close { margin: -10px -12px -10px 0; }
+    .stars { gap: 0; margin-left: -9px; }
+    dialog label.check { min-height: 44px; padding-bottom: 0; }
+    dialog label.check input { width: 22px; height: 22px; flex: none; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><picture><img src="/img/icon.png" alt=""></picture><span class="brand-name">MacBricker</span></a>
+    <div class="links">
+      <a href="#what">Fonctions</a> <a href="#install">Installation</a> <a href="#reviews">Avis</a> <a href="windows.html">Windows <span class="beta-tag">Bêta</span></a>
+      <!-- languages: menu -->
+<details class="lang"><summary aria-label="Language: Français"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="8" cy="8" r="6.4"/><ellipse cx="8" cy="8" rx="2.8" ry="6.4"/><path d="M1.6 8h12.8"/></svg><span class="code">FR</span></summary>
+<ul><li><a href="/" lang="en" hreflang="en">English</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/" lang="es" hreflang="es">Español</a></li><li><a href="/fr/" lang="fr" hreflang="fr" aria-current="true">Français</a></li><li><a href="/it/" lang="it" hreflang="it">Italiano</a></li><li><a href="/pl/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li></ul></details>
+      <!-- /languages -->
+      <a class="btn small primary" href="/downloads/MacBricker-3.2.dmg" download data-send="Envoyer" data-url="https://macbricker.co.uk/fr/">Télécharger</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header class="hero" id="top">
+    <div>
+      <p class="label eyebrow">Le temps d’écran sans triche</p>
+      <h1>Transforme votre Mac en brique aux heures prévues.</h1>
+      <p class="lede">Un bloqueur de temps d’écran pour macOS impossible à quitter. Quand il est l’heure de décrocher, tous les écrans s’éteignent jusqu’à la fin du blocage. Et en journée, le blocage intelligent vous aide à rester concentré.</p>
+      <div class="ctas">
+        <a class="btn primary" href="/downloads/MacBricker-3.2.dmg" download data-send="Envoyer le lien à mon Mac" data-url="https://macbricker.co.uk/fr/">Télécharger pour Mac</a> <a class="btn" href="#install">Comment l’installer</a>
+      </div>
+      <p class="send-note" hidden>MacBricker fonctionne sur un Mac, pas sur un téléphone ni une tablette. Envoyez-vous le lien et ouvrez-le là-bas, ou <a href="/downloads/MacBricker-3.2.dmg" download>téléchargez quand même le fichier</a>.</p>
+      <p class="fine">Blocage sommeil gratuit · Blocage intelligent (18 ans et plus) à partir de £2.80 par mois · Version 3.2 · macOS 14+ · Apple Silicon et Intel<br>Avertissement : votre Mac ne devient pas vraiment une brique. Merci de ne pas construire de maison avec.</p>
+    </div>
+    <figure class="film trailer" id="trailer">
+      <div class="view">
+        <a href="https://www.youtube.com/watch?v=hG74qZF9uHA" id="trailerPlay" aria-label="Lire la bande-annonce de MacBricker (une minute, avec le son, sur YouTube)">
+          <img src="/img/trailer-poster-1600.jpg" srcset="/img/trailer-poster-800.jpg 800w, /img/trailer-poster-1600.jpg 1600w" sizes="(max-width: 860px) 100vw, 512px"
+               width="1600" height="900" alt="" fetchpriority="high">
+          <span class="btn">Voir la bande-annonce</span>
+        </a>
+      </div>
+      <figcaption class="by"><a href="https://www.youtube.com/watch?v=hG74qZF9uHA">Voir sur YouTube</a></figcaption>
+    </figure>
+  </header>
+
+  <section id="what">
+    <h2>Choisissez vos heures une fois. MacBricker les coule dans le béton.</h2>
+    <figure class="film" id="schedule">
+      <div class="row">
+        <figcaption><p>Dessinez votre semaine. Le planning expliqué en 20 secondes.</p></figcaption>
+        <button class="btn small" type="button" id="filmBtn" hidden>Lire</button>
+      </div>
+      <div class="view">
+        <picture>
+          <source media="(max-width: 600px) and (orientation: portrait)" srcset="/img/schedule-phone-poster.jpg?v=1">
+          <img src="/img/schedule-poster.jpg?v=1" alt="Le planning de MacBricker : les jours de la semaine, avec les blocages sommeil en barres de couleur">
+        </picture>
+        <video id="film" muted playsinline controls preload="none"
+               aria-label="Animation muette du planning de MacBricker : glisser une couleur sur un jour, tirer une extrémité pour changer la durée, cliquer sur des jours pour répéter, glisser pour déplacer, saisir une heure exacte, faire un clic droit pour ajouter ou retirer, supprimer, annuler, puis enregistrer.">
+          <source media="(max-width: 600px) and (orientation: portrait)" src="/img/schedule-phone.mp4?v=1" type="video/mp4">
+          <source src="/img/schedule-light.mp4?v=1" type="video/mp4">
+        </video>
+      </div>
+    </figure>
+    <div class="screen" aria-label="L’écran de blocage de MacBricker">
+      <div class="title">Il est l’heure de décrocher</div>
+      <div class="count" id="count">1:23:20</div>
+      <div class="bar"><i id="bar"></i></div>
+      <div class="unlock" id="unlock">Déblocage à 07:00</div>
+      <div class="clock" id="clock"></div>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <span class="label">Blocage sommeil · Strict</span>
+        <h3>L’écran est couvert.</h3>
+        <p>Un compte à rebours en plein écran couvre tous les écrans aux heures que vous fixez. Ni avertissement, ni report.</p>
+      </div>
+      <div class="card">
+        <span class="label">Impossible à quitter</span>
+        <h3>Le fermer ne sert à rien.</h3>
+        <p>Il revient aussitôt, et les changements ne se font qu’avec un mot de passe administrateur, pendant un créneau choisi à l’avance.</p>
+        <p class="quip">Vous allez tenter « Forcer à quitter ». On le sait. Tout le monde essaie.</p>
+      </div>
+      <div class="card">
+        <span class="label">En option · Claude</span>
+        <h3>Il vous garde concentré.</h3>
+        <p>Pendant vos heures de travail, Claude compare ce que vous faites à vos objectifs. Si vous vous dispersez, vous recevez un avertissement, puis un court blocage. C’est un abonnement facultatif réservé aux personnes de 18 ans ou plus : £2.80 par mois, ou £3.60 pour 3 ordinateurs au maximum. Résiliable à tout moment dans l’app.</p>
+        <p class="quip">Claude voit que vous scrollez. Claude n’est pas fâché, juste déçu.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="promise" role="note">
+      <h2>Nous ne regardons pas ce que vous faites.</h2>
+      <p><b>Le blocage sommeil fonctionne sur votre Mac.</b> Ses journaux y restent, tout comme son planning et ses réglages, sauf si vous demandez à l’IA de lever un blocage. L’app ne contient ni outil d’analyse ni pistage.</p>
+      <p><b>Le blocage intelligent est facultatif et doit vérifier ce que vous faites.</b> Quand il est activé, il envoie à l’IA d’Anthropic l’app que vous utilisez, le titre de sa fenêtre, l’adresse web, vos objectifs et tout ce que vous lui écrivez, ainsi que les heures de vos blocages si vous demandez une exception. Tout cela passe par notre serveur, qui n’en garde aucune copie.</p>
+      <p>Si vous avez un abonnement ou un essai, nous conservons des informations de compte, comme votre adresse e-mail ou votre nom, mais pas ce que vous faisiez. <a href="/privacy.html?lang=fr">Lire la politique de confidentialité (en anglais)</a>.</p>
+    </div>
+  </section>
+
+  <section id="install">
+    <h2>Installé en quelques minutes.</h2>
+    <ol class="steps">
+      <li><b>Télécharger</b><p>Ouvrez le DMG et glissez MacBricker dans Applications.</p></li>
+      <li><b>Ouvrez-le</b><p>Si macOS ne peut pas vérifier l’app, allez dans Réglages Système › Confidentialité et sécurité et cliquez sur « Ouvrir quand même ».</p></li>
+      <li><b>Fixez vos heures</b><p>MacBricker vous guide, une question par écran : qui détient la clé, votre blocage sommeil et, si vous le voulez, le blocage intelligent (18 ans et plus).</p></li>
+      <li><b>Activez</b><p>Saisissez un mot de passe administrateur. Passez ensuite votre compte de tous les jours en compte standard.</p></li>
+    </ol>
+    <p class="quip steps-quip">Étape 5 : ne rien regretter. Étape 6 : essayer de le désinstaller à 1 h du matin. Voir étape 5.</p>
+    <p class="note"><b>Facultatif, pour une sécurité maximale :</b> créez un second compte administrateur (par exemple « keyholder »), faites-en le compte exempté et donnez son mot de passe à quelqu’un d’autre. C’est aussi votre porte de sortie en cas de problème. Commencez en mode test, jusqu’à ce que vous ayez confiance dans votre planning.</p>
+  </section>
+
+  <section id="reviews">
+    <div class="rev-head">
+      <h2>Avis</h2>
+      <button class="btn small" type="button" data-report="review" id="reviewHeadBtn">Laisser un avis</button>
+    </div>
+    <div class="grid" id="reviewList"></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="meta">MacBricker™ 3.2 · Le temps d’écran sans triche · <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a> · Sans lien avec Apple ni Anthropic.</span>
+    <div class="report-btns">
+      <button class="btn small" type="button" data-report="loophole">Signaler une faille</button>
+      <button class="btn small" type="button" data-report="bug">Signaler un bug</button>
+      <button class="btn small" type="button" data-report="idea">Proposer une amélioration</button>
+    </div>
+  </div>
+  <div class="wrap legal">© 2026 Jayden Mistry. Tous droits réservés. MacBricker™ est une marque de Jayden Mistry. Mac est une marque d’Apple Inc. Sous licence selon les Conditions d’utilisation : interdiction de copier, de décompiler, de faire de l’ingénierie inverse ou d’utiliser des outils d’IA pour extraire ou recréer l’app. · <a href="/privacy.html?lang=fr">Politique de confidentialité (en anglais)</a> · <a href="/terms.html?lang=fr">Conditions d’utilisation (en anglais)</a> · <a href="https://billing.stripe.com/p/login/bJe9AUdmpfvM4BZ4mT6sw00">Résilier un abonnement</a><span id="dlCount" hidden> · <span id="dlNum"></span> téléchargements</span></div>
+</footer>
+
+<dialog id="reportDialog" aria-labelledby="reportTitle">
+  <form id="reportForm">
+    <div class="dlg-head">
+      <span class="label" id="reportKind">Faille</span>
+      <button type="button" class="close" aria-label="Fermer" data-close>&times;</button>
+    </div>
+    <h3 id="reportTitle">Signaler une faille</h3>
+    <p class="hint" id="reportHint">Comment avez-vous contourné un blocage ? Le plus utile est de décrire chaque étape.</p>
+    <div class="only-review">
+      <span class="field-label">Note</span>
+      <div class="stars" id="stars" role="radiogroup" aria-label="Note">
+        <button type="button" role="radio" aria-label="1 étoile" data-v="1">&#9733;</button><button type="button" role="radio" aria-label="2 étoiles" data-v="2">&#9733;</button><button type="button" role="radio" aria-label="3 étoiles" data-v="3">&#9733;</button><button type="button" role="radio" aria-label="4 étoiles" data-v="4">&#9733;</button><button type="button" role="radio" aria-label="5 étoiles" data-v="5">&#9733;</button>
+      </div>
+    </div>
+    <label><span id="detailsLabel">Ce qui s’est passé</span>
+      <textarea name="details" rows="6" required></textarea>
+    </label>
+    <div class="only-review two">
+      <label><span>Nom <span class="opt">(tel qu’il sera affiché)</span></span>
+        <input name="name" placeholder="p. ex. Sam, en études">
+      </label>
+      <label class="check"><input type="checkbox" name="publish" checked> Peut être affiché sur le site</label>
+    </div>
+    <div class="two only-report">
+      <label>Version de macOS
+        <input name="macos" placeholder="p. ex. 15.2">
+      </label>
+      <label>Version de MacBricker
+        <input name="version" value="3.2">
+      </label>
+    </div>
+    <label><span>Votre e-mail <span class="opt">(facultatif, pour vous répondre)</span></span>
+      <input name="email" type="email" placeholder="you@example.com" autocomplete="email">
+    </label>
+    <p class="formnote">Ce que nous faisons de votre envoi : <a href="/privacy.html?lang=fr" target="_blank">politique de confidentialité (en anglais)</a>.</p>
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="dlg-foot">
+      <span class="status" id="reportStatus" role="status"></span>
+      <button type="button" class="btn small" data-close>Annuler</button>
+      <button type="submit" class="btn small primary" id="reportSend">Envoyer</button>
+    </div>
+  </form>
+</dialog>
+
+<script id="strings">
+  // Every phrase the scripts show. tools/build_languages.py swaps in each language, so keep this valid JSON.
+  const T = {"linkCopied": "Lien copié", "play": "Lire", "pause": "Pause", "replay": "Revoir", "unlocks": "Déverrouillage à {time}", "noReviews": "Pas encore d’avis. Nos premiers utilisateurs dorment, ce qui est un peu le but.", "leaveReview": "Laisser un avis", "outOf5": "{n} sur 5", "pickStars": "Choisissez une note en étoiles.", "sending": "Envoi en cours... cela peut prendre quelques secondes.", "thanksPending": "Merci ! Il apparaîtra une fois approuvé.", "thanksReview": "Merci pour votre avis !", "sent": "Envoyé. Merci.", "slow": "L’envoi prend trop de temps.", "failed": "Échec de l’envoi.", "emailInstead": "L’envoyer par e-mail", "forms": {"loophole": {"kind": "Faille", "title": "Signaler une faille", "hint": "Comment avez-vous contourné un blocage ? Le plus utile est de décrire chaque étape. Ces signalements ne sont jamais publiés.", "field": "Ce qui s’est passé", "ph": "1. Pendant un blocage, j’ai...\n2. Ensuite...\n3. L’écran...", "send": "Envoyer le signalement"}, "bug": {"kind": "Bug", "title": "Signaler un bug", "hint": "Qu’est-ce qui n’a pas marché, et à quoi vous attendiez-vous ?", "field": "Ce qui s’est passé", "ph": "1. J’ai ouvert...\n2. Ensuite...\n3. J’attendais... mais j’ai eu...", "send": "Envoyer le signalement"}, "idea": {"kind": "Suggestion", "title": "Suggérer une amélioration", "hint": "Qu’est-ce qui rendrait MacBricker meilleur pour vous ?", "field": "Votre idée", "ph": "Ce serait bien si...", "send": "Envoyer la suggestion"}, "review": {"kind": "Avis", "title": "Laisser un avis", "hint": "Comment MacBricker a-t-il marché pour vous ? Les avis sont vérifiés avant d’apparaître ici.", "field": "Votre avis", "ph": "Qu’est-ce qui a changé depuis que vous l’utilisez ?", "send": "Envoyer l’avis"}}};
+</script>
+<script src="/lang.js"></script>
+<script src="/send-link.js"></script>
+<script>
+  const locale = document.documentElement.lang === 'en' ? 'en-GB' : document.documentElement.lang;
+  // Schedule film: plays while it's on screen, unless the visitor paused it or asked for less motion.
+  (() => {
+    const film = document.getElementById('film'), btn = document.getElementById('filmBtn'), box = film.closest('.film');
+    const upright = matchMedia('(max-width: 600px) and (orientation: portrait)');
+    let held = matchMedia('(prefers-reduced-motion: reduce)').matches, seen = false;
+    film.controls = false; film.muted = true; btn.hidden = false; box.classList.add('js');
+    const label = () => { btn.textContent = !film.paused ? T.pause : film.ended ? T.replay : T.play; };
+    // No autoplay (Low Power Mode on iPhone) just leaves the Play button.
+    const play = () => film.play().catch(label);
+    // If the last source fails too, the film can't play: leave the still, without a button.
+    film.querySelector('source:last-of-type').addEventListener('error', () => { btn.hidden = true; });
+    const toggle = () => { if (btn.hidden) return; held = !film.paused; held ? film.pause() : play(); };
+    ['play', 'pause', 'ended', 'emptied'].forEach(e => film.addEventListener(e, label));
+    film.addEventListener('timeupdate', () => { if (film.currentTime > 0) box.classList.add('on'); });
+    film.addEventListener('ended', () => { held = true; });
+    btn.addEventListener('click', toggle); film.addEventListener('click', toggle);
+    document.addEventListener('trailerplay', () => { held = true; film.pause(); }); // one film at a time
+    // Turning a phone changes which cut fits, so load the other one from the start.
+    upright.addEventListener('change', () => {
+      box.classList.remove('on'); film.load(); label();
+      if (seen && !held) play();
+    });
+    new IntersectionObserver(([e]) => {
+      seen = e.isIntersecting;
+      if (!seen) film.pause(); else if (!held) play();
+    }, { threshold: 0.5 }).observe(film);
+  })();
+  // Trailer: nothing is fetched from YouTube until someone presses play. YouTube refuses to play without a referrer.
+  document.getElementById('trailerPlay').addEventListener('click', e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return; // opening YouTube in a new tab
+    e.preventDefault();
+    const player = document.createElement('iframe');
+    player.src = 'https://www.youtube-nocookie.com/embed/hG74qZF9uHA?autoplay=1&playsinline=1&rel=0';
+    player.title = 'MacBricker trailer';
+    player.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+    player.allowFullscreen = true;
+    player.referrerPolicy = 'strict-origin-when-cross-origin';
+    e.currentTarget.replaceWith(player);
+    player.focus();
+    document.dispatchEvent(new Event('trailerplay'));
+  });
+  // Live replica of the block screen: counts down a 2 h 13 m block, then starts again.
+  const total = 8000, start = 5000;
+  const t0 = Date.now();
+  const pad = n => String(n).padStart(2, '0');
+  const fmtTime = d => pad(d.getHours()) + ':' + pad(d.getMinutes());
+  const today = new Intl.DateTimeFormat(locale, { weekday: 'long', day: 'numeric', month: 'long' });
+  function tick() {
+    const elapsed = Math.floor((Date.now() - t0) / 1000);
+    const left = ((start - elapsed) % total + total) % total;
+    const h = Math.floor(left / 3600), m = Math.floor(left % 3600 / 60), s = left % 60;
+    document.getElementById('count').textContent = h + ':' + pad(m) + ':' + pad(s);
+    document.getElementById('bar').style.width = ((1 - left / total) * 100).toFixed(2) + '%';
+    const now = new Date();
+    document.getElementById('unlock').textContent = T.unlocks.replace('{time}', fmtTime(new Date(now.getTime() + left * 1000)));
+    document.getElementById('clock').textContent = fmtTime(now) + '  ·  ' + today.format(now);
+  }
+  tick(); setInterval(tick, 1000);
+
+  // Reports, suggestions and reviews (always labelled in English in our inbox). Sent through Web3Forms to the address the key was made for;
+  // falls back to the visitor's mail app. The access key is meant to be public.
+  const WEB3FORMS_KEY = 'd04394fc-7dfe-4ef7-b98e-2dea3feb4460';
+  const REPORT_TO = 'macbrickerofficial@gmail.com';
+  const dlg = document.getElementById('reportDialog');
+  const form = document.getElementById('reportForm');
+  const statusEl = document.getElementById('reportStatus');
+  const sendBtn = document.getElementById('reportSend');
+  let kind = 'loophole';
+  let rating = 0;
+
+  // Reviews: approved rows from the Google Sheet manager (see reviews-backend/Code.gs).
+  // Paste the Apps Script web app URL here. Empty = show the "no reviews yet" card.
+  const REVIEWS_URL = 'https://script.google.com/macros/s/AKfycbywZeZI1TkKIZWRl3UbbNPEqOLYPUsTXhbc6RnLnfhA5M1566f3Hasj1K2hI8kgOEyw/exec';
+
+  const list = document.getElementById('reviewList');
+  const headBtn = document.getElementById('reviewHeadBtn');
+  function showEmpty() {
+    headBtn.hidden = true;
+    list.innerHTML = '<div class="card review empty"><p class="muted">' + T.noReviews + '</p>' +
+      '<button class="btn small primary" type="button" data-report="review">' + T.leaveReview + '</button></div>';
+  }
+  function showReviews(reviews) {
+    if (!reviews.length) return showEmpty();
+    headBtn.hidden = false;
+    list.innerHTML = '';
+    reviews.forEach(r => {
+      const n = Math.max(1, Math.min(5, Math.round(Number(r.rating)) || 5));
+      const card = document.createElement('figure');
+      card.className = 'card review';
+      const stars = document.createElement('div');
+      stars.className = 'rating';
+      stars.setAttribute('aria-label', T.outOf5.replace('{n}', n));
+      stars.textContent = '\u2605'.repeat(n) + '\u2606'.repeat(5 - n);
+      const q = document.createElement('blockquote');
+      q.textContent = r.text;
+      const c = document.createElement('cite');
+      c.textContent = r.name;
+      card.append(stars, q, c);
+      list.append(card);
+    });
+  }
+  showEmpty();
+  if (REVIEWS_URL) {
+    fetch(REVIEWS_URL, { signal: AbortSignal.timeout(30000) })
+      .then(r => r.json())
+      .then(d => {
+        showReviews(Array.isArray(d.reviews) ? d.reviews : []);
+        // Hidden until the Sheet's script returns a count. The count starts from 2.
+        if (typeof d.downloads === 'number') {
+          document.getElementById('dlNum').textContent = (d.downloads + 2).toLocaleString(locale);
+          document.getElementById('dlCount').hidden = false;
+        }
+      })
+      .catch(() => {}); // leave the empty card if the Sheet can't be reached
+  }
+
+  // Count clicks on any DMG download button. Matches every version, so releases need no change here.
+  document.addEventListener('click', e => {
+    if (REVIEWS_URL && e.target.closest('a[href$=".dmg"]')) {
+      navigator.sendBeacon(REVIEWS_URL, JSON.stringify({ action: 'download' }));
+    }
+  });
+
+  const starBtns = [...document.querySelectorAll('#stars button')];
+  function setRating(v) {
+    rating = v;
+    starBtns.forEach(b => { const on = +b.dataset.v <= v; b.classList.toggle('on', on); b.setAttribute('aria-checked', +b.dataset.v === v); });
+  }
+  starBtns.forEach(b => b.addEventListener('click', () => setRating(+b.dataset.v)));
+
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-report]');
+    if (!b) return;
+    kind = b.dataset.report;
+    dlg.dataset.kind = kind;
+    document.getElementById('reportKind').textContent = T.forms[kind].kind;
+    document.getElementById('reportTitle').textContent = T.forms[kind].title;
+    document.getElementById('reportHint').textContent = T.forms[kind].hint;
+    document.getElementById('detailsLabel').textContent = T.forms[kind].field;
+    form.details.placeholder = T.forms[kind].ph;
+    sendBtn.textContent = T.forms[kind].send;
+    statusEl.textContent = '';
+    sendBtn.disabled = false;
+    dlg.showModal();
+    form.details.focus();
+  });
+  dlg.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => dlg.close()));
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (form._honey.value) return;
+    if (kind === 'review' && !rating) { statusEl.textContent = T.pickStars; return; }
+    const subject = kind === 'review' ? 'MacBricker review (' + rating + '/5)'
+                  : kind === 'idea' ? 'MacBricker suggestion'
+                  : 'MacBricker ' + kind + ' report';
+    const fields = kind === 'review' ? {
+      Type: 'Review',
+      Rating: rating + ' / 5',
+      Review: form.details.value.trim(),
+      Name: form.name.value.trim() || 'not given',
+      'OK to publish': form.publish.checked ? 'Yes' : 'No',
+      'Reply to': form.email.value.trim() || 'not given'
+    } : kind === 'idea' ? {
+      Type: 'Suggestion',
+      Idea: form.details.value.trim(),
+      'Reply to': form.email.value.trim() || 'not given'
+    } : {
+      Type: kind === 'bug' ? 'Bug' : 'Loophole',
+      Details: form.details.value.trim(),
+      'macOS version': form.macos.value.trim() || 'not given',
+      'MacBricker version': form.version.value.trim() || 'not given',
+      'Reply to': form.email.value.trim() || 'not given'
+    };
+    const body = Object.entries(fields).map(([k, v]) => k + ': ' + v).join('\n\n');
+    sendBtn.disabled = true;
+    statusEl.textContent = T.sending;
+    try {
+      if (kind === 'review' && REVIEWS_URL) {
+        // Store in the Sheet (needed for it to appear) and email a copy; the email is best effort.
+        const toSheet = fetch(REVIEWS_URL, {
+          signal: AbortSignal.timeout(30000),
+          method: 'POST',
+          body: JSON.stringify({ rating: rating, review: form.details.value.trim(), name: form.name.value.trim(),
+                                 email: form.email.value.trim(), publish: form.publish.checked })
+        }).then(r => r.json());
+        fetch('https://api.web3forms.com/submit', {
+          method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(Object.assign({ access_key: WEB3FORMS_KEY, subject: subject, from_name: 'MacBricker website' }, fields))
+        }).catch(() => {});
+        const saved = await toSheet;
+        if (saved.success !== true) throw new Error(saved.message || 'failed');
+        statusEl.textContent = form.publish.checked ? T.thanksPending : T.thanksReview;
+        form.reset(); setRating(0);
+        setTimeout(() => dlg.close(), 2200);
+        return;
+      }
+      if (!WEB3FORMS_KEY || WEB3FORMS_KEY.startsWith('PASTE')) throw new Error('no key');
+      const payload = Object.assign({ access_key: WEB3FORMS_KEY, subject: subject, from_name: 'MacBricker website' }, fields);
+      if (form.email.value.trim()) payload.replyto = form.email.value.trim();
+      // Give up after 30 s so a slow or unresponsive relay never leaves people stuck on "Sending...".
+      const res = await fetch('https://api.web3forms.com/submit', {
+        signal: AbortSignal.timeout(30000),
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || data.success !== true) throw new Error(data.message || 'failed');
+      statusEl.textContent = T.sent;
+      form.reset(); setRating(0);
+      setTimeout(() => dlg.close(), 1600);
+    } catch (err) {
+      sendBtn.disabled = false;
+      const link = 'mailto:' + REPORT_TO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      const why = err && err.name === 'TimeoutError' ? T.slow : T.failed;
+      statusEl.innerHTML = why + ' <a href="' + link + '">' + T.emailInstead + '</a>.';
+    }
+  });
+</script>
+</body>
+</html>

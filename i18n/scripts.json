@@ -1,0 +1,366 @@
+{
+ "de": {
+  "linkCopied": "Link kopiert",
+  "play": "Abspielen",
+  "pause": "Pause",
+  "replay": "Nochmal",
+  "unlocks": "Entsperrt um {time}",
+  "noReviews": "Noch keine Bewertungen. Unsere ersten Nutzer schlafen, und genau darum geht es ja.",
+  "leaveReview": "Bewertung schreiben",
+  "outOf5": "{n} von 5",
+  "pickStars": "Wähle eine Sternebewertung.",
+  "sending": "Wird gesendet... das kann ein paar Sekunden dauern.",
+  "thanksPending": "Danke! Die Bewertung erscheint, sobald sie freigegeben ist.",
+  "thanksReview": "Danke für die Bewertung!",
+  "sent": "Gesendet. Danke.",
+  "slow": "Das Senden dauert zu lange.",
+  "failed": "Senden fehlgeschlagen.",
+  "emailInstead": "Stattdessen per E-Mail senden",
+  "forms": {
+   "loophole": {
+    "kind": "Schlupfloch",
+    "title": "Schlupfloch melden",
+    "hint": "Wie hast du eine Sperre umgangen? Schritt für Schritt hilft am meisten. Meldungen werden nie veröffentlicht.",
+    "field": "Was ist passiert?",
+    "ph": "1. Während einer Sperre habe ich...\n2. Dann...\n3. Der Bildschirm...",
+    "send": "Meldung senden"
+   },
+   "bug": {
+    "kind": "Fehler",
+    "title": "Fehler melden",
+    "hint": "Was ist schiefgegangen, und was hättest du erwartet?",
+    "field": "Was ist passiert?",
+    "ph": "1. Ich habe ... geöffnet\n2. Dann...\n3. Erwartet... aber passiert ist...",
+    "send": "Meldung senden"
+   },
+   "idea": {
+    "kind": "Vorschlag",
+    "title": "Verbesserung vorschlagen",
+    "hint": "Was würde MacBricker für dich besser machen?",
+    "field": "Deine Idee",
+    "ph": "Es wäre toll, wenn...",
+    "send": "Vorschlag senden"
+   },
+   "review": {
+    "kind": "Bewertung",
+    "title": "Bewertung schreiben",
+    "hint": "Wie hat MacBricker für dich funktioniert? Bewertungen werden geprüft, bevor sie hier erscheinen.",
+    "field": "Deine Bewertung",
+    "ph": "Was hat sich geändert, seit du es benutzt?",
+    "send": "Bewertung senden"
+   }
+  }
+ },
+ "es": {
+  "linkCopied": "Enlace copiado",
+  "play": "Reproducir",
+  "pause": "Pausar",
+  "replay": "Repetir",
+  "unlocks": "Se desbloquea a las {time}",
+  "noReviews": "Todavía no hay reseñas. Nuestros primeros usuarios están durmiendo, que es más o menos la idea.",
+  "leaveReview": "Escribir una reseña",
+  "outOf5": "{n} de 5",
+  "pickStars": "Elige una puntuación con estrellas.",
+  "sending": "Enviando... puede tardar unos segundos.",
+  "thanksPending": "¡Gracias! Aparecerá cuando la aprobemos.",
+  "thanksReview": "¡Gracias por la reseña!",
+  "sent": "Enviado. Gracias.",
+  "slow": "El envío está tardando demasiado.",
+  "failed": "No se pudo enviar.",
+  "emailInstead": "Enviarlo por correo",
+  "forms": {
+   "loophole": {
+    "kind": "Trampa",
+    "title": "Informar de una trampa",
+    "hint": "¿Cómo te saltaste un bloqueo? Lo más útil es explicarlo paso a paso. Estos informes nunca se publican.",
+    "field": "Qué pasó",
+    "ph": "1. Durante un bloqueo, yo...\n2. Después...\n3. La pantalla...",
+    "send": "Enviar informe"
+   },
+   "bug": {
+    "kind": "Error",
+    "title": "Informar de un error",
+    "hint": "¿Qué falló y qué esperabas que pasara?",
+    "field": "Qué pasó",
+    "ph": "1. Abrí...\n2. Después...\n3. Esperaba... pero pasó...",
+    "send": "Enviar informe"
+   },
+   "idea": {
+    "kind": "Sugerencia",
+    "title": "Sugerir una mejora",
+    "hint": "¿Qué haría que MacBricker fuera mejor para ti?",
+    "field": "Tu idea",
+    "ph": "Estaría genial que...",
+    "send": "Enviar sugerencia"
+   },
+   "review": {
+    "kind": "Reseña",
+    "title": "Escribir una reseña",
+    "hint": "¿Qué tal te ha funcionado MacBricker? Revisamos las reseñas antes de publicarlas aquí.",
+    "field": "Tu reseña",
+    "ph": "¿Qué ha cambiado desde que lo usas?",
+    "send": "Enviar reseña"
+   }
+  }
+ },
+ "fr": {
+  "linkCopied": "Lien copié",
+  "play": "Lire",
+  "pause": "Pause",
+  "replay": "Revoir",
+  "unlocks": "Déverrouillage à {time}",
+  "noReviews": "Pas encore d’avis. Nos premiers utilisateurs dorment, ce qui est un peu le but.",
+  "leaveReview": "Laisser un avis",
+  "outOf5": "{n} sur 5",
+  "pickStars": "Choisissez une note en étoiles.",
+  "sending": "Envoi en cours... cela peut prendre quelques secondes.",
+  "thanksPending": "Merci ! Il apparaîtra une fois approuvé.",
+  "thanksReview": "Merci pour votre avis !",
+  "sent": "Envoyé. Merci.",
+  "slow": "L’envoi prend trop de temps.",
+  "failed": "Échec de l’envoi.",
+  "emailInstead": "L’envoyer par e-mail",
+  "forms": {
+   "loophole": {
+    "kind": "Faille",
+    "title": "Signaler une faille",
+    "hint": "Comment avez-vous contourné un blocage ? Le plus utile est de décrire chaque étape. Ces signalements ne sont jamais publiés.",
+    "field": "Ce qui s’est passé",
+    "ph": "1. Pendant un blocage, j’ai...\n2. Ensuite...\n3. L’écran...",
+    "send": "Envoyer le signalement"
+   },
+   "bug": {
+    "kind": "Bug",
+    "title": "Signaler un bug",
+    "hint": "Qu’est-ce qui n’a pas marché, et à quoi vous attendiez-vous ?",
+    "field": "Ce qui s’est passé",
+    "ph": "1. J’ai ouvert...\n2. Ensuite...\n3. J’attendais... mais j’ai eu...",
+    "send": "Envoyer le signalement"
+   },
+   "idea": {
+    "kind": "Suggestion",
+    "title": "Suggérer une amélioration",
+    "hint": "Qu’est-ce qui rendrait MacBricker meilleur pour vous ?",
+    "field": "Votre idée",
+    "ph": "Ce serait bien si...",
+    "send": "Envoyer la suggestion"
+   },
+   "review": {
+    "kind": "Avis",
+    "title": "Laisser un avis",
+    "hint": "Comment MacBricker a-t-il marché pour vous ? Les avis sont vérifiés avant d’apparaître ici.",
+    "field": "Votre avis",
+    "ph": "Qu’est-ce qui a changé depuis que vous l’utilisez ?",
+    "send": "Envoyer l’avis"
+   }
+  }
+ },
+ "it": {
+  "linkCopied": "Link copiato",
+  "play": "Riproduci",
+  "pause": "Pausa",
+  "replay": "Rivedi",
+  "unlocks": "Si sblocca alle {time}",
+  "noReviews": "Ancora nessuna recensione. I nostri primi utenti dormono, che in fondo è lo scopo.",
+  "leaveReview": "Lascia una recensione",
+  "outOf5": "{n} su 5",
+  "pickStars": "Scegli una valutazione in stelle.",
+  "sending": "Invio in corso... può richiedere qualche secondo.",
+  "thanksPending": "Grazie! Apparirà dopo l'approvazione.",
+  "thanksReview": "Grazie per la recensione!",
+  "sent": "Inviato. Grazie.",
+  "slow": "L'invio sta richiedendo troppo tempo.",
+  "failed": "Invio non riuscito.",
+  "emailInstead": "Invialo per email",
+  "forms": {
+   "loophole": {
+    "kind": "Scappatoia",
+    "title": "Segnala una scappatoia",
+    "hint": "Come hai aggirato un blocco? Una descrizione passo per passo è la più utile. Queste segnalazioni non vengono mai pubblicate.",
+    "field": "Cosa è successo",
+    "ph": "1. Durante un blocco ho...\n2. Poi...\n3. Lo schermo...",
+    "send": "Invia segnalazione"
+   },
+   "bug": {
+    "kind": "Bug",
+    "title": "Segnala un bug",
+    "hint": "Cosa è andato storto, e cosa ti aspettavi?",
+    "field": "Cosa è successo",
+    "ph": "1. Ho aperto...\n2. Poi...\n3. Mi aspettavo... invece...",
+    "send": "Invia segnalazione"
+   },
+   "idea": {
+    "kind": "Suggerimento",
+    "title": "Suggerisci un miglioramento",
+    "hint": "Cosa renderebbe MacBricker migliore per te?",
+    "field": "La tua idea",
+    "ph": "Sarebbe bello se...",
+    "send": "Invia suggerimento"
+   },
+   "review": {
+    "kind": "Recensione",
+    "title": "Lascia una recensione",
+    "hint": "Come ti sei trovato con MacBricker? Le recensioni vengono controllate prima di apparire qui.",
+    "field": "La tua recensione",
+    "ph": "Cosa è cambiato da quando lo usi?",
+    "send": "Invia recensione"
+   }
+  }
+ },
+ "pt-br": {
+  "linkCopied": "Link copiado",
+  "play": "Reproduzir",
+  "pause": "Pausar",
+  "replay": "Rever",
+  "unlocks": "Desbloqueia às {time}",
+  "noReviews": "Ainda não há avaliações. Nossos primeiros usuários estão dormindo, que é meio que a ideia.",
+  "leaveReview": "Deixe uma avaliação",
+  "outOf5": "{n} de 5",
+  "pickStars": "Escolha uma nota em estrelas.",
+  "sending": "Enviando... pode levar alguns segundos.",
+  "thanksPending": "Obrigado! Ela vai aparecer depois de aprovada.",
+  "thanksReview": "Obrigado pela avaliação!",
+  "sent": "Enviado. Obrigado.",
+  "slow": "O envio está demorando demais.",
+  "failed": "Não foi possível enviar.",
+  "emailInstead": "Enviar por e-mail",
+  "forms": {
+   "loophole": {
+    "kind": "Brecha",
+    "title": "Relatar uma brecha",
+    "hint": "Como você burlou um bloqueio? Um passo a passo é o que mais ajuda. Esses relatos nunca são publicados.",
+    "field": "O que aconteceu",
+    "ph": "1. Durante um bloqueio, eu...\n2. Depois...\n3. A tela...",
+    "send": "Enviar relato"
+   },
+   "bug": {
+    "kind": "Bug",
+    "title": "Relatar um bug",
+    "hint": "O que deu errado, e o que você esperava que acontecesse?",
+    "field": "O que aconteceu",
+    "ph": "1. Abri...\n2. Depois...\n3. Esperava... mas aconteceu...",
+    "send": "Enviar relato"
+   },
+   "idea": {
+    "kind": "Sugestão",
+    "title": "Sugerir uma melhoria",
+    "hint": "O que deixaria o MacBricker melhor para você?",
+    "field": "Sua ideia",
+    "ph": "Seria ótimo se...",
+    "send": "Enviar sugestão"
+   },
+   "review": {
+    "kind": "Avaliação",
+    "title": "Deixe uma avaliação",
+    "hint": "Como o MacBricker funcionou para você? As avaliações são verificadas antes de aparecer aqui.",
+    "field": "Sua avaliação",
+    "ph": "O que mudou desde que você começou a usar?",
+    "send": "Enviar avaliação"
+   }
+  }
+ },
+ "pl": {
+  "linkCopied": "Link skopiowany",
+  "play": "Odtwórz",
+  "pause": "Pauza",
+  "replay": "Powtórz",
+  "unlocks": "Odblokuje się o {time}",
+  "noReviews": "Nie ma jeszcze opinii. Nasi pierwsi użytkownicy śpią, i w sumie o to chodzi.",
+  "leaveReview": "Zostaw opinię",
+  "outOf5": "{n} na 5",
+  "pickStars": "Wybierz ocenę w gwiazdkach.",
+  "sending": "Wysyłanie... może to potrwać kilka sekund.",
+  "thanksPending": "Dziękujemy! Opinia pojawi się po zatwierdzeniu.",
+  "thanksReview": "Dziękujemy za opinię!",
+  "sent": "Wysłano. Dziękujemy.",
+  "slow": "Wysyłanie trwa zbyt długo.",
+  "failed": "Nie udało się wysłać.",
+  "emailInstead": "Wyślij e-mailem",
+  "forms": {
+   "loophole": {
+    "kind": "Luka",
+    "title": "Zgłoś lukę",
+    "hint": "Jak udało się obejść blokadę? Najbardziej pomaga opis krok po kroku. Tych zgłoszeń nigdy nie publikujemy.",
+    "field": "Co się stało",
+    "ph": "1. Podczas blokady...\n2. Potem...\n3. Ekran...",
+    "send": "Wyślij zgłoszenie"
+   },
+   "bug": {
+    "kind": "Błąd",
+    "title": "Zgłoś błąd",
+    "hint": "Co poszło nie tak i co powinno się stać?",
+    "field": "Co się stało",
+    "ph": "1. Po otwarciu...\n2. Potem...\n3. Powinno... a zamiast tego...",
+    "send": "Wyślij zgłoszenie"
+   },
+   "idea": {
+    "kind": "Propozycja",
+    "title": "Zaproponuj ulepszenie",
+    "hint": "Co sprawiłoby, że MacBricker byłby dla Ciebie lepszy?",
+    "field": "Twój pomysł",
+    "ph": "Byłoby świetnie, gdyby...",
+    "send": "Wyślij propozycję"
+   },
+   "review": {
+    "kind": "Opinia",
+    "title": "Zostaw opinię",
+    "hint": "Jak MacBricker sprawdza się u Ciebie? Opinie są sprawdzane, zanim się tu pojawią.",
+    "field": "Twoja opinia",
+    "ph": "Co się zmieniło, odkąd go używasz?",
+    "send": "Wyślij opinię"
+   }
+  }
+ },
+ "zh": {
+  "linkCopied": "链接已复制",
+  "play": "播放",
+  "pause": "暂停",
+  "replay": "重播",
+  "unlocks": "{time} 解锁",
+  "noReviews": "还没有评价。我们的首批用户都在睡觉，这也正是它的意义所在。",
+  "leaveReview": "写评价",
+  "outOf5": "{n} 星（满分 5 星）",
+  "pickStars": "请选择星级。",
+  "sending": "正在发送……可能需要几秒钟。",
+  "thanksPending": "谢谢！审核通过后就会显示。",
+  "thanksReview": "谢谢你的评价！",
+  "sent": "已发送，谢谢。",
+  "slow": "发送时间过长。",
+  "failed": "发送失败。",
+  "emailInstead": "改用电子邮件发送",
+  "forms": {
+   "loophole": {
+    "kind": "漏洞",
+    "title": "报告漏洞",
+    "hint": "你是怎么绕过锁定的？按步骤描述最有帮助。这些报告绝不会公开。",
+    "field": "发生了什么",
+    "ph": "1. 锁定期间，我……\n2. 然后……\n3. 屏幕……",
+    "send": "发送报告"
+   },
+   "bug": {
+    "kind": "错误",
+    "title": "报告错误",
+    "hint": "哪里出了问题？你原本期望发生什么？",
+    "field": "发生了什么",
+    "ph": "1. 我打开了……\n2. 然后……\n3. 我以为会……但是……",
+    "send": "发送报告"
+   },
+   "idea": {
+    "kind": "建议",
+    "title": "提出改进建议",
+    "hint": "怎样能让 MacBricker 更适合你？",
+    "field": "你的想法",
+    "ph": "如果能……就好了",
+    "send": "发送建议"
+   },
+   "review": {
+    "kind": "评价",
+    "title": "写评价",
+    "hint": "MacBricker 用起来怎么样？评价经审核后才会显示在这里。",
+    "field": "你的评价",
+    "ph": "开始使用后，有什么变化？",
+    "send": "发送评价"
+   }
+  }
+ }
+}

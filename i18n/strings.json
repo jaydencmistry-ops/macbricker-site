@@ -1,0 +1,1482 @@
+[
+{
+ "en": "MacBricker™ · Screen time you can’t cheat",
+ "de": "MacBricker™ · Bildschirmzeit, bei der du nicht schummeln kannst",
+ "es": "MacBricker™ · Tiempo de pantalla sin trampas",
+ "fr": "MacBricker™ · Le temps d’écran sans triche",
+ "it": "MacBricker™ · Tempo di utilizzo a prova di furbi",
+ "pl": "MacBricker™ · Czas przed ekranem bez oszukiwania",
+ "pt-br": "MacBricker™ · Tempo de tela sem trapaça",
+ "zh": "MacBricker™ · 骗不过去的屏幕时间管理"
+},
+{
+ "en": "Screen time you can't cheat. MacBricker covers every display on your Mac during the hours you choose. Quitting it doesn't help. Optional smart block uses Claude to keep you on task.",
+ "de": "Bildschirmzeit, bei der du nicht schummeln kannst. MacBricker verdeckt zu den Zeiten, die du festlegst, alle Bildschirme deines Mac. Beenden hilft nicht. Die optionale smarte Sperre nutzt Claude, damit du bei der Sache bleibst.",
+ "es": "Tiempo de pantalla sin trampas. MacBricker cubre todas las pantallas de tu Mac durante las horas que elijas. Cerrarlo no sirve de nada. El bloqueo inteligente, opcional, usa Claude para que no te distraigas.",
+ "fr": "Le temps d’écran sans triche. MacBricker couvre tous les écrans de votre Mac aux heures que vous choisissez. Le quitter ne sert à rien. En option, le blocage intelligent utilise Claude pour vous aider à rester concentré.",
+ "it": "Tempo di utilizzo a prova di furbi. MacBricker copre tutti gli schermi del tuo Mac nelle ore che scegli. Chiuderlo non serve a niente. Il blocco intelligente, facoltativo, usa Claude per tenerti concentrato su ciò che devi fare.",
+ "pl": "Czas przed ekranem bez oszukiwania. MacBricker zasłania wszystkie ekrany Twojego Maca w wybranych godzinach. Zamykanie go nic nie daje. Opcjonalna inteligentna blokada używa Claude'a, żeby pilnować, czym się zajmujesz.",
+ "pt-br": "Tempo de tela sem trapaça. O MacBricker cobre todas as telas do seu Mac nos horários que você escolher. Fechar não adianta. O bloqueio inteligente, opcional, usa o Claude para manter você no foco.",
+ "zh": "骗不过去的屏幕时间管理。在你选定的时段，MacBricker 会遮住 Mac 的每一块屏幕，退出也没用。可选的智能锁定借助 Claude 让你专注于该做的事。"
+},
+{
+ "en": "MacBricker™: Screen time you can't cheat",
+ "de": "MacBricker™: Bildschirmzeit, bei der du nicht schummeln kannst",
+ "es": "MacBricker™: tiempo de pantalla sin trampas",
+ "fr": "MacBricker™ : le temps d’écran sans triche",
+ "it": "MacBricker™: tempo di utilizzo a prova di furbi",
+ "pl": "MacBricker™: czas przed ekranem bez oszukiwania",
+ "pt-br": "MacBricker™: tempo de tela sem trapaça",
+ "zh": "MacBricker™：骗不过去的屏幕时间管理"
+},
+{
+ "en": "Bricks your Mac during set hours. Quitting it doesn't help. Free for macOS.",
+ "de": "Macht deinen Mac zu festen Zeiten zum Ziegelstein. Beenden hilft nicht. Kostenlos für macOS.",
+ "es": "Convierte tu Mac en un ladrillo a las horas que fijes. Cerrarlo no sirve de nada. Gratis para macOS.",
+ "fr": "Transforme votre Mac en brique aux heures prévues. Le quitter ne sert à rien. Gratuit pour macOS.",
+ "it": "Trasforma il tuo Mac in un mattone a orari fissi. Chiuderlo non serve a niente. Gratis per macOS.",
+ "pl": "Zamienia Maca w cegłę w ustalonych godzinach. Zamykanie go nic nie daje. Za darmo na macOS.",
+ "pt-br": "Transforma seu Mac em um tijolo em horários definidos. Fechar não adianta. Grátis para macOS.",
+ "zh": "到点就把你的 Mac 变成砖。退出也没用。macOS 版免费。"
+},
+{
+ "en": "MacBricker: Screen time you can't cheat. The block screen with a countdown.",
+ "de": "MacBricker: Bildschirmzeit, bei der du nicht schummeln kannst. Der Sperrbildschirm mit Countdown.",
+ "es": "MacBricker: tiempo de pantalla sin trampas. La pantalla de bloqueo con una cuenta atrás.",
+ "fr": "MacBricker : le temps d’écran sans triche. L’écran de blocage avec un compte à rebours.",
+ "it": "MacBricker: tempo di utilizzo a prova di furbi. La schermata di blocco con il conto alla rovescia.",
+ "pl": "MacBricker: czas przed ekranem bez oszukiwania. Ekran blokady z odliczaniem.",
+ "pt-br": "MacBricker: tempo de tela sem trapaça. A tela de bloqueio com contagem regressiva.",
+ "zh": "MacBricker：骗不过去的屏幕时间管理。带倒计时的锁定画面。"
+},
+{
+ "en": "MacBricker",
+ "de": "MacBricker",
+ "es": "MacBricker",
+ "fr": "MacBricker",
+ "it": "MacBricker",
+ "pl": "MacBricker",
+ "pt-br": "MacBricker",
+ "zh": "MacBricker"
+},
+{
+ "en": "<0>What it does</0> <1>Install</1> <2>Reviews</2> <3>Windows <4>Beta</4></3>",
+ "de": "<0>Funktionen</0> <1>Installation</1> <2>Bewertungen</2> <3>Windows <4>Beta</4></3>",
+ "es": "<0>Qué hace</0> <1>Instalación</1> <2>Reseñas</2> <3>Windows <4>Beta</4></3>",
+ "fr": "<0>Fonctions</0> <1>Installation</1> <2>Avis</2> <3>Windows <4>Bêta</4></3>",
+ "it": "<0>Cosa fa</0> <1>Installazione</1> <2>Recensioni</2> <3>Windows <4>Beta</4></3>",
+ "pl": "<0>Co robi</0> <1>Instalacja</1> <2>Opinie</2> <3>Windows <4>Beta</4></3>",
+ "pt-br": "<0>O que faz</0> <1>Instalação</1> <2>Avaliações</2> <3>Windows <4>Beta</4></3>",
+ "zh": "<0>功能</0> <1>安装</1> <2>评价</2> <3>Windows <4>Beta</4></3>"
+},
+{
+ "en": "Send link",
+ "de": "Link senden",
+ "es": "Enviar enlace",
+ "fr": "Envoyer",
+ "it": "Invia link",
+ "pl": "Wyślij link",
+ "pt-br": "Enviar link",
+ "zh": "发送链接"
+},
+{
+ "en": "Download",
+ "de": "Laden",
+ "es": "Descargar",
+ "fr": "Télécharger",
+ "it": "Scarica",
+ "pl": "Pobierz",
+ "pt-br": "Baixar",
+ "zh": "下载"
+},
+{
+ "en": "Screen time you can’t cheat",
+ "de": "Bildschirmzeit ohne Schummeln",
+ "es": "Tiempo de pantalla sin trampas",
+ "fr": "Le temps d’écran sans triche",
+ "it": "Tempo di utilizzo a prova di furbi",
+ "pl": "Czas przed ekranem bez oszukiwania",
+ "pt-br": "Tempo de tela sem trapaça",
+ "zh": "骗不过去的屏幕时间管理"
+},
+{
+ "en": "Bricks your Mac during set hours.",
+ "de": "Macht deinen Mac zu festen Zeiten zum Ziegelstein.",
+ "es": "Convierte tu Mac en un ladrillo a las horas que fijes.",
+ "fr": "Transforme votre Mac en brique aux heures prévues.",
+ "it": "Trasforma il tuo Mac in un mattone a orari fissi.",
+ "pl": "Zamienia Maca w cegłę w ustalonych godzinach.",
+ "pt-br": "Transforma seu Mac em um tijolo em horários definidos.",
+ "zh": "到点就把你的 Mac 变成砖。"
+},
+{
+ "en": "A screen-time blocker for macOS that you can't quit. When it's time to switch off, every display goes dark until the block ends. Plus, smart block keeps you on task during the day.",
+ "de": "Ein Bildschirmzeit-Blocker für macOS, den du nicht beenden kannst. Wenn es Zeit ist abzuschalten, werden alle Bildschirme dunkel, bis die Sperre endet. Und tagsüber hält dich die smarte Sperre bei der Sache.",
+ "es": "Un bloqueador de tiempo de pantalla para macOS que no puedes cerrar. Cuando toca desconectar, todas las pantallas se apagan hasta que termina el bloqueo. Y durante el día, el bloqueo inteligente te mantiene centrado en lo tuyo.",
+ "fr": "Un bloqueur de temps d’écran pour macOS impossible à quitter. Quand il est l’heure de décrocher, tous les écrans s’éteignent jusqu’à la fin du blocage. Et en journée, le blocage intelligent vous aide à rester concentré.",
+ "it": "Un blocco del tempo di utilizzo per macOS che non puoi chiudere. Quando è ora di staccare, tutti gli schermi si oscurano fino alla fine del blocco. In più, di giorno il blocco intelligente ti aiuta a restare concentrato.",
+ "pl": "Blokada czasu przed ekranem na macOS, której nie da się zamknąć. Gdy przychodzi pora na przerwę, wszystkie ekrany gasną aż do końca blokady. A w ciągu dnia inteligentna blokada pomaga skupić się na tym, co ważne.",
+ "pt-br": "Um bloqueador de tempo de tela para macOS que você não consegue fechar. Na hora de desligar, todas as telas escurecem até o bloqueio acabar. E, durante o dia, o bloqueio inteligente mantém você no foco.",
+ "zh": "一款你退不掉的 macOS 屏幕时间锁定工具。到了该休息的时候，所有屏幕都会变暗，直到锁定结束。白天还有智能锁定帮你保持专注。"
+},
+{
+ "en": "Send link to my Mac",
+ "de": "Link an meinen Mac senden",
+ "es": "Enviar enlace a mi Mac",
+ "fr": "Envoyer le lien à mon Mac",
+ "it": "Invia il link al mio Mac",
+ "pl": "Wyślij link na mojego Maca",
+ "pt-br": "Enviar link para o meu Mac",
+ "zh": "把链接发到我的 Mac"
+},
+{
+ "en": "<0>Download for Mac</0> <1>How to install</1>",
+ "de": "<0>Für Mac laden</0> <1>So wird’s installiert</1>",
+ "es": "<0>Descargar para Mac</0> <1>Cómo instalarlo</1>",
+ "fr": "<0>Télécharger pour Mac</0> <1>Comment l’installer</1>",
+ "it": "<0>Scarica per Mac</0> <1>Come si installa</1>",
+ "pl": "<0>Pobierz na Maca</0> <1>Jak zainstalować</1>",
+ "pt-br": "<0>Baixar para Mac</0> <1>Como instalar</1>",
+ "zh": "<0>下载 Mac 版</0> <1>如何安装</1>"
+},
+{
+ "en": "MacBricker runs on a Mac, not on a phone or tablet. Send yourself the link and open it there, or <0>download the file anyway</0>.",
+ "de": "MacBricker läuft auf dem Mac, nicht auf Handy oder Tablet. Schick dir den Link und öffne ihn dort, oder <0>lade die Datei trotzdem</0>.",
+ "es": "MacBricker funciona en un Mac, no en un móvil ni en una tableta. Envíate el enlace y ábrelo allí, o <0>descarga el archivo de todos modos</0>.",
+ "fr": "MacBricker fonctionne sur un Mac, pas sur un téléphone ni une tablette. Envoyez-vous le lien et ouvrez-le là-bas, ou <0>téléchargez quand même le fichier</0>.",
+ "it": "MacBricker funziona su Mac, non su telefoni o tablet. Inviati il link e aprilo lì, oppure <0>scarica comunque il file</0>.",
+ "pl": "MacBricker działa na Macu, nie na telefonie ani tablecie. Wyślij sobie link i otwórz go tam albo <0>mimo to pobierz plik</0>.",
+ "pt-br": "O MacBricker funciona em um Mac, não em celular ou tablet. Envie o link para você e abra lá, ou <0>baixe o arquivo mesmo assim</0>.",
+ "zh": "MacBricker 在 Mac 上运行，不支持手机或平板。把链接发给自己，在 Mac 上打开，或者<0>仍然下载文件</0>。"
+},
+{
+ "en": "Free sleep block · Smart block (18+) from £2.80 a month · Version {mac} · macOS 14+ · Apple Silicon and Intel<0>Disclaimer: doesn't actually turn your Mac into a brick. Please don't try to use it for a building.",
+ "de": "Schlafsperre kostenlos · Smarte Sperre (ab 18) ab £2.80 im Monat · Version {mac} · macOS 14+ · Apple Silicon und Intel<0>Hinweis: Dein Mac wird nicht wirklich zum Ziegelstein. Bitte nicht zum Hausbau verwenden.",
+ "es": "Bloqueo de sueño gratis · Bloqueo inteligente (mayores de 18) desde £2.80 al mes · Versión {mac} · macOS 14+ · Apple Silicon e Intel<0>Aviso: no convierte tu Mac en un ladrillo de verdad. Por favor, no intentes construir nada con él.",
+ "fr": "Blocage sommeil gratuit · Blocage intelligent (18 ans et plus) à partir de £2.80 par mois · Version {mac} · macOS 14+ · Apple Silicon et Intel<0>Avertissement : votre Mac ne devient pas vraiment une brique. Merci de ne pas construire de maison avec.",
+ "it": "Blocco sonno gratis · Blocco intelligente (dai 18 anni in su) da £2.80 al mese · Versione {mac} · macOS 14+ · Apple Silicon e Intel<0>Avvertenza: non trasforma davvero il tuo Mac in un mattone. Non provare a usarlo per costruire qualcosa.",
+ "pl": "Blokada snu za darmo · Inteligentna blokada (od 18 lat) od £2.80 miesięcznie · Wersja {mac} · macOS 14+ · Apple Silicon i Intel<0>Uwaga: tak naprawdę nie zamienia Maca w cegłę. Prosimy nie używać go na budowie.",
+ "pt-br": "Bloqueio de sono grátis · Bloqueio inteligente (maiores de 18) a partir de £2.80 por mês · Versão {mac} · macOS 14+ · Apple Silicon e Intel<0>Aviso: não transforma seu Mac em um tijolo de verdade. Por favor, não tente usá-lo em uma obra.",
+ "zh": "睡眠锁定免费 · 智能锁定（需年满 18 岁）每月 £2.80 起 · 版本 {mac} · macOS 14+ · Apple 芯片和 Intel<0>声明：它不会真的把你的 Mac 变成砖。请不要拿它去盖房子。"
+},
+{
+ "en": "Play the MacBricker trailer (one minute, with sound, from YouTube)",
+ "de": "MacBricker-Trailer abspielen (eine Minute, mit Ton, von YouTube)",
+ "es": "Reproducir el tráiler de MacBricker (un minuto, con sonido, desde YouTube)",
+ "fr": "Lire la bande-annonce de MacBricker (une minute, avec le son, sur YouTube)",
+ "it": "Riproduci il trailer di MacBricker (un minuto, con audio, da YouTube)",
+ "pl": "Odtwórz zwiastun MacBrickera (minuta, z dźwiękiem, z YouTube)",
+ "pt-br": "Reproduzir o trailer do MacBricker (um minuto, com som, do YouTube)",
+ "zh": "播放 MacBricker 预告片（一分钟，有声音，来自 YouTube）"
+},
+{
+ "en": "Play trailer",
+ "de": "Trailer abspielen",
+ "es": "Ver el tráiler",
+ "fr": "Voir la bande-annonce",
+ "it": "Guarda il trailer",
+ "pl": "Odtwórz zwiastun",
+ "pt-br": "Ver o trailer",
+ "zh": "播放预告片"
+},
+{
+ "en": "Watch on YouTube",
+ "de": "Auf YouTube ansehen",
+ "es": "Ver en YouTube",
+ "fr": "Voir sur YouTube",
+ "it": "Guarda su YouTube",
+ "pl": "Obejrzyj na YouTube",
+ "pt-br": "Assistir no YouTube",
+ "zh": "在 YouTube 上观看"
+},
+{
+ "en": "Pick your hours once. MacBricker cements you to them.",
+ "de": "Einmal Zeiten wählen. MacBricker mauert dich darin ein.",
+ "es": "Elige tus horas una vez. MacBricker las deja en cemento.",
+ "fr": "Choisissez vos heures une fois. MacBricker les coule dans le béton.",
+ "it": "Scegli i tuoi orari una volta sola. MacBricker li mura lì.",
+ "pl": "Godziny wybierasz raz. MacBricker je zabetonuje.",
+ "pt-br": "Escolha seus horários uma vez. O MacBricker concreta você neles.",
+ "zh": "时段只需选一次，MacBricker 会把它砌死。"
+},
+{
+ "en": "Draw your week. How the schedule works, in 20 seconds.",
+ "de": "Zeichne deine Woche. So funktioniert der Zeitplan, in 20 Sekunden.",
+ "es": "Dibuja tu semana. Así funciona el horario, en 20 segundos.",
+ "fr": "Dessinez votre semaine. Le planning expliqué en 20 secondes.",
+ "it": "Disegna la tua settimana. Come funziona il programma, in 20 secondi.",
+ "pl": "Narysuj swój tydzień. Jak działa harmonogram, w 20 sekund.",
+ "pt-br": "Desenhe sua semana. Como a programação funciona, em 20 segundos.",
+ "zh": "画出你的一周。20 秒看懂日程怎么用。"
+},
+{
+ "en": "Play",
+ "de": "Abspielen",
+ "es": "Reproducir",
+ "fr": "Lire",
+ "it": "Riproduci",
+ "pl": "Odtwórz",
+ "pt-br": "Reproduzir",
+ "zh": "播放"
+},
+{
+ "en": "The MacBricker schedule: a week of days, with sleep blocks drawn as coloured bars",
+ "de": "Der Zeitplan von MacBricker: eine Woche mit Tagen, Schlafsperren als farbige Balken",
+ "es": "El horario de MacBricker: los días de la semana, con los bloqueos de sueño como barras de color",
+ "fr": "Le planning de MacBricker : les jours de la semaine, avec les blocages sommeil en barres de couleur",
+ "it": "Il programma di MacBricker: i giorni della settimana, con i blocchi sonno disegnati come barre colorate",
+ "pl": "Harmonogram MacBrickera: dni tygodnia z blokadami snu narysowanymi jako kolorowe paski",
+ "pt-br": "A programação do MacBricker: os dias da semana, com os bloqueios de sono desenhados como barras coloridas",
+ "zh": "MacBricker 的日程：一周七天，睡眠锁定以彩色条显示"
+},
+{
+ "en": "Silent animation of the MacBricker schedule: drag a colour onto a day, drag an end to resize it, click days to repeat it, drag to move it, type an exact time, right-click to add or remove, delete, undo, then save.",
+ "de": "Stumme Animation des MacBricker-Zeitplans: eine Farbe auf einen Tag ziehen, am Ende ziehen, um die Länge zu ändern, Tage anklicken, um zu wiederholen, zum Verschieben ziehen, eine genaue Uhrzeit eingeben, per Rechtsklick hinzufügen oder entfernen, löschen, widerrufen und dann sichern.",
+ "es": "Animación sin sonido del horario de MacBricker: arrastra un color a un día, arrastra un extremo para cambiar la duración, haz clic en los días para repetirlo, arrástralo para moverlo, escribe una hora exacta, haz clic derecho para añadir o quitar, elimina, deshaz y guarda.",
+ "fr": "Animation muette du planning de MacBricker : glisser une couleur sur un jour, tirer une extrémité pour changer la durée, cliquer sur des jours pour répéter, glisser pour déplacer, saisir une heure exacte, faire un clic droit pour ajouter ou retirer, supprimer, annuler, puis enregistrer.",
+ "it": "Animazione senza audio del programma di MacBricker: trascina un colore su un giorno, trascina un'estremità per ridimensionarlo, fai clic sui giorni per ripeterlo, trascinalo per spostarlo, digita un orario preciso, fai clic con il tasto destro per aggiungere o rimuovere, elimina, annulla e poi salva.",
+ "pl": "Animacja bez dźwięku pokazująca harmonogram MacBrickera: przeciągnij kolor na dzień, przeciągnij koniec, żeby zmienić długość, kliknij dni, żeby powtórzyć, przeciągnij, żeby przesunąć, wpisz dokładną godzinę, kliknij prawym przyciskiem, żeby dodać lub usunąć, usuń, cofnij, a potem zapisz.",
+ "pt-br": "Animação sem som da programação do MacBricker: arraste uma cor para um dia, arraste uma ponta para redimensionar, clique nos dias para repetir, arraste para mover, digite um horário exato, clique com o botão direito para adicionar ou remover, exclua, desfaça e depois salve.",
+ "zh": "MacBricker 日程的无声动画：把颜色拖到某一天，拖动一端调整长度，点按其他日期来重复，拖动来移动，输入准确时间，右键点按来添加或移除，删除，撤销，然后保存。"
+},
+{
+ "en": "The MacBricker block screen",
+ "de": "Der Sperrbildschirm von MacBricker",
+ "es": "La pantalla de bloqueo de MacBricker",
+ "fr": "L’écran de blocage de MacBricker",
+ "it": "La schermata di blocco di MacBricker",
+ "pl": "Ekran blokady MacBrickera",
+ "pt-br": "A tela de bloqueio do MacBricker",
+ "zh": "MacBricker 的锁定画面"
+},
+{
+ "en": "Time to switch off",
+ "de": "Zeit abzuschalten",
+ "es": "Hora de desconectar",
+ "fr": "Il est l’heure de décrocher",
+ "it": "È ora di staccare",
+ "pl": "Pora wyłączyć ekran",
+ "pt-br": "Hora de desligar",
+ "zh": "该关屏了"
+},
+{
+ "en": "Unlocks at 07:00",
+ "de": "Entsperrt um 07:00",
+ "es": "Se desbloquea a las 07:00",
+ "fr": "Déblocage à 07:00",
+ "it": "Si sblocca alle 07:00",
+ "pl": "Odblokuje się o 07:00",
+ "pt-br": "Desbloqueia às 07:00",
+ "zh": "07:00 解锁"
+},
+{
+ "en": "Sleep block · Hard",
+ "de": "Schlafsperre · Streng",
+ "es": "Bloqueo de sueño · Estricto",
+ "fr": "Blocage sommeil · Strict",
+ "it": "Blocco sonno · Rigido",
+ "pl": "Blokada snu · Twarda",
+ "pt-br": "Bloqueio de sono · Rígido",
+ "zh": "睡眠锁定 · 严格"
+},
+{
+ "en": "The screen is covered.",
+ "de": "Der Bildschirm ist verdeckt.",
+ "es": "La pantalla queda cubierta.",
+ "fr": "L’écran est couvert.",
+ "it": "Lo schermo è coperto.",
+ "pl": "Ekran jest zasłonięty.",
+ "pt-br": "A tela fica coberta.",
+ "zh": "屏幕被遮住。"
+},
+{
+ "en": "A full-screen countdown covers every display during the hours you set. No warnings, no snooze.",
+ "de": "Ein bildschirmfüllender Countdown verdeckt zu deinen Zeiten alle Bildschirme. Keine Warnung, kein Schlummern.",
+ "es": "Una cuenta atrás a pantalla completa cubre todas las pantallas durante las horas que fijes. Sin avisos y sin posponer.",
+ "fr": "Un compte à rebours en plein écran couvre tous les écrans aux heures que vous fixez. Ni avertissement, ni report.",
+ "it": "Un conto alla rovescia a schermo intero copre tutti gli schermi negli orari che imposti. Nessun preavviso, nessun rinvio.",
+ "pl": "Pełnoekranowe odliczanie zasłania wszystkie ekrany w ustawionych godzinach. Bez ostrzeżeń, bez drzemki.",
+ "pt-br": "Uma contagem regressiva em tela cheia cobre todas as telas nos horários que você definir. Sem aviso, sem soneca.",
+ "zh": "在你设定的时段，全屏倒计时会遮住每一块屏幕。没有预警，也不能稍后提醒。"
+},
+{
+ "en": "Unquittable",
+ "de": "Nicht zu beenden",
+ "es": "Imposible de cerrar",
+ "fr": "Impossible à quitter",
+ "it": "Impossibile da chiudere",
+ "pl": "Nie do zamknięcia",
+ "pt-br": "Impossível de fechar",
+ "zh": "退不掉"
+},
+{
+ "en": "Closing it doesn't help.",
+ "de": "Schließen hilft nicht.",
+ "es": "Cerrarlo no sirve de nada.",
+ "fr": "Le fermer ne sert à rien.",
+ "it": "Chiuderlo non serve.",
+ "pl": "Zamykanie nic nie daje.",
+ "pt-br": "Fechar não adianta.",
+ "zh": "关掉它也没用。"
+},
+{
+ "en": "It comes straight back, and changes only happen with an admin password during a window you chose in advance.",
+ "de": "Die Sperre kommt sofort zurück. Ändern lässt sie sich nur mit einem Admin-Passwort und nur in einem Zeitfenster, das du vorher festgelegt hast.",
+ "es": "Vuelve al instante, y solo se puede cambiar con una contraseña de administrador durante una franja que elegiste de antemano.",
+ "fr": "Il revient aussitôt, et les changements ne se font qu’avec un mot de passe administrateur, pendant un créneau choisi à l’avance.",
+ "it": "Torna subito, e le modifiche si fanno solo con una password di amministratore, in una finestra che hai scelto in anticipo.",
+ "pl": "Od razu wraca, a zmiany są możliwe tylko z hasłem administratora, w oknie wybranym z wyprzedzeniem.",
+ "pt-br": "Ele volta na hora, e só dá para mudar algo com uma senha de administrador, em uma janela que você escolheu com antecedência.",
+ "zh": "它会立刻回来。只有在你事先选定的时段内，用管理员密码才能更改设置。"
+},
+{
+ "en": "You will try Force Quit. We know. Everyone tries Force Quit.",
+ "de": "Du wirst „Sofort beenden“ versuchen. Wissen wir. Das versuchen alle.",
+ "es": "Vas a probar con Forzar salida. Lo sabemos. Todo el mundo lo prueba.",
+ "fr": "Vous allez tenter « Forcer à quitter ». On le sait. Tout le monde essaie.",
+ "it": "Proverai con Uscita forzata. Lo sappiamo. Ci provano tutti.",
+ "pl": "Spróbujesz Wymuś koniec. Wiemy. Każdy próbuje.",
+ "pt-br": "Você vai tentar Forçar Encerrar. A gente sabe. Todo mundo tenta.",
+ "zh": "你会试“强制退出”。我们知道。人人都会试。"
+},
+{
+ "en": "Optional · Claude",
+ "de": "Optional · Claude",
+ "es": "Opcional · Claude",
+ "fr": "En option · Claude",
+ "it": "Facoltativo · Claude",
+ "pl": "Opcjonalnie · Claude",
+ "pt-br": "Opcional · Claude",
+ "zh": "可选 · Claude"
+},
+{
+ "en": "It keeps you on task.",
+ "de": "Sie hält dich bei der Sache.",
+ "es": "Te mantiene centrado.",
+ "fr": "Il vous garde concentré.",
+ "it": "Ti tiene concentrato.",
+ "pl": "Pilnuje Twojego skupienia.",
+ "pt-br": "Mantém você no foco.",
+ "zh": "让你保持专注。"
+},
+{
+ "en": "During work hours Claude checks what you're on against your goals. Drift off and you get a warning, then a short lock. It's an optional subscription for people aged 18 or over: £2.80 a month, or £3.60 for up to 3 computers. Cancel any time in the app.",
+ "de": "Während der Arbeitszeit prüft Claude, ob das, was du gerade tust, zu deinen Zielen passt. Schweifst du ab, kommt erst eine Warnung und dann eine kurze Sperre. Das ist ein optionales Abo für Personen ab 18 Jahren: £2.80 im Monat, oder £3.60 für bis zu 3 Computer. Jederzeit in der App kündbar.",
+ "es": "Durante las horas de trabajo, Claude compara lo que estás haciendo con tus objetivos. Si te distraes, recibes un aviso y después un bloqueo corto. Es una suscripción opcional para mayores de 18 años: £2.80 al mes, o £3.60 para un máximo de 3 ordenadores. Cancela cuando quieras desde la app.",
+ "fr": "Pendant vos heures de travail, Claude compare ce que vous faites à vos objectifs. Si vous vous dispersez, vous recevez un avertissement, puis un court blocage. C’est un abonnement facultatif réservé aux personnes de 18 ans ou plus : £2.80 par mois, ou £3.60 pour 3 ordinateurs au maximum. Résiliable à tout moment dans l’app.",
+ "it": "Durante le ore di lavoro Claude confronta quello che stai facendo con i tuoi obiettivi. Se ti distrai ricevi un avviso, poi un breve blocco. È un abbonamento facoltativo per chi ha almeno 18 anni: £2.80 al mese, oppure £3.60 per un massimo di 3 computer. Puoi disdire quando vuoi dall'app.",
+ "pl": "W godzinach pracy Claude porównuje to, co robisz, z Twoimi celami. Jeśli się rozproszysz, dostaniesz ostrzeżenie, a potem krótką blokadę. To opcjonalna subskrypcja dla osób, które mają co najmniej 18 lat: £2.80 miesięcznie albo £3.60 za maksymalnie 3 komputery. Możesz ją anulować w aplikacji w dowolnej chwili.",
+ "pt-br": "Durante o horário de trabalho, o Claude compara o que você está fazendo com seus objetivos. Se você se distrair, recebe um aviso e depois um bloqueio curto. É uma assinatura opcional para maiores de 18 anos: £2.80 por mês, ou £3.60 para até 3 computadores. Cancele quando quiser no app.",
+ "zh": "在工作时段，Claude 会对照你的目标，检查你正在做什么。一旦走神，你会先收到警告，然后是一次短暂锁定。这是一项可选订阅，仅限年满 18 岁的用户：每月 £2.80，或每月 £3.60，最多可用于 3 台电脑。可随时在应用内取消。"
+},
+{
+ "en": "Claude can see you're scrolling. Claude is not angry, just disappointed.",
+ "de": "Claude sieht, dass du scrollst. Claude ist nicht böse, nur enttäuscht.",
+ "es": "Claude ve que estás haciendo scroll. Claude no está enfadado, solo decepcionado.",
+ "fr": "Claude voit que vous scrollez. Claude n’est pas fâché, juste déçu.",
+ "it": "Claude vede che stai scorrendo il feed. Claude non è arrabbiato, solo deluso.",
+ "pl": "Claude widzi, że scrollujesz. Claude nie jest zły, tylko rozczarowany.",
+ "pt-br": "O Claude está vendo você rolar o feed. O Claude não está bravo, só decepcionado.",
+ "zh": "Claude 看得出你在刷个不停。Claude 没有生气，只是有点失望。"
+},
+{
+ "en": "We don't watch what you do.",
+ "de": "Wir schauen dir nicht zu.",
+ "es": "No miramos lo que haces.",
+ "fr": "Nous ne regardons pas ce que vous faites.",
+ "it": "Non guardiamo quello che fai.",
+ "pl": "Nie patrzymy, co robisz.",
+ "pt-br": "Não ficamos de olho no que você faz.",
+ "zh": "我们不看你在做什么。"
+},
+{
+ "en": "<0>The sleep block runs on your Mac.</0> Its logs stay there, and so do its schedule and settings unless you ask the AI to lift a block. The app has no analytics or tracking.",
+ "de": "<0>Die Schlafsperre läuft auf deinem Mac.</0> Ihre Protokolle bleiben dort, ebenso Zeitplan und Einstellungen, es sei denn, du bittest die KI, eine Sperre aufzuheben. Die App enthält keine Analyse- oder Tracking-Funktionen.",
+ "es": "<0>El bloqueo de sueño funciona en tu Mac.</0> Sus registros se quedan ahí, igual que su horario y sus ajustes, salvo que le pidas a la IA que levante un bloqueo. La app no tiene analíticas ni rastreo.",
+ "fr": "<0>Le blocage sommeil fonctionne sur votre Mac.</0> Ses journaux y restent, tout comme son planning et ses réglages, sauf si vous demandez à l’IA de lever un blocage. L’app ne contient ni outil d’analyse ni pistage.",
+ "it": "<0>Il blocco sonno funziona sul tuo Mac.</0> I suoi registri restano lì, e così anche il programma e le impostazioni, a meno che tu non chieda all'IA di togliere un blocco. L'app non contiene strumenti di analisi né di tracciamento.",
+ "pl": "<0>Blokada snu działa na Twoim Macu.</0> Jej dzienniki zostają na nim, tak samo jak harmonogram i ustawienia, chyba że poprosisz AI o zdjęcie blokady. Aplikacja nie zawiera analityki ani śledzenia.",
+ "pt-br": "<0>O bloqueio de sono funciona no seu Mac.</0> Os registros dele ficam lá, assim como a programação e os ajustes, a menos que você peça à IA para suspender um bloqueio. O app não tem análise de uso nem rastreamento.",
+ "zh": "<0>睡眠锁定在你的 Mac 上运行。</0>它的日志留在你的 Mac 上，日程和设置也一样，除非你请 AI 解除一次锁定。应用不含任何分析或跟踪功能。"
+},
+{
+ "en": "<0>Smart block is optional, and has to check what you're on.</0> While it's on, it sends the app you're using, its window title, the web address, your goals and anything you type to it, plus your block times if you ask for an exception, to Anthropic's AI. That goes through our server, which doesn't keep a copy.",
+ "de": "<0>Die smarte Sperre ist optional und muss prüfen, was du gerade tust.</0> Solange sie an ist, sendet sie die App, die du benutzt, deren Fenstertitel, die Webadresse, deine Ziele und alles, was du ihr schreibst, an die KI von Anthropic, dazu deine Sperrzeiten, wenn du um eine Ausnahme bittest. Das läuft über unseren Server, der keine Kopie behält.",
+ "es": "<0>El bloqueo inteligente es opcional y necesita comprobar qué estás haciendo.</0> Mientras está activado, envía a la IA de Anthropic la app que usas, el título de su ventana, la dirección web, tus objetivos y todo lo que le escribas, además de las horas de tus bloqueos si pides una excepción. Eso pasa por nuestro servidor, que no guarda ninguna copia.",
+ "fr": "<0>Le blocage intelligent est facultatif et doit vérifier ce que vous faites.</0> Quand il est activé, il envoie à l’IA d’Anthropic l’app que vous utilisez, le titre de sa fenêtre, l’adresse web, vos objectifs et tout ce que vous lui écrivez, ainsi que les heures de vos blocages si vous demandez une exception. Tout cela passe par notre serveur, qui n’en garde aucune copie.",
+ "it": "<0>Il blocco intelligente è facoltativo e deve controllare cosa stai facendo.</0> Quando è attivo, invia all'IA di Anthropic l'app che stai usando, il titolo della finestra, l'indirizzo web, i tuoi obiettivi e tutto ciò che gli scrivi, più gli orari dei tuoi blocchi se chiedi un'eccezione. Il tutto passa dal nostro server, che non ne conserva una copia.",
+ "pl": "<0>Inteligentna blokada jest opcjonalna i musi sprawdzać, co robisz.</0> Gdy jest włączona, wysyła do AI firmy Anthropic używaną aplikację, tytuł jej okna, adres strony, Twoje cele i wszystko, co do niej napiszesz, a jeśli prosisz o wyjątek, także godziny Twoich blokad. Przechodzi to przez nasz serwer, który nie zachowuje kopii.",
+ "pt-br": "<0>O bloqueio inteligente é opcional e precisa verificar o que você está fazendo.</0> Enquanto está ativado, ele envia para a IA da Anthropic o app que você está usando, o título da janela, o endereço da web, seus objetivos e tudo o que você escrever para ele, além dos horários dos seus bloqueios se você pedir uma exceção. Isso passa pelo nosso servidor, que não guarda cópia.",
+ "zh": "<0>智能锁定是可选的，而且必须检查你正在做什么。</0>开启时，它会把你正在使用的应用、窗口标题、网址、你的目标以及你输入给它的任何内容发送给 Anthropic 的 AI；如果你申请例外，还会发送你的锁定时间。这些内容会经过我们的服务器，服务器不保留副本。"
+},
+{
+ "en": "If you have a subscription or trial, we hold account details, such as your email address or name, but not what you were doing. <0>Read the privacy policy</0>.",
+ "de": "Wenn du ein Abo oder einen Testzugang hast, speichern wir Kontodaten wie deine E-Mail-Adresse oder deinen Namen, aber nicht, was du getan hast. <0>Datenschutzerklärung lesen (auf Englisch)</0>.",
+ "es": "Si tienes una suscripción o una prueba, guardamos datos de la cuenta, como tu correo o tu nombre, pero no lo que estabas haciendo. <0>Lee la política de privacidad (en inglés)</0>.",
+ "fr": "Si vous avez un abonnement ou un essai, nous conservons des informations de compte, comme votre adresse e-mail ou votre nom, mais pas ce que vous faisiez. <0>Lire la politique de confidentialité (en anglais)</0>.",
+ "it": "Se hai un abbonamento o una prova, conserviamo i dati dell'account, come il tuo indirizzo email o il tuo nome, ma non quello che stavi facendo. <0>Leggi l'informativa sulla privacy (in inglese)</0>.",
+ "pl": "Jeśli masz subskrypcję lub okres próbny, przechowujemy dane konta, takie jak adres e-mail lub imię, ale nie to, co było robione na komputerze. <0>Przeczytaj politykę prywatności (po angielsku)</0>.",
+ "pt-br": "Se você tem uma assinatura ou um período de teste, guardamos dados da conta, como seu e-mail ou nome, mas não o que você estava fazendo. <0>Leia a política de privacidade (em inglês)</0>.",
+ "zh": "如果你有订阅或试用，我们会保存账户信息，例如你的电子邮件地址或姓名，但不会保存你当时在做什么。<0>阅读隐私政策（英文）</0>。"
+},
+{
+ "en": "Install in a few minutes.",
+ "de": "In wenigen Minuten installiert.",
+ "es": "Se instala en unos minutos.",
+ "fr": "Installé en quelques minutes.",
+ "it": "Si installa in pochi minuti.",
+ "pl": "Instalacja zajmuje kilka minut.",
+ "pt-br": "Instale em poucos minutos.",
+ "zh": "几分钟即可装好。"
+},
+{
+ "en": "Open the DMG and drag MacBricker into Applications.",
+ "de": "Öffne die DMG-Datei und zieh MacBricker in den Ordner „Programme“.",
+ "es": "Abre el DMG y arrastra MacBricker a Aplicaciones.",
+ "fr": "Ouvrez le DMG et glissez MacBricker dans Applications.",
+ "it": "Apri il DMG e trascina MacBricker in Applicazioni.",
+ "pl": "Otwórz plik DMG i przeciągnij MacBrickera do folderu Aplikacje.",
+ "pt-br": "Abra o DMG e arraste o MacBricker para Aplicativos.",
+ "zh": "打开 DMG，把 MacBricker 拖到“应用程序”。"
+},
+{
+ "en": "Open it",
+ "de": "Öffnen",
+ "es": "Ábrelo",
+ "fr": "Ouvrez-le",
+ "it": "Aprilo",
+ "pl": "Otwórz",
+ "pt-br": "Abra o app",
+ "zh": "打开它"
+},
+{
+ "en": "If macOS can't verify it, go to System Settings › Privacy & Security and click Open Anyway.",
+ "de": "Wenn macOS die App nicht überprüfen kann, geh zu Systemeinstellungen › Datenschutz & Sicherheit und klick auf „Dennoch öffnen“.",
+ "es": "Si macOS no puede verificarlo, ve a Ajustes del Sistema › Privacidad y seguridad y haz clic en «Abrir igualmente».",
+ "fr": "Si macOS ne peut pas vérifier l’app, allez dans Réglages Système › Confidentialité et sécurité et cliquez sur « Ouvrir quand même ».",
+ "it": "Se macOS non riesce a verificarlo, vai in Impostazioni di Sistema › Privacy e sicurezza e fai clic su Apri comunque.",
+ "pl": "Jeśli macOS nie może go zweryfikować, przejdź do Ustawienia systemowe › Prywatność i ochrona i kliknij Otwórz mimo to.",
+ "pt-br": "Se o macOS não conseguir verificá-lo, vá em Ajustes do Sistema › Privacidade e Segurança e clique em Abrir Mesmo Assim.",
+ "zh": "如果 macOS 无法验证它，请前往“系统设置 › 隐私与安全性”，然后点按“仍要打开”。"
+},
+{
+ "en": "Set your hours",
+ "de": "Zeiten festlegen",
+ "es": "Fija tus horas",
+ "fr": "Fixez vos heures",
+ "it": "Imposta i tuoi orari",
+ "pl": "Ustaw godziny",
+ "pt-br": "Defina seus horários",
+ "zh": "设定时段"
+},
+{
+ "en": "MacBricker walks you through it, one question per screen: who holds the key, your sleep block, and smart block if you want it (18 or over).",
+ "de": "MacBricker führt dich durch die Einrichtung, eine Frage pro Seite: wer den Schlüssel hat, deine Schlafsperre und, wenn du willst, die smarte Sperre (ab 18).",
+ "es": "MacBricker te guía, con una pregunta por pantalla: quién guarda la llave, tu bloqueo de sueño y el bloqueo inteligente si lo quieres (solo mayores de 18).",
+ "fr": "MacBricker vous guide, une question par écran : qui détient la clé, votre blocage sommeil et, si vous le voulez, le blocage intelligent (18 ans et plus).",
+ "it": "MacBricker ti guida passo passo, una domanda per schermata: chi tiene la chiave, il tuo blocco sonno e, se lo vuoi, il blocco intelligente (dai 18 anni in su).",
+ "pl": "MacBricker prowadzi Cię krok po kroku, jedno pytanie na ekran: kto trzyma klucz, Twoja blokada snu i, jeśli chcesz, inteligentna blokada (od 18 lat).",
+ "pt-br": "O MacBricker orienta você, uma pergunta por tela: quem fica com a chave, seu bloqueio de sono e, se quiser, o bloqueio inteligente (maiores de 18).",
+ "zh": "MacBricker 会一步步引导你，每屏一个问题：谁掌管钥匙、你的睡眠锁定，以及你是否需要智能锁定（需年满 18 岁）。"
+},
+{
+ "en": "Activate",
+ "de": "Aktivieren",
+ "es": "Actívalo",
+ "fr": "Activez",
+ "it": "Attiva",
+ "pl": "Aktywuj",
+ "pt-br": "Ative",
+ "zh": "启用"
+},
+{
+ "en": "Enter an admin password. Then make your everyday account a Standard user.",
+ "de": "Gib ein Admin-Passwort ein. Mach dann deinen Alltags-Account zu einem Standard-Account.",
+ "es": "Introduce una contraseña de administrador. Después, convierte tu cuenta de diario en una cuenta estándar.",
+ "fr": "Saisissez un mot de passe administrateur. Passez ensuite votre compte de tous les jours en compte standard.",
+ "it": "Inserisci una password di amministratore. Poi trasforma il tuo account di tutti i giorni in un account Standard.",
+ "pl": "Wpisz hasło administratora. Potem zmień swoje codzienne konto na konto standardowe.",
+ "pt-br": "Digite uma senha de administrador. Depois, transforme sua conta do dia a dia em uma conta Padrão.",
+ "zh": "输入管理员密码。然后把你的日常账户改为“标准”用户。"
+},
+{
+ "en": "Step 5: regret nothing. Step 6: try to uninstall it at 1am. See step 5.",
+ "de": "Schritt 5: Nichts bereuen. Schritt 6: Um 1 Uhr nachts versuchen, es zu deinstallieren. Siehe Schritt 5.",
+ "es": "Paso 5: no arrepentirse de nada. Paso 6: intentar desinstalarlo a la 1 de la madrugada. Véase el paso 5.",
+ "fr": "Étape 5 : ne rien regretter. Étape 6 : essayer de le désinstaller à 1 h du matin. Voir étape 5.",
+ "it": "Passo 5: nessun rimpianto. Passo 6: prova a disinstallarlo all'una di notte. Vedi passo 5.",
+ "pl": "Krok 5: niczego nie żałuj. Krok 6: spróbuj go odinstalować o 1 w nocy. Patrz krok 5.",
+ "pt-br": "Passo 5: não se arrependa de nada. Passo 6: tente desinstalar à 1h da manhã. Veja o passo 5.",
+ "zh": "第 5 步：绝不后悔。第 6 步：凌晨 1 点试着卸载它。请看第 5 步。"
+},
+{
+ "en": "<0>Optional, for maximum security:</0> create a second admin account (e.g. \"keyholder\"), make it the exempt account and give its password to someone else. It's also your way out if anything goes wrong. Start in testing mode until you trust your schedule.",
+ "de": "<0>Optional, für maximale Sicherheit:</0> Leg einen zweiten Admin-Account an (z. B. „keyholder“), nimm ihn von der Sperre aus und gib das Passwort jemand anderem. Er ist auch dein Ausweg, falls etwas schiefgeht. Bleib im Testmodus, bis du deinem Zeitplan vertraust.",
+ "es": "<0>Opcional, para la máxima seguridad:</0> crea una segunda cuenta de administrador (por ejemplo, «keyholder»), márcala como cuenta exenta y dale la contraseña a otra persona. También es tu salida si algo va mal. Empieza en modo de prueba hasta que te fíes de tu horario.",
+ "fr": "<0>Facultatif, pour une sécurité maximale :</0> créez un second compte administrateur (par exemple « keyholder »), faites-en le compte exempté et donnez son mot de passe à quelqu’un d’autre. C’est aussi votre porte de sortie en cas de problème. Commencez en mode test, jusqu’à ce que vous ayez confiance dans votre planning.",
+ "it": "<0>Facoltativo, per la massima sicurezza:</0> crea un secondo account amministratore (ad es. \"custode\"), impostalo come account esente e affida la password a qualcun altro. È anche la tua via d'uscita se qualcosa va storto. Inizia in modalità di prova finché non ti fidi del tuo programma.",
+ "pl": "<0>Opcjonalnie, dla maksymalnego bezpieczeństwa:</0> utwórz drugie konto administratora (np. „klucznik”), ustaw je jako konto zwolnione z blokad i daj hasło komuś innemu. To także Twoje wyjście awaryjne, gdyby coś poszło nie tak. Zacznij w trybie testowym, dopóki nie zaufasz swojemu harmonogramowi.",
+ "pt-br": "<0>Opcional, para segurança máxima:</0> crie uma segunda conta de administrador (por exemplo, \"guardião\"), defina-a como conta isenta e entregue a senha a outra pessoa. Ela também é sua saída se algo der errado. Comece no modo de teste até confiar na sua programação.",
+ "zh": "<0>可选，最高安全级别：</0>再创建一个管理员账户（例如“keyholder”），把它设为豁免账户，并把密码交给别人。万一出了问题，它也是你的退路。在信任自己的日程之前，请先使用测试模式。"
+},
+{
+ "en": "Reviews",
+ "de": "Bewertungen",
+ "es": "Reseñas",
+ "fr": "Avis",
+ "it": "Recensioni",
+ "pl": "Opinie",
+ "pt-br": "Avaliações",
+ "zh": "评价"
+},
+{
+ "en": "Leave a review",
+ "de": "Bewertung schreiben",
+ "es": "Dejar una reseña",
+ "fr": "Laisser un avis",
+ "it": "Lascia una recensione",
+ "pl": "Zostaw opinię",
+ "pt-br": "Deixe uma avaliação",
+ "zh": "写评价"
+},
+{
+ "en": "MacBricker™ {mac} · Screen time you can’t cheat · <0>macbrickerofficial@gmail.com</0> · Not affiliated with Apple or Anthropic.",
+ "de": "MacBricker™ {mac} · Bildschirmzeit ohne Schummeln · <0>macbrickerofficial@gmail.com</0> · Keine Verbindung zu Apple oder Anthropic.",
+ "es": "MacBricker™ {mac} · Tiempo de pantalla sin trampas · <0>macbrickerofficial@gmail.com</0> · Sin relación con Apple ni Anthropic.",
+ "fr": "MacBricker™ {mac} · Le temps d’écran sans triche · <0>macbrickerofficial@gmail.com</0> · Sans lien avec Apple ni Anthropic.",
+ "it": "MacBricker™ {mac} · Tempo di utilizzo a prova di furbi · <0>macbrickerofficial@gmail.com</0> · Non affiliato ad Apple o Anthropic.",
+ "pl": "MacBricker™ {mac} · Czas przed ekranem bez oszukiwania · <0>macbrickerofficial@gmail.com</0> · Bez powiązań z Apple ani Anthropic.",
+ "pt-br": "MacBricker™ {mac} · Tempo de tela sem trapaça · <0>macbrickerofficial@gmail.com</0> · Sem afiliação com a Apple ou a Anthropic.",
+ "zh": "MacBricker™ {mac} · 骗不过去的屏幕时间管理 · <0>macbrickerofficial@gmail.com</0> · 与 Apple 或 Anthropic 无关联。"
+},
+{
+ "en": "Report loophole",
+ "de": "Schlupfloch melden",
+ "es": "Avisar de una trampa",
+ "fr": "Signaler une faille",
+ "it": "Segnala una scappatoia",
+ "pl": "Zgłoś lukę",
+ "pt-br": "Relatar uma brecha",
+ "zh": "报告漏洞"
+},
+{
+ "en": "Report bug",
+ "de": "Fehler melden",
+ "es": "Informar de un error",
+ "fr": "Signaler un bug",
+ "it": "Segnala un bug",
+ "pl": "Zgłoś błąd",
+ "pt-br": "Relatar um bug",
+ "zh": "报告错误"
+},
+{
+ "en": "Suggest an improvement",
+ "de": "Verbesserung vorschlagen",
+ "es": "Sugerir una mejora",
+ "fr": "Proposer une amélioration",
+ "it": "Suggerisci un miglioramento",
+ "pl": "Zaproponuj ulepszenie",
+ "pt-br": "Sugerir uma melhoria",
+ "zh": "提出改进建议"
+},
+{
+ "en": "© 2026 Jayden Mistry. All rights reserved. MacBricker™ is a trademark of Jayden Mistry. Mac is a trademark of Apple Inc. Licensed under the Terms of Service: no copying, decompiling, reverse engineering, or using AI tools to extract or recreate the app. · <0>Privacy policy</0> · <1>Terms of service</1> · <2>Cancel a subscription</2><3> · <4></4> downloads</3>",
+ "de": "© 2026 Jayden Mistry. Alle Rechte vorbehalten. MacBricker™ ist eine Marke von Jayden Mistry. Mac ist eine Marke von Apple Inc. Lizenziert gemäß den Nutzungsbedingungen: kein Kopieren, Dekompilieren oder Reverse Engineering und kein Einsatz von KI-Werkzeugen, um die App auszulesen oder nachzubauen. · <0>Datenschutz (Englisch)</0> · <1>Nutzungsbedingungen (Englisch)</1> · <2>Abo kündigen</2><3> · <4></4> Downloads</3>",
+ "es": "© 2026 Jayden Mistry. Todos los derechos reservados. MacBricker™ es una marca de Jayden Mistry. Mac es una marca de Apple Inc. Con licencia según los Términos del servicio: prohibido copiar, descompilar, hacer ingeniería inversa o usar herramientas de IA para extraer o recrear la app. · <0>Política de privacidad (en inglés)</0> · <1>Términos del servicio (en inglés)</1> · <2>Cancelar una suscripción</2><3> · <4></4> descargas</3>",
+ "fr": "© 2026 Jayden Mistry. Tous droits réservés. MacBricker™ est une marque de Jayden Mistry. Mac est une marque d’Apple Inc. Sous licence selon les Conditions d’utilisation : interdiction de copier, de décompiler, de faire de l’ingénierie inverse ou d’utiliser des outils d’IA pour extraire ou recréer l’app. · <0>Politique de confidentialité (en anglais)</0> · <1>Conditions d’utilisation (en anglais)</1> · <2>Résilier un abonnement</2><3> · <4></4> téléchargements</3>",
+ "it": "© 2026 Jayden Mistry. Tutti i diritti riservati. MacBricker™ è un marchio di Jayden Mistry. Mac è un marchio di Apple Inc. Concesso in licenza secondo i Termini di servizio: vietato copiare, decompilare, decodificare l'app o usare strumenti di IA per estrarla o ricrearla. · <0>Informativa sulla privacy (in inglese)</0> · <1>Termini di servizio (in inglese)</1> · <2>Disdici un abbonamento</2><3> · <4></4> download</3>",
+ "pl": "© 2026 Jayden Mistry. Wszelkie prawa zastrzeżone. MacBricker™ jest znakiem towarowym Jayden Mistry. Mac jest znakiem towarowym Apple Inc. Licencja zgodnie z Warunkami korzystania: zakaz kopiowania, dekompilacji, inżynierii wstecznej oraz używania narzędzi AI do wydobycia lub odtworzenia aplikacji. · <0>Polityka prywatności (po angielsku)</0> · <1>Warunki korzystania (po angielsku)</1> · <2>Anuluj subskrypcję</2><3> · Pobrania: <4></4></3>",
+ "pt-br": "© 2026 Jayden Mistry. Todos os direitos reservados. MacBricker™ é uma marca de Jayden Mistry. Mac é uma marca da Apple Inc. Licenciado sob os Termos de serviço: proibido copiar, descompilar, fazer engenharia reversa ou usar ferramentas de IA para extrair ou recriar o app. · <0>Política de privacidade (em inglês)</0> · <1>Termos de serviço (em inglês)</1> · <2>Cancelar uma assinatura</2><3> · <4></4> downloads</3>",
+ "zh": "© 2026 Jayden Mistry。保留所有权利。MacBricker™ 是 Jayden Mistry 的商标。Mac 是 Apple Inc. 的商标。依据服务条款授权使用：不得复制、反编译、逆向工程，也不得使用 AI 工具提取或重制本应用。 · <0>隐私政策（英文）</0> · <1>服务条款（英文）</1> · <2>取消订阅</2><3> · 下载次数：<4></4></3>"
+},
+{
+ "en": "Loophole",
+ "de": "Schlupfloch",
+ "es": "Trampa",
+ "fr": "Faille",
+ "it": "Scappatoia",
+ "pl": "Luka",
+ "pt-br": "Brecha",
+ "zh": "漏洞"
+},
+{
+ "en": "Close",
+ "de": "Schließen",
+ "es": "Cerrar",
+ "fr": "Fermer",
+ "it": "Chiudi",
+ "pl": "Zamknij",
+ "pt-br": "Fechar",
+ "zh": "关闭"
+},
+{
+ "en": "Report a loophole",
+ "de": "Schlupfloch melden",
+ "es": "Avisar de una trampa",
+ "fr": "Signaler une faille",
+ "it": "Segnala una scappatoia",
+ "pl": "Zgłoś lukę",
+ "pt-br": "Relatar uma brecha",
+ "zh": "报告漏洞"
+},
+{
+ "en": "How did you get around a block? Step by step is most useful.",
+ "de": "Wie hast du eine Sperre umgangen? Am besten Schritt für Schritt.",
+ "es": "¿Cómo te saltaste un bloqueo? Lo más útil es contarlo paso a paso.",
+ "fr": "Comment avez-vous contourné un blocage ? Le plus utile est de décrire chaque étape.",
+ "it": "Come hai aggirato un blocco? Una descrizione passo per passo è la più utile.",
+ "pl": "Jak udało się obejść blokadę? Najbardziej pomaga opis krok po kroku.",
+ "pt-br": "Como você burlou um bloqueio? Um passo a passo é o que mais ajuda.",
+ "zh": "你是怎么绕过锁定的？按步骤描述最有帮助。"
+},
+{
+ "en": "Rating",
+ "de": "Bewertung",
+ "es": "Puntuación",
+ "fr": "Note",
+ "it": "Valutazione",
+ "pl": "Ocena",
+ "pt-br": "Nota",
+ "zh": "评分"
+},
+{
+ "en": "1 star",
+ "de": "1 Stern",
+ "es": "1 estrella",
+ "fr": "1 étoile",
+ "it": "1 stella",
+ "pl": "1 gwiazdka",
+ "pt-br": "1 estrela",
+ "zh": "1 星"
+},
+{
+ "en": "2 stars",
+ "de": "2 Sterne",
+ "es": "2 estrellas",
+ "fr": "2 étoiles",
+ "it": "2 stelle",
+ "pl": "2 gwiazdki",
+ "pt-br": "2 estrelas",
+ "zh": "2 星"
+},
+{
+ "en": "3 stars",
+ "de": "3 Sterne",
+ "es": "3 estrellas",
+ "fr": "3 étoiles",
+ "it": "3 stelle",
+ "pl": "3 gwiazdki",
+ "pt-br": "3 estrelas",
+ "zh": "3 星"
+},
+{
+ "en": "4 stars",
+ "de": "4 Sterne",
+ "es": "4 estrellas",
+ "fr": "4 étoiles",
+ "it": "4 stelle",
+ "pl": "4 gwiazdki",
+ "pt-br": "4 estrelas",
+ "zh": "4 星"
+},
+{
+ "en": "5 stars",
+ "de": "5 Sterne",
+ "es": "5 estrellas",
+ "fr": "5 étoiles",
+ "it": "5 stelle",
+ "pl": "5 gwiazdek",
+ "pt-br": "5 estrelas",
+ "zh": "5 星"
+},
+{
+ "en": "What happened",
+ "de": "Was passiert ist",
+ "es": "Qué pasó",
+ "fr": "Ce qui s’est passé",
+ "it": "Cosa è successo",
+ "pl": "Co się stało",
+ "pt-br": "O que aconteceu",
+ "zh": "发生了什么"
+},
+{
+ "en": "Name <0>(as shown)</0>",
+ "de": "Name <0>(wird so angezeigt)</0>",
+ "es": "Nombre <0>(tal como aparecerá)</0>",
+ "fr": "Nom <0>(tel qu’il sera affiché)</0>",
+ "it": "Nome <0>(come apparirà)</0>",
+ "pl": "Imię <0>(tak, jak ma być widoczne)</0>",
+ "pt-br": "Nome <0>(como vai aparecer)</0>",
+ "zh": "姓名<0>（将公开显示）</0>"
+},
+{
+ "en": "e.g. Sam, student",
+ "de": "z. B. Sam, studiert",
+ "es": "p. ej., Sam, estudiante",
+ "fr": "p. ex. Sam, en études",
+ "it": "ad es. Sam, studente",
+ "pl": "np. Sam, student",
+ "pt-br": "ex.: Sam, estudante",
+ "zh": "例如：Sam，学生"
+},
+{
+ "en": "OK to show on the website",
+ "de": "Darf auf der Website gezeigt werden",
+ "es": "Se puede publicar en la web",
+ "fr": "Peut être affiché sur le site",
+ "it": "Potete mostrarla sul sito",
+ "pl": "Można pokazać na stronie",
+ "pt-br": "Pode mostrar no site",
+ "zh": "可以显示在网站上"
+},
+{
+ "en": "macOS version",
+ "de": "macOS-Version",
+ "es": "Versión de macOS",
+ "fr": "Version de macOS",
+ "it": "Versione di macOS",
+ "pl": "Wersja macOS",
+ "pt-br": "Versão do macOS",
+ "zh": "macOS 版本"
+},
+{
+ "en": "e.g. 15.2",
+ "de": "z. B. 15.2",
+ "es": "p. ej., 15.2",
+ "fr": "p. ex. 15.2",
+ "it": "ad es. 15.2",
+ "pl": "np. 15.2",
+ "pt-br": "ex.: 15.2",
+ "zh": "例如 15.2"
+},
+{
+ "en": "MacBricker version",
+ "de": "MacBricker-Version",
+ "es": "Versión de MacBricker",
+ "fr": "Version de MacBricker",
+ "it": "Versione di MacBricker",
+ "pl": "Wersja MacBrickera",
+ "pt-br": "Versão do MacBricker",
+ "zh": "MacBricker 版本"
+},
+{
+ "en": "Your email <0>(optional, so we can reply)</0>",
+ "de": "Deine E-Mail <0>(optional, damit wir antworten können)</0>",
+ "es": "Tu correo <0>(opcional, para poder responderte)</0>",
+ "fr": "Votre e-mail <0>(facultatif, pour vous répondre)</0>",
+ "it": "La tua email <0>(facoltativa, per poterti rispondere)</0>",
+ "pl": "Twój e-mail <0>(opcjonalnie, żebyśmy mogli odpisać)</0>",
+ "pt-br": "Seu e-mail <0>(opcional, para podermos responder)</0>",
+ "zh": "你的电子邮件<0>（可选，方便我们回复）</0>"
+},
+{
+ "en": "you@example.com",
+ "de": "you@example.com",
+ "es": "you@example.com",
+ "fr": "you@example.com",
+ "it": "you@example.com",
+ "pl": "you@example.com",
+ "pt-br": "you@example.com",
+ "zh": "you@example.com"
+},
+{
+ "en": "How we use what you send: <0>privacy policy</0>.",
+ "de": "Was wir mit deinen Angaben machen: <0>Datenschutzerklärung (auf Englisch)</0>.",
+ "es": "Cómo usamos lo que envías: <0>política de privacidad (en inglés)</0>.",
+ "fr": "Ce que nous faisons de votre envoi : <0>politique de confidentialité (en anglais)</0>.",
+ "it": "Come usiamo quello che ci invii: <0>informativa sulla privacy (in inglese)</0>.",
+ "pl": "Jak używamy tego, co wysyłasz: <0>polityka prywatności (po angielsku)</0>.",
+ "pt-br": "Como usamos o que você envia: <0>política de privacidade (em inglês)</0>.",
+ "zh": "我们如何使用你发送的内容：<0>隐私政策（英文）</0>。"
+},
+{
+ "en": "Cancel",
+ "de": "Abbrechen",
+ "es": "Cancelar",
+ "fr": "Annuler",
+ "it": "Annulla",
+ "pl": "Anuluj",
+ "pt-br": "Cancelar",
+ "zh": "取消"
+},
+{
+ "en": "Send report",
+ "de": "Bericht senden",
+ "es": "Enviar informe",
+ "fr": "Envoyer",
+ "it": "Invia segnalazione",
+ "pl": "Wyślij zgłoszenie",
+ "pt-br": "Enviar relato",
+ "zh": "发送报告"
+},
+{
+ "en": "PCBricker™ (Beta) · MacBricker for Windows 11",
+ "de": "PCBricker™ (Beta) · MacBricker für Windows 11",
+ "es": "PCBricker™ (beta) · MacBricker para Windows 11",
+ "fr": "PCBricker™ (bêta) · MacBricker pour Windows 11",
+ "it": "PCBricker™ (Beta) · MacBricker per Windows 11",
+ "pl": "PCBricker™ (Beta) · MacBricker na Windows 11",
+ "pt-br": "PCBricker™ (Beta) · MacBricker para Windows 11",
+ "zh": "PCBricker™（Beta）· 适用于 Windows 11 的 MacBricker"
+},
+{
+ "en": "PCBricker is the Windows 11 version of MacBricker, in beta testing. How to install an unsigned beta, and where it falls short of MacBricker.",
+ "de": "PCBricker ist die Windows-11-Version von MacBricker, im Betatest. Wie du eine unsignierte Beta installierst und wo sie hinter MacBricker zurückbleibt.",
+ "es": "PCBricker es la versión de MacBricker para Windows 11, en fase beta. Cómo instalar una beta sin firmar y en qué se queda por detrás de MacBricker.",
+ "fr": "PCBricker est la version Windows 11 de MacBricker, en bêta. Comment installer une bêta non signée, et ce qu’il lui manque par rapport à MacBricker.",
+ "it": "PCBricker è la versione di MacBricker per Windows 11, in fase beta. Come installare una beta non firmata e in cosa è inferiore a MacBricker.",
+ "pl": "PCBricker to wersja MacBrickera na Windows 11, w fazie beta. Jak zainstalować niepodpisaną wersję beta i w czym ustępuje MacBrickerowi.",
+ "pt-br": "O PCBricker é a versão do MacBricker para Windows 11, em fase beta. Como instalar uma beta sem assinatura e em que ela fica atrás do MacBricker.",
+ "zh": "PCBricker 是 MacBricker 的 Windows 11 版本，目前处于测试阶段。了解如何安装未签名的测试版，以及它有哪些地方不如 MacBricker。"
+},
+{
+ "en": "<0>Mac</0> <1>Windows <2>Beta</2></1>",
+ "de": "<0>Mac</0> <1>Windows <2>Beta</2></1>",
+ "es": "<0>Mac</0> <1>Windows <2>Beta</2></1>",
+ "fr": "<0>Mac</0> <1>Windows <2>Bêta</2></1>",
+ "it": "<0>Mac</0> <1>Windows <2>Beta</2></1>",
+ "pl": "<0>Mac</0> <1>Windows <2>Beta</2></1>",
+ "pt-br": "<0>Mac</0> <1>Windows <2>Beta</2></1>",
+ "zh": "<0>Mac</0> <1>Windows <2>Beta</2></1>"
+},
+{
+ "en": "Download<0> beta</0>",
+ "de": "Laden<0> (Beta)</0>",
+ "es": "Descargar<0> la beta</0>",
+ "fr": "Télécharger<0> la bêta</0>",
+ "it": "Scarica<0> la beta</0>",
+ "pl": "Pobierz<0> wersję beta</0>",
+ "pt-br": "Baixar<0> a beta</0>",
+ "zh": "下载<0>测试版</0>"
+},
+{
+ "en": "Windows 11 · Beta testing version · Was Windows Shutter",
+ "de": "Windows 11 · Betatest-Version · Früher Windows Shutter",
+ "es": "Windows 11 · Versión beta de prueba · Antes Windows Shutter",
+ "fr": "Windows 11 · Version bêta de test · Anciennement Windows Shutter",
+ "it": "Windows 11 · Versione beta di prova · Prima si chiamava Windows Shutter",
+ "pl": "Windows 11 · Testowa wersja beta · Dawniej Windows Shutter",
+ "pt-br": "Windows 11 · Versão beta de teste · Antes se chamava Windows Shutter",
+ "zh": "Windows 11 · 测试版 · 原名 Windows Shutter"
+},
+{
+ "en": "PCBricker. MacBricker for your PC.",
+ "de": "PCBricker. MacBricker für deinen PC.",
+ "es": "PCBricker. MacBricker para tu PC.",
+ "fr": "PCBricker. MacBricker pour votre PC.",
+ "it": "PCBricker. MacBricker per il tuo PC.",
+ "pl": "PCBricker. MacBricker na Twojego peceta.",
+ "pt-br": "PCBricker. O MacBricker para o seu PC.",
+ "zh": "PCBricker。你 PC 上的 MacBricker。"
+},
+{
+ "en": "The same sleep block and smart block as MacBricker, rebuilt for Windows 11. Every display goes dark during the hours you set, and closing it doesn't help.",
+ "de": "Dieselbe Schlafsperre und dieselbe smarte Sperre wie bei MacBricker, neu gebaut für Windows 11. Zu deinen Zeiten werden alle Bildschirme dunkel, und Schließen hilft nicht.",
+ "es": "El mismo bloqueo de sueño y el mismo bloqueo inteligente que MacBricker, rehechos para Windows 11. Todas las pantallas se apagan durante las horas que fijes, y cerrarlo no sirve de nada.",
+ "fr": "Le même blocage sommeil et le même blocage intelligent que MacBricker, refaits pour Windows 11. Tous les écrans s’éteignent aux heures que vous fixez, et le fermer ne sert à rien.",
+ "it": "Lo stesso blocco sonno e lo stesso blocco intelligente di MacBricker, ricostruiti per Windows 11. Tutti gli schermi si oscurano negli orari che imposti, e chiuderlo non serve a niente.",
+ "pl": "Ta sama blokada snu i ta sama inteligentna blokada co w MacBrickerze, zbudowane od nowa dla Windows 11. Wszystkie ekrany gasną w ustawionych godzinach, a zamykanie nic nie daje.",
+ "pt-br": "O mesmo bloqueio de sono e o mesmo bloqueio inteligente do MacBricker, refeitos para o Windows 11. Todas as telas escurecem nos horários que você definir, e fechar não adianta.",
+ "zh": "与 MacBricker 相同的睡眠锁定和智能锁定，为 Windows 11 重新打造。在你设定的时段，所有屏幕都会变暗，关掉它也没用。"
+},
+{
+ "en": "Send link to my PC",
+ "de": "Link an meinen PC senden",
+ "es": "Enviar enlace a mi PC",
+ "fr": "Envoyer le lien à mon PC",
+ "it": "Invia il link al mio PC",
+ "pl": "Wyślij link na mój komputer",
+ "pt-br": "Enviar link para o meu PC",
+ "zh": "把链接发到我的电脑"
+},
+{
+ "en": "<0>Download the beta for Windows 11</0> <1>How to install</1> <2>Where it falls short</2>",
+ "de": "<0>Beta für Windows 11 laden</0> <1>So wird’s installiert</1> <2>Was noch fehlt</2>",
+ "es": "<0>Descargar la beta para Windows 11</0> <1>Cómo instalarlo</1> <2>Qué le falta</2>",
+ "fr": "<0>Télécharger la bêta pour Windows 11</0> <1>Comment l’installer</1> <2>Ce qui lui manque</2>",
+ "it": "<0>Scarica la beta per Windows 11</0> <1>Come si installa</1> <2>In cosa è inferiore</2>",
+ "pl": "<0>Pobierz wersję beta na Windows 11</0> <1>Jak zainstalować</1> <2>W czym ustępuje</2>",
+ "pt-br": "<0>Baixar a beta para Windows 11</0> <1>Como instalar</1> <2>Em que fica atrás</2>",
+ "zh": "<0>下载 Windows 11 测试版</0> <1>如何安装</1> <2>不足之处</2>"
+},
+{
+ "en": "PCBricker runs on a Windows 11 PC, not on a phone or tablet. Send yourself the link and open it there, or <0>download the file anyway</0>.",
+ "de": "PCBricker läuft auf einem PC mit Windows 11, nicht auf Handy oder Tablet. Schick dir den Link und öffne ihn dort, oder <0>lade die Datei trotzdem</0>.",
+ "es": "PCBricker funciona en un PC con Windows 11, no en un móvil ni en una tableta. Envíate el enlace y ábrelo allí, o <0>descarga el archivo de todos modos</0>.",
+ "fr": "PCBricker fonctionne sur un PC sous Windows 11, pas sur un téléphone ni une tablette. Envoyez-vous le lien et ouvrez-le là-bas, ou <0>téléchargez quand même le fichier</0>.",
+ "it": "PCBricker funziona su un PC con Windows 11, non su telefoni o tablet. Inviati il link e aprilo lì, oppure <0>scarica comunque il file</0>.",
+ "pl": "PCBricker działa na komputerze z Windows 11, nie na telefonie ani tablecie. Wyślij sobie link i otwórz go tam albo <0>mimo to pobierz plik</0>.",
+ "pt-br": "O PCBricker funciona em um PC com Windows 11, não em celular ou tablet. Envie o link para você e abra lá, ou <0>baixe o arquivo mesmo assim</0>.",
+ "zh": "PCBricker 在 Windows 11 电脑上运行，不支持手机或平板。把链接发给自己，在电脑上打开，或者<0>仍然下载文件</0>。"
+},
+{
+ "en": "Free · Version {win} beta · 54 MB · Windows 11, 64-bit · Chrome, Edge and Opera<0>Read <1>How to install</1> first: Windows will warn you, because it isn't signed yet.",
+ "de": "Kostenlos · Version {win} Beta · App nur auf Englisch · 54 MB · Windows 11, 64 Bit · Chrome, Edge und Opera<0>Lies zuerst <1>So wird’s installiert</1>: Windows wird dich warnen, weil die App noch nicht signiert ist.",
+ "es": "Gratis · Versión {win} beta · App solo en inglés · 54 MB · Windows 11, 64 bits · Chrome, Edge y Opera<0>Lee antes <1>Cómo instalarlo</1>: Windows te avisará, porque todavía no está firmado.",
+ "fr": "Gratuit · Version {win} bêta · App en anglais seulement · 54 MB · Windows 11, 64 bits · Chrome, Edge et Opera<0>Lisez d’abord <1>Comment l’installer</1> : Windows vous avertira, car l’app n’est pas encore signée.",
+ "it": "Gratis · Versione {win} beta · App solo in inglese · 54 MB · Windows 11, 64 bit · Chrome, Edge e Opera<0>Leggi prima <1>Come si installa</1>: Windows ti avviserà, perché non è ancora firmato.",
+ "pl": "Za darmo · Wersja {win} beta · Aplikacja tylko po angielsku · 54 MB · Windows 11, 64-bitowy · Chrome, Edge i Opera<0>Najpierw przeczytaj <1>Jak zainstalować</1>: Windows wyświetli ostrzeżenie, bo aplikacja nie jest jeszcze podpisana.",
+ "pt-br": "Grátis · Versão {win} beta · App só em inglês · 54 MB · Windows 11, 64 bits · Chrome, Edge e Opera<0>Leia antes <1>Como instalar</1>: o Windows vai avisar você, porque o app ainda não é assinado.",
+ "zh": "免费 · 版本 {win} beta · 应用仅有英文 · 54 MB · Windows 11，64 位 · Chrome、Edge 和 Opera<0>请先阅读<1>如何安装</1>：Windows 会发出警告，因为它尚未签名。"
+},
+{
+ "en": "<0>This is a beta.</0> PCBricker is new and hasn't had anything like the testing MacBricker has. Expect rough edges, and possibly a bug that stops it blocking or blocks when it shouldn't. Install it only if you're happy to test it, start in testing mode, and keep an administrator account you can sign in to.",
+ "de": "<0>Das ist eine Beta.</0> PCBricker ist neu und längst nicht so gut getestet wie MacBricker. Rechne mit Ecken und Kanten und vielleicht mit einem Fehler, durch den es nicht sperrt oder zur falschen Zeit sperrt. Installiere es nur, wenn du gern testest, fang im Testmodus an und behalte einen Administratoraccount, bei dem du dich anmelden kannst.",
+ "es": "<0>Esto es una beta.</0> PCBricker es nuevo y no se ha probado ni de lejos tanto como MacBricker. Cuenta con detalles sin pulir y quizá con algún error que haga que no bloquee, o que bloquee cuando no debe. Instálalo solo si te apetece probarlo, empieza en modo de prueba y conserva una cuenta de administrador en la que puedas iniciar sesión.",
+ "fr": "<0>Ceci est une bêta.</0> PCBricker est récent et a été bien moins testé que MacBricker. Attendez-vous à des imperfections, et peut-être à un bug qui l’empêche de bloquer ou le fait bloquer au mauvais moment. Ne l’installez que si l’idée de tester vous plaît, commencez en mode test et gardez un compte administrateur auquel vous pouvez vous connecter.",
+ "it": "<0>Questa è una beta.</0> PCBricker è nuovo e non è stato provato neanche lontanamente quanto MacBricker. Aspettati qualche imperfezione, e forse un bug che non lo fa bloccare o lo fa bloccare quando non dovrebbe. Installalo solo se ti va di provarlo, inizia in modalità di prova e tieni un account amministratore a cui puoi accedere.",
+ "pl": "<0>To jest wersja beta.</0> PCBricker jest nowy i nie był testowany nawet w przybliżeniu tak jak MacBricker. Spodziewaj się niedoróbek, a może i błędu, przez który nie zablokuje albo zablokuje wtedy, gdy nie powinien. Instaluj tylko, jeśli chcesz go testować, zacznij w trybie testowym i zachowaj konto administratora, na które możesz się zalogować.",
+ "pt-br": "<0>Isto é uma beta.</0> O PCBricker é novo e não foi testado nem de longe tanto quanto o MacBricker. Espere algumas arestas e, talvez, um bug que o impeça de bloquear ou que bloqueie quando não deve. Instale só se topar testar, comece no modo de teste e mantenha uma conta de administrador em que você consiga entrar.",
+ "zh": "<0>这是测试版。</0>PCBricker 还很新，经过的测试远不如 MacBricker 多。它可能不够完善，也可能有错误，导致该锁定时不锁定，或不该锁定时锁定。请只在愿意参与测试时安装，先使用测试模式，并保留一个你能登录的管理员账户。"
+},
+{
+ "en": "<0>It isn't code signed yet,</0> so Windows will warn you before it runs. The steps below say exactly what you'll see. Only download it from this site.",
+ "de": "<0>Der Code ist noch nicht signiert,</0> deshalb warnt dich Windows vor dem Start. Die Schritte unten sagen genau, was du sehen wirst. Lade es nur von dieser Website.",
+ "es": "<0>Todavía no tiene firma de código,</0> así que Windows te avisará antes de ejecutarlo. Los pasos de abajo dicen exactamente lo que verás. Descárgalo solo desde esta web.",
+ "fr": "<0>Le code n’est pas encore signé,</0> donc Windows vous avertira avant le lancement. Les étapes ci-dessous décrivent exactement ce que vous verrez. Ne le téléchargez que depuis ce site.",
+ "it": "<0>Non è ancora firmato digitalmente,</0> quindi Windows ti avviserà prima di eseguirlo. I passaggi qui sotto spiegano esattamente cosa vedrai. Scaricalo solo da questo sito.",
+ "pl": "<0>Nie ma jeszcze podpisu cyfrowego,</0> więc Windows ostrzeże Cię przed uruchomieniem. Kroki poniżej dokładnie opisują, co zobaczysz. Pobieraj go tylko z tej strony.",
+ "pt-br": "<0>Ele ainda não tem assinatura de código,</0> então o Windows vai avisar você antes de executá-lo. Os passos abaixo mostram exatamente o que você vai ver. Baixe somente deste site.",
+ "zh": "<0>它还没有代码签名，</0>所以运行前 Windows 会警告你。下面的步骤会准确说明你将看到什么。请只从本网站下载。"
+},
+{
+ "en": "Something broken? In Setup, go to Settings > <0>Save logs for testing</0> and email the file to <1>macbrickerofficial@gmail.com</1>.",
+ "de": "Etwas funktioniert nicht? Geh in Setup zu Settings > <0>Save logs for testing</0> und schick die Datei an <1>macbrickerofficial@gmail.com</1>.",
+ "es": "¿Algo no funciona? En Setup, ve a Settings > <0>Save logs for testing</0> y envía el archivo a <1>macbrickerofficial@gmail.com</1>.",
+ "fr": "Quelque chose ne marche pas ? Dans Setup, allez dans Settings > <0>Save logs for testing</0> et envoyez le fichier à <1>macbrickerofficial@gmail.com</1>.",
+ "it": "Qualcosa non funziona? In Setup, vai in Settings > <0>Save logs for testing</0> e invia il file per email a <1>macbrickerofficial@gmail.com</1>.",
+ "pl": "Coś nie działa? W Setup przejdź do Settings > <0>Save logs for testing</0> i wyślij plik e-mailem na adres <1>macbrickerofficial@gmail.com</1>.",
+ "pt-br": "Algo quebrou? No Setup, vá em Settings > <0>Save logs for testing</0> e envie o arquivo por e-mail para <1>macbrickerofficial@gmail.com</1>.",
+ "zh": "出问题了？在 Setup 中前往 Settings > <0>Save logs for testing</0>，并把文件通过电子邮件发送到 <1>macbrickerofficial@gmail.com</1>。"
+},
+{
+ "en": "What's the same",
+ "de": "Was gleich ist",
+ "es": "Lo que es igual",
+ "fr": "Ce qui est pareil",
+ "it": "Cosa è uguale",
+ "pl": "Co jest takie samo",
+ "pt-br": "O que é igual",
+ "zh": "相同之处"
+},
+{
+ "en": "Everything that makes MacBricker work.",
+ "de": "Alles, was MacBricker ausmacht.",
+ "es": "Todo lo que hace que MacBricker funcione.",
+ "fr": "Tout ce qui fait marcher MacBricker.",
+ "it": "Tutto ciò che fa funzionare MacBricker.",
+ "pl": "Wszystko, dzięki czemu działa MacBricker.",
+ "pt-br": "Tudo o que faz o MacBricker funcionar.",
+ "zh": "MacBricker 的核心功能，这里都有。"
+},
+{
+ "en": "Sleep block",
+ "de": "Schlafsperre",
+ "es": "Bloqueo de sueño",
+ "fr": "Blocage sommeil",
+ "it": "Blocco sonno",
+ "pl": "Blokada snu",
+ "pt-br": "Bloqueio de sono",
+ "zh": "睡眠锁定"
+},
+{
+ "en": "Covers every display at the hours you choose. It runs as part of Windows, so ending it in Task Manager doesn't work, and trying too often signs you out.",
+ "de": "Verdeckt zu deinen Zeiten alle Bildschirme. Sie läuft als Teil von Windows, deshalb hilft es nicht, sie im Task-Manager zu beenden, und wer es zu oft versucht, wird abgemeldet.",
+ "es": "Cubre todas las pantallas a las horas que elijas. Funciona como parte de Windows, así que terminarlo en el Administrador de tareas no sirve, y si lo intentas demasiadas veces se cierra tu sesión.",
+ "fr": "Couvre tous les écrans aux heures que vous choisissez. Il fonctionne comme un élément de Windows : l’arrêter dans le Gestionnaire des tâches ne sert à rien, et trop d’essais ferment votre session.",
+ "it": "Copre tutti gli schermi negli orari che scegli. Funziona come parte di Windows, quindi terminarlo in Gestione attività non serve, e se ci provi troppe volte vieni disconnesso.",
+ "pl": "Zasłania wszystkie ekrany w wybranych godzinach. Działa jako część Windows, więc zakończenie jej w Menedżerze zadań nic nie daje, a zbyt częste próby kończą się wylogowaniem.",
+ "pt-br": "Cobre todas as telas nos horários que você escolher. Funciona como parte do Windows, então encerrá-lo no Gerenciador de Tarefas não adianta, e tentar vezes demais desconecta você.",
+ "zh": "在你选定的时段遮住每一块屏幕。它作为 Windows 的一部分运行，所以在任务管理器中结束它没有用，尝试次数过多还会让你被注销。"
+},
+{
+ "en": "Smart block",
+ "de": "Smarte Sperre",
+ "es": "Bloqueo inteligente",
+ "fr": "Blocage intelligent",
+ "it": "Blocco intelligente",
+ "pl": "Inteligentna blokada",
+ "pt-br": "Bloqueio inteligente",
+ "zh": "智能锁定"
+},
+{
+ "en": "AI checks what's in front about once a minute against your goals. Drift off task and you get a 5 minute warning, then a 10 minute lock. Works with a Claude or a ChatGPT API key. For people aged 18 or over.",
+ "de": "Etwa einmal pro Minute prüft KI, ob das, was vorn ist, zu deinen Zielen passt. Schweifst du ab, kommt eine Warnung von 5 Minuten, dann eine Sperre von 10 Minuten. Funktioniert mit einem API-Schlüssel von Claude oder ChatGPT. Für Personen ab 18 Jahren.",
+ "es": "La IA compara lo que tienes delante con tus objetivos más o menos una vez por minuto. Si te distraes, recibes un aviso de 5 minutos y después un bloqueo de 10 minutos. Funciona con una clave de API de Claude o de ChatGPT. Para mayores de 18 años.",
+ "fr": "L’IA compare ce qui est au premier plan à vos objectifs, environ une fois par minute. Si vous vous dispersez, vous recevez un avertissement de 5 minutes, puis un blocage de 10 minutes. Fonctionne avec une clé d’API Claude ou ChatGPT. Réservé aux personnes de 18 ans ou plus.",
+ "it": "L'IA confronta ciò che hai in primo piano con i tuoi obiettivi circa una volta al minuto. Se ti distrai ricevi un avviso di 5 minuti, poi un blocco di 10 minuti. Funziona con una chiave API di Claude o di ChatGPT. Per chi ha almeno 18 anni.",
+ "pl": "AI mniej więcej raz na minutę porównuje to, co masz na pierwszym planie, z Twoimi celami. Jeśli się rozproszysz, dostaniesz 5 minut ostrzeżenia, a potem 10 minut blokady. Działa z kluczem API Claude'a lub ChatGPT. Dla osób, które mają co najmniej 18 lat.",
+ "pt-br": "A IA compara o que está na frente com seus objetivos cerca de uma vez por minuto. Se você se distrair, recebe um aviso de 5 minutos e depois um bloqueio de 10 minutos. Funciona com uma chave de API do Claude ou do ChatGPT. Para maiores de 18 anos.",
+ "zh": "AI 大约每分钟对照你的目标检查一次当前窗口。一旦走神，你会收到 5 分钟的警告，然后锁定 10 分钟。支持 Claude 或 ChatGPT 的 API 密钥。仅限年满 18 岁的用户。"
+},
+{
+ "en": "Time off",
+ "de": "Auszeit",
+ "es": "Descanso",
+ "fr": "Pause",
+ "it": "Pausa",
+ "pl": "Przerwa",
+ "pt-br": "Folga",
+ "zh": "休息"
+},
+{
+ "en": "Ask the AI for free time or to lift one sleep block. It decides if the reason is fair, within hard limits set in code.",
+ "de": "Bitte die KI um freie Zeit oder darum, eine Schlafsperre aufzuheben. Sie entscheidet, ob der Grund fair ist, innerhalb fester Grenzen im Code.",
+ "es": "Pídele a la IA tiempo libre o que levante un bloqueo de sueño. Decide si el motivo es razonable, dentro de unos límites fijos en el código.",
+ "fr": "Demandez à l’IA du temps libre ou la levée d’un blocage sommeil. Elle décide si la raison est valable, dans des limites strictes fixées dans le code.",
+ "it": "Chiedi all'IA del tempo libero o di togliere un blocco sonno. Decide se il motivo è valido, entro limiti rigidi fissati nel codice.",
+ "pl": "Poproś AI o czas wolny albo o zdjęcie jednej blokady snu. Zdecyduje, czy powód jest uczciwy, w sztywnych granicach zapisanych w kodzie.",
+ "pt-br": "Peça à IA tempo livre ou para suspender um bloqueio de sono. Ela decide se o motivo é justo, dentro de limites rígidos definidos no código.",
+ "zh": "向 AI 申请自由时间，或申请解除一次睡眠锁定。它会在代码写死的限制内判断理由是否合理。"
+},
+{
+ "en": "Same schedule, same change window, same warning panels and the same Setup app, in Paper (light) and Ember (dark). Any API key: a Claude key from <0>platform.claude.com</0> or a ChatGPT key from <1>platform.openai.com</1>. A ChatGPT Plus or Claude subscription doesn't cover the API; it's pay-as-you-go, roughly $1 to $3 a month.",
+ "de": "Derselbe Zeitplan, dasselbe Änderungsfenster, dieselben Warnfenster und dieselbe Setup-App, in Paper (hell) und Ember (dunkel). Mit jedem API-Schlüssel: einem Claude-Schlüssel von <0>platform.claude.com</0> oder einem ChatGPT-Schlüssel von <1>platform.openai.com</1>. Ein Abo von ChatGPT Plus oder Claude deckt die API nicht ab. Sie wird nach Verbrauch bezahlt, ungefähr $1 bis $3 im Monat.",
+ "es": "El mismo horario, la misma ventana de cambios, los mismos avisos y la misma app Setup, en Paper (claro) y Ember (oscuro). Con cualquier clave de API: una de Claude en <0>platform.claude.com</0> o una de ChatGPT en <1>platform.openai.com</1>. Una suscripción a ChatGPT Plus o a Claude no cubre la API; se paga por uso, más o menos entre $1 y $3 al mes.",
+ "fr": "Même planning, même fenêtre de modification, mêmes avertissements et même app Setup, en Paper (clair) et Ember (sombre). Avec n’importe quelle clé d’API : une clé Claude de <0>platform.claude.com</0> ou une clé ChatGPT de <1>platform.openai.com</1>. Un abonnement ChatGPT Plus ou Claude ne couvre pas l’API ; elle se paie à l’usage, environ $1 à $3 par mois.",
+ "it": "Stesso programma, stessa finestra di modifica, stessi avvisi e stessa app Setup, in Paper (chiaro) ed Ember (scuro). Va bene qualsiasi chiave API: una chiave Claude da <0>platform.claude.com</0> o una chiave ChatGPT da <1>platform.openai.com</1>. Un abbonamento a ChatGPT Plus o a Claude non copre l'API: si paga a consumo, all'incirca da $1 a $3 al mese.",
+ "pl": "Ten sam harmonogram, to samo okno zmian, te same ostrzeżenia i ta sama aplikacja Setup, w wersjach Paper (jasna) i Ember (ciemna). Dowolny klucz API: klucz Claude'a z <0>platform.claude.com</0> lub klucz ChatGPT z <1>platform.openai.com</1>. Subskrypcja ChatGPT Plus ani Claude'a nie obejmuje API: płaci się za zużycie, mniej więcej od $1 do $3 miesięcznie.",
+ "pt-br": "A mesma programação, a mesma janela de alterações, os mesmos avisos e o mesmo app Setup, em Paper (claro) e Ember (escuro). Qualquer chave de API: uma chave do Claude em <0>platform.claude.com</0> ou uma chave do ChatGPT em <1>platform.openai.com</1>. Uma assinatura do ChatGPT Plus ou do Claude não cobre a API: ela é paga conforme o uso, cerca de $1 a $3 por mês.",
+ "zh": "相同的日程、相同的修改时段、相同的警告面板和相同的 Setup 应用，提供 Paper（浅色）和 Ember（深色）两种外观。任何 API 密钥都可以：来自 <0>platform.claude.com</0> 的 Claude 密钥，或来自 <1>platform.openai.com</1> 的 ChatGPT 密钥。ChatGPT Plus 或 Claude 订阅不包含 API；API 按用量付费，每月大约 $1 到 $3。"
+},
+{
+ "en": "Install",
+ "de": "Installation",
+ "es": "Instalación",
+ "fr": "Installation",
+ "it": "Installazione",
+ "pl": "Instalacja",
+ "pt-br": "Instalação",
+ "zh": "安装"
+},
+{
+ "en": "Installing an unsigned beta, step by step.",
+ "de": "Eine unsignierte Beta installieren, Schritt für Schritt.",
+ "es": "Instalar una beta sin firmar, paso a paso.",
+ "fr": "Installer une bêta non signée, étape par étape.",
+ "it": "Installare una beta non firmata, passo per passo.",
+ "pl": "Instalacja niepodpisanej wersji beta, krok po kroku.",
+ "pt-br": "Como instalar uma beta sem assinatura, passo a passo.",
+ "zh": "一步步安装未签名的测试版。"
+},
+{
+ "en": "Check you're on Windows 11 and set up the accounts",
+ "de": "Prüfe, ob du Windows 11 hast, und richte die Konten ein",
+ "es": "Comprueba que tienes Windows 11 y prepara las cuentas",
+ "fr": "Vérifiez que vous avez Windows 11 et préparez les comptes",
+ "it": "Verifica di avere Windows 11 e prepara gli account",
+ "pl": "Sprawdź, czy masz Windows 11, i przygotuj konta",
+ "pt-br": "Confira se você tem o Windows 11 e prepare as contas",
+ "zh": "确认你使用的是 Windows 11，并设置好账户"
+},
+{
+ "en": "Start > Settings > System > About should say Windows 11. Setup will ask <0>who has the administrator password</0>, so decide that now:",
+ "de": "Unter Start > Einstellungen > System > Info sollte Windows 11 stehen. Setup fragt dich, <0>wer das Administratorkennwort hat</0>. Entscheide das also jetzt:",
+ "es": "En Inicio > Configuración > Sistema > Información debería poner Windows 11. Setup te preguntará <0>quién tiene la contraseña de administrador</0>, así que decídelo ahora:",
+ "fr": "Démarrer > Paramètres > Système > Informations système doit indiquer Windows 11. Setup vous demandera <0>qui détient le mot de passe administrateur</0>, alors décidez-le maintenant :",
+ "it": "Start > Impostazioni > Sistema > Informazioni sul sistema dovrebbe indicare Windows 11. Setup ti chiederà <0>chi ha la password di amministratore</0>, quindi decidilo adesso:",
+ "pl": "Start > Ustawienia > System > Informacje powinno pokazywać Windows 11. Setup zapyta, <0>kto ma hasło administratora</0>, więc zdecyduj o tym teraz:",
+ "pt-br": "Iniciar > Configurações > Sistema > Sobre deve mostrar Windows 11. O Setup vai perguntar <0>quem tem a senha de administrador</0>, então decida isso agora:",
+ "zh": "“开始 > 设置 > 系统 > 系统信息”中应显示 Windows 11。Setup 会询问<0>谁拥有管理员密码</0>，所以请现在就决定："
+},
+{
+ "en": "<0>Someone else</0> (harder to get round): your everyday account is a <1>Standard user</1>, and someone you trust keeps the password of a separate administrator account. Make one in <2>Settings > Accounts > Other users > Add account</2>, then change your own account's type to Standard user there.",
+ "de": "<0>Jemand anderes</0> (schwerer zu umgehen): Dein Alltagskonto ist ein <1>Standardbenutzer</1>, und eine Person deines Vertrauens hat das Kennwort eines eigenen Administratorkontos. Leg eins an unter <2>Einstellungen > Konten > Andere Benutzer > Konto hinzufügen</2> und ändere dort dann den Typ deines eigenen Kontos in Standardbenutzer.",
+ "es": "<0>Otra persona</0> (más difícil de saltarse): tu cuenta de diario es un <1>Usuario estándar</1>, y alguien de confianza guarda la contraseña de una cuenta de administrador aparte. Créala en <2>Configuración > Cuentas > Otros usuarios > Agregar cuenta</2> y después cambia allí el tipo de tu propia cuenta a Usuario estándar.",
+ "fr": "<0>Quelqu’un d’autre</0> (plus difficile à contourner) : votre compte de tous les jours est un <1>Utilisateur standard</1>, et une personne de confiance garde le mot de passe d’un compte administrateur séparé. Créez-le dans <2>Paramètres > Comptes > Autres utilisateurs > Ajouter un compte</2>, puis passez-y votre propre compte en Utilisateur standard.",
+ "it": "<0>Qualcun altro</0> (più difficile da aggirare): il tuo account di tutti i giorni è un <1>Utente standard</1>, e una persona di fiducia tiene la password di un account amministratore separato. Creane uno in <2>Impostazioni > Account > Altri utenti > Aggiungi account</2>, poi lì cambia il tipo del tuo account in Utente standard.",
+ "pl": "<0>Ktoś inny</0> (trudniej obejść): Twoje codzienne konto to <1>Użytkownik standardowy</1>, a zaufana osoba trzyma hasło do osobnego konta administratora. Utwórz je w <2>Ustawienia > Konta > Inni użytkownicy > Dodaj konto</2>, a potem zmień tam typ własnego konta na Użytkownik standardowy.",
+ "pt-br": "<0>Outra pessoa</0> (mais difícil de burlar): sua conta do dia a dia é um <1>Usuário padrão</1>, e alguém de confiança guarda a senha de uma conta de administrador separada. Crie uma em <2>Configurações > Contas > Outros usuários > Adicionar conta</2> e depois mude ali o tipo da sua própria conta para Usuário padrão.",
+ "zh": "<0>别人</0>（更难绕过）：你的日常账户是<1>标准用户</1>，由你信任的人保管另一个管理员账户的密码。在<2>设置 > 账户 > 其他用户 > 添加账户</2>中创建一个，然后在那里把你自己的账户类型改为标准用户。"
+},
+{
+ "en": "<0>Me:</0> nothing to change. You could force PCBricker closed, but every time you do it's recorded and shown on the block screen.",
+ "de": "<0>Ich:</0> Du musst nichts ändern. Du könntest PCBricker gewaltsam schließen, aber jedes Mal wird das aufgezeichnet und auf dem Sperrbildschirm angezeigt.",
+ "es": "<0>Yo:</0> no hay que cambiar nada. Podrías cerrar PCBricker a la fuerza, pero cada vez que lo hagas queda registrado y se muestra en la pantalla de bloqueo.",
+ "fr": "<0>Moi :</0> rien à changer. Vous pourriez fermer PCBricker de force, mais chaque fois, c’est enregistré et affiché sur l’écran de blocage.",
+ "it": "<0>Io:</0> non devi cambiare niente. Potresti forzare la chiusura di PCBricker, ma ogni volta viene registrato e mostrato nella schermata di blocco.",
+ "pl": "<0>Ja:</0> nic nie trzeba zmieniać. Możesz wymusić zamknięcie PCBrickera, ale za każdym razem zostanie to zapisane i pokazane na ekranie blokady.",
+ "pt-br": "<0>Eu:</0> não precisa mudar nada. Você poderia forçar o fechamento do PCBricker, mas cada vez que fizer isso fica registrado e aparece na tela de bloqueio.",
+ "zh": "<0>我自己：</0>无需更改。你可以强行关闭 PCBricker，但每次都会被记录下来，并显示在锁定画面上。"
+},
+{
+ "en": "Turn off Smart App Control",
+ "de": "Smart App Control ausschalten",
+ "es": "Desactiva Smart App Control",
+ "fr": "Désactivez Smart App Control",
+ "it": "Disattiva Smart App Control",
+ "pl": "Wyłącz Smart App Control",
+ "pt-br": "Desative o Smart App Control",
+ "zh": "关闭 Smart App Control（智能应用控制）"
+},
+{
+ "en": "Smart App Control blocks every app that isn't signed, with no way past it, so it has to be off. Open <0>Start > Windows Security > App & browser control > Smart App Control settings</0> and choose <1>Off</1>. If it already says Off, skip this.",
+ "de": "Smart App Control (Intelligente App-Steuerung) blockiert jede unsignierte App, ohne Ausnahme, also muss es aus sein. Öffne <0>Start > Windows-Sicherheit > App- & Browsersteuerung > Einstellungen für Smart App Control</0> und wähle <1>Aus</1>. Steht dort schon Aus, überspring das.",
+ "es": "Smart App Control (Control inteligente de aplicaciones) bloquea todas las apps sin firmar, sin excepciones, así que tiene que estar desactivado. Abre <0>Inicio > Seguridad de Windows > Control de aplicaciones y navegador > Configuración de Smart App Control</0> y elige <1>Desactivado</1>. Si ya está desactivado, sáltate este paso.",
+ "fr": "Smart App Control (Contrôle intelligent des applications) bloque toutes les apps non signées, sans exception : il doit donc être désactivé. Ouvrez <0>Démarrer > Sécurité Windows > Contrôle des applications et du navigateur > Paramètres de Smart App Control</0> et choisissez <1>Désactivé</1>. Si c’est déjà le cas, passez cette étape.",
+ "it": "Smart App Control blocca tutte le app non firmate, senza eccezioni, quindi deve essere disattivato. Apri <0>Start > Sicurezza di Windows > Controllo delle app e del browser > Impostazioni di Smart App Control</0> e scegli <1>Disattivato</1>. Se è già disattivato, salta questo passo.",
+ "pl": "Smart App Control blokuje każdą niepodpisaną aplikację, bez wyjątków, więc musi być wyłączone. Otwórz <0>Start > Zabezpieczenia Windows > Kontrola aplikacji i przeglądarki > Ustawienia Smart App Control</0> i wybierz <1>Wyłączone</1>. Jeśli już jest wyłączone, pomiń ten krok.",
+ "pt-br": "O Smart App Control bloqueia todos os apps sem assinatura, sem exceção, então precisa estar desativado. Abra <0>Iniciar > Segurança do Windows > Controle de aplicativos e do navegador > Configurações do Smart App Control</0> e escolha <1>Desativado</1>. Se já estiver desativado, pule este passo.",
+ "zh": "智能应用控制会阻止所有未签名的应用，而且无法绕过，所以必须关闭。打开<0>开始 > Windows 安全中心 > 应用和浏览器控制 > 智能应用控制设置</0>，然后选择<1>关闭</1>。如果已经关闭，请跳过此步。"
+},
+{
+ "en": "Turning it off makes Windows less strict about unknown apps in general. On older Windows 11 versions it couldn't be turned back on without resetting Windows; recent updates let you turn it back on, but PCBricker won't run while it's on. This step goes away once PCBricker is signed.",
+ "de": "Ohne diese Funktion ist Windows bei unbekannten Apps allgemein weniger streng. In älteren Versionen von Windows 11 ließ sie sich nur nach einem Zurücksetzen von Windows wieder einschalten. Nach neueren Updates geht das, aber PCBricker läuft nicht, solange sie an ist. Dieser Schritt entfällt, sobald PCBricker signiert ist.",
+ "es": "Al desactivarlo, Windows es menos estricto con las apps desconocidas en general. En versiones antiguas de Windows 11 no se podía volver a activar sin restablecer Windows; las actualizaciones recientes sí lo permiten, pero PCBricker no funciona mientras está activado. Este paso desaparecerá cuando PCBricker esté firmado.",
+ "fr": "Une fois désactivé, Windows est moins strict avec les apps inconnues en général. Sur d’anciennes versions de Windows 11, on ne pouvait pas le réactiver sans réinitialiser Windows ; les mises à jour récentes le permettent, mais PCBricker ne fonctionne pas tant qu’il est activé. Cette étape disparaîtra quand PCBricker sera signé.",
+ "it": "Disattivandolo, Windows diventa in generale meno severo con le app sconosciute. Nelle versioni meno recenti di Windows 11 non si poteva riattivare senza reimpostare Windows; con gli aggiornamenti recenti si può, ma PCBricker non funziona mentre è attivo. Questo passo sparirà quando PCBricker sarà firmato.",
+ "pl": "Po wyłączeniu Windows jest ogólnie mniej rygorystyczny wobec nieznanych aplikacji. W starszych wersjach Windows 11 nie dało się włączyć tego z powrotem bez resetowania Windows; po ostatnich aktualizacjach się da, ale PCBricker nie działa, gdy ta funkcja jest włączona. Ten krok zniknie, gdy PCBricker będzie podpisany.",
+ "pt-br": "Desativá-lo deixa o Windows menos rígido com apps desconhecidos em geral. Em versões mais antigas do Windows 11, não dava para reativá-lo sem redefinir o Windows; com atualizações recentes dá, mas o PCBricker não funciona enquanto ele está ativado. Este passo deixa de existir quando o PCBricker for assinado.",
+ "zh": "关闭后，Windows 对未知应用的限制总体上会放宽。在较早的 Windows 11 版本中，不重置 Windows 就无法重新开启；最近的更新允许重新开启，但开启时 PCBricker 无法运行。等 PCBricker 完成签名后，就不再需要这一步。"
+},
+{
+ "en": "Download the installer",
+ "de": "Das Installationsprogramm laden",
+ "es": "Descarga el instalador",
+ "fr": "Téléchargez le programme d’installation",
+ "it": "Scarica il programma di installazione",
+ "pl": "Pobierz instalator",
+ "pt-br": "Baixe o instalador",
+ "zh": "下载安装程序"
+},
+{
+ "en": "Your browser may say the file \"isn't commonly downloaded\". In Edge: hover the download, click <0>…</0> > <1>Keep</1> > <2>Show more</2> > <3>Keep anyway</3>. In Chrome: click <4>Keep</4>.",
+ "de": "Dein Browser sagt vielleicht, dass die Datei nicht häufig heruntergeladen wird. In Edge: Fahr mit der Maus über den Download und klick auf <0>…</0> > <1>Beibehalten</1> > <2>Mehr anzeigen</2> > <3>Trotzdem beibehalten</3>. In Chrome: Klick auf <4>Behalten</4>.",
+ "es": "Puede que el navegador diga que el archivo no se descarga habitualmente. En Edge: pasa el cursor por la descarga y haz clic en <0>…</0> > <1>Conservar</1> > <2>Mostrar más</2> > <3>Conservar de todos modos</3>. En Chrome: haz clic en <4>Conservar</4>.",
+ "fr": "Votre navigateur dira peut-être que le fichier n’est pas souvent téléchargé. Dans Edge : survolez le téléchargement, cliquez sur <0>…</0> > <1>Conserver</1> > <2>Afficher plus</2> > <3>Conserver quand même</3>. Dans Chrome : cliquez sur <4>Conserver</4>.",
+ "it": "Il browser potrebbe dire che il file non viene scaricato di frequente. In Edge: passa il puntatore sul download, fai clic su <0>…</0> > <1>Mantieni</1> > <2>Mostra altro</2> > <3>Mantieni comunque</3>. In Chrome: fai clic su <4>Conserva</4>.",
+ "pl": "Przeglądarka może powiedzieć, że plik nie jest często pobierany. W Edge: najedź na pobrany plik i kliknij <0>…</0> > <1>Zachowaj</1> > <2>Pokaż więcej</2> > <3>Zachowaj mimo to</3>. W Chrome: kliknij <4>Zachowaj</4>.",
+ "pt-br": "O navegador pode dizer que o arquivo não costuma ser baixado. No Edge: passe o mouse sobre o download e clique em <0>…</0> > <1>Manter</1> > <2>Mostrar mais</2> > <3>Manter mesmo assim</3>. No Chrome: clique em <4>Manter</4>.",
+ "zh": "浏览器可能会提示该文件不常被下载。在 Edge 中：把鼠标悬停在下载项上，点击<0>…</0> > <1>保留</1> > <2>显示更多</2> > <3>仍然保留</3>。在 Chrome 中：点击<4>保留</4>。"
+},
+{
+ "en": "Optional check: in PowerShell, <0>Get-FileHash .\\PCBricker-{win}-beta.msi</0> should match the SHA-256 shown <1>below the download button</1>.",
+ "de": "Wenn du nachprüfen willst: In PowerShell sollte <0>Get-FileHash .\\PCBricker-{win}-beta.msi</0> den SHA-256-Wert ergeben, der <1>unter dem Download-Button</1> steht.",
+ "es": "Comprobación opcional: en PowerShell, <0>Get-FileHash .\\PCBricker-{win}-beta.msi</0> debería coincidir con el SHA-256 que aparece <1>bajo el botón de descarga</1>.",
+ "fr": "Vérification facultative : dans PowerShell, <0>Get-FileHash .\\PCBricker-{win}-beta.msi</0> doit donner le SHA-256 indiqué <1>sous le bouton de téléchargement</1>.",
+ "it": "Controllo facoltativo: in PowerShell, <0>Get-FileHash .\\PCBricker-{win}-beta.msi</0> deve corrispondere allo SHA-256 indicato <1>sotto il pulsante di download</1>.",
+ "pl": "Opcjonalne sprawdzenie: w PowerShell wynik <0>Get-FileHash .\\PCBricker-{win}-beta.msi</0> powinien być zgodny z SHA-256 podanym <1>pod przyciskiem pobierania</1>.",
+ "pt-br": "Verificação opcional: no PowerShell, <0>Get-FileHash .\\PCBricker-{win}-beta.msi</0> deve coincidir com o SHA-256 mostrado <1>abaixo do botão de download</1>.",
+ "zh": "可选检查：在 PowerShell 中，<0>Get-FileHash .\\PCBricker-{win}-beta.msi</0> 的结果应与<1>下载按钮下方</1>显示的 SHA-256 一致。"
+},
+{
+ "en": "Run it and get past SmartScreen",
+ "de": "Starten und an SmartScreen vorbeikommen",
+ "es": "Ejecútalo y supera SmartScreen",
+ "fr": "Lancez-le et passez SmartScreen",
+ "it": "Eseguilo e supera SmartScreen",
+ "pl": "Uruchom go i przejdź przez SmartScreen",
+ "pt-br": "Execute e passe pelo SmartScreen",
+ "zh": "运行并通过 SmartScreen"
+},
+{
+ "en": "Double-click the installer. A blue box says \"Windows protected your PC\". Click <0>More info</0>, check the app name is <1>PCBricker-{win}-beta.msi</1>, then click <2>Run anyway</2>.",
+ "de": "Doppelklick auf das Installationsprogramm. Ein blaues Fenster sagt „Der Computer wurde durch Windows geschützt“. Klick auf <0>Weitere Informationen</0>, prüfe, ob der App-Name <1>PCBricker-{win}-beta.msi</1> lautet, und klick dann auf <2>Trotzdem ausführen</2>.",
+ "es": "Haz doble clic en el instalador. Un cuadro azul dice «Windows protegió su PC». Haz clic en <0>Más información</0>, comprueba que el nombre de la app es <1>PCBricker-{win}-beta.msi</1> y haz clic en <2>Ejecutar de todas formas</2>.",
+ "fr": "Double-cliquez sur le programme d’installation. Une fenêtre bleue indique « Windows a protégé votre ordinateur ». Cliquez sur <0>Informations complémentaires</0>, vérifiez que le nom de l’app est <1>PCBricker-{win}-beta.msi</1>, puis cliquez sur <2>Exécuter quand même</2>.",
+ "it": "Fai doppio clic sul programma di installazione. Un riquadro blu dice \"PC protetto da Windows\". Fai clic su <0>Ulteriori informazioni</0>, controlla che il nome dell'app sia <1>PCBricker-{win}-beta.msi</1>, poi fai clic su <2>Esegui comunque</2>.",
+ "pl": "Kliknij instalator dwukrotnie. Niebieskie okno pokaże komunikat „System Windows ochronił ten komputer”. Kliknij <0>Więcej informacji</0>, sprawdź, czy nazwa aplikacji to <1>PCBricker-{win}-beta.msi</1>, a potem kliknij <2>Uruchom mimo to</2>.",
+ "pt-br": "Clique duas vezes no instalador. Uma caixa azul diz \"O Windows protegeu o computador\". Clique em <0>Mais informações</0>, confira se o nome do app é <1>PCBricker-{win}-beta.msi</1> e clique em <2>Executar assim mesmo</2>.",
+ "zh": "双击安装程序。蓝色窗口会显示“Windows 已保护你的电脑”。点击<0>更多信息</0>，确认应用名称是 <1>PCBricker-{win}-beta.msi</1>，然后点击<2>仍要运行</2>。"
+},
+{
+ "en": "Enter the administrator password",
+ "de": "Das Administratorkennwort eingeben",
+ "es": "Introduce la contraseña de administrador",
+ "fr": "Saisissez le mot de passe administrateur",
+ "it": "Inserisci la password di amministratore",
+ "pl": "Wpisz hasło administratora",
+ "pt-br": "Digite a senha de administrador",
+ "zh": "输入管理员密码"
+},
+{
+ "en": "Windows asks for permission. On a Standard account it asks for an administrator's name and password: if someone else keeps it, that's them. PCBricker installs its service and opens Setup.",
+ "de": "Windows bittet um Erlaubnis. Bei einem Standardkonto fragt es nach Name und Kennwort eines Administrators: Wenn jemand anderes das Kennwort hat, ist jetzt diese Person dran. PCBricker installiert seinen Dienst und öffnet Setup.",
+ "es": "Windows pide permiso. En una cuenta estándar pide el nombre y la contraseña de un administrador: si los guarda otra persona, le toca a ella. PCBricker instala su servicio y abre Setup.",
+ "fr": "Windows demande l’autorisation. Sur un compte standard, il demande le nom et le mot de passe d’un administrateur : si quelqu’un d’autre les garde, c’est à cette personne de jouer. PCBricker installe son service et ouvre Setup.",
+ "it": "Windows chiede l'autorizzazione. Con un account Standard chiede nome e password di un amministratore: se li tiene qualcun altro, tocca a quella persona. PCBricker installa il suo servizio e apre Setup.",
+ "pl": "Windows poprosi o zgodę. Na koncie standardowym zapyta o nazwę i hasło administratora: jeśli trzyma je ktoś inny, to zadanie dla tej osoby. PCBricker zainstaluje swoją usługę i otworzy Setup.",
+ "pt-br": "O Windows pede permissão. Em uma conta Padrão, ele pede o nome e a senha de um administrador: se outra pessoa os guarda, é com ela. O PCBricker instala o serviço dele e abre o Setup.",
+ "zh": "Windows 会请求许可。在标准账户上，它会要求输入管理员的名称和密码：如果由别人保管，就请对方来输入。PCBricker 会安装它的服务并打开 Setup。"
+},
+{
+ "en": "Set it up and Activate",
+ "de": "Einrichten und aktivieren",
+ "es": "Configúralo y actívalo",
+ "fr": "Configurez et activez",
+ "it": "Configuralo e attivalo",
+ "pl": "Skonfiguruj i aktywuj",
+ "pt-br": "Configure e ative",
+ "zh": "设置并启用"
+},
+{
+ "en": "Follow the welcome screens, say who has the administrator password, drag your sleep block and smart hours into place, add your goals and API key if you want smart block (18 or over only), and press <0>Activate</0> (one more administrator password). Testing mode is on at first: <1>Ctrl+Alt+Win+B</1>, or the small <2>Bail</2> link at the top left of the block screen, pauses a block for 30 minutes. Turn it off in Settings once you trust it.",
+ "de": "Folge den Begrüßungsseiten, gib an, wer das Administratorkennwort hat, zieh deine Schlafsperre und die smarten Zeiten an ihren Platz, trag deine Ziele und deinen API-Schlüssel ein, wenn du die smarte Sperre willst (nur ab 18), und drück auf <0>Activate</0> (noch einmal das Administratorkennwort). Am Anfang ist der Testmodus an: <1>Ctrl+Alt+Win+B</1> (Strg+Alt+Win+B) oder der kleine Link <2>Bail</2> oben links auf dem Sperrbildschirm pausiert eine Sperre für 30 Minuten. Schalte ihn in den Einstellungen aus, sobald du der App vertraust.",
+ "es": "Sigue las pantallas de bienvenida, indica quién tiene la contraseña de administrador, arrastra tu bloqueo de sueño y tu horario inteligente a su sitio, añade tus objetivos y tu clave de API si quieres el bloqueo inteligente (solo mayores de 18) y pulsa <0>Activate</0> (otra vez la contraseña de administrador). Al principio está activado el modo de prueba: <1>Ctrl+Alt+Win+B</1>, o el pequeño enlace <2>Bail</2> de la esquina superior izquierda de la pantalla de bloqueo, pausa un bloqueo durante 30 minutos. Desactívalo en los ajustes cuando te fíes de la app.",
+ "fr": "Suivez les écrans de bienvenue, indiquez qui détient le mot de passe administrateur, placez votre blocage sommeil et vos heures intelligentes, ajoutez vos objectifs et votre clé d’API si vous voulez le blocage intelligent (18 ans et plus uniquement), puis appuyez sur <0>Activate</0> (encore une fois le mot de passe administrateur). Le mode test est actif au début : <1>Ctrl+Alt+Win+B</1>, ou le petit lien <2>Bail</2> en haut à gauche de l’écran de blocage, suspend un blocage pendant 30 minutes. Désactivez-le dans les réglages quand vous aurez confiance.",
+ "it": "Segui le schermate di benvenuto, indica chi ha la password di amministratore, trascina al loro posto il blocco sonno e le ore intelligenti, aggiungi i tuoi obiettivi e la chiave API se vuoi il blocco intelligente (solo dai 18 anni in su) e premi <0>Activate</0> (serve di nuovo la password di amministratore). All'inizio la modalità di prova è attiva: <1>Ctrl+Alt+Win+B</1>, o il piccolo link <2>Bail</2> in alto a sinistra nella schermata di blocco, sospende un blocco per 30 minuti. Disattivala nelle impostazioni quando ti fidi dell'app.",
+ "pl": "Przejdź przez ekrany powitalne, wskaż, kto ma hasło administratora, przeciągnij blokadę snu i inteligentne godziny na miejsce, dodaj swoje cele i klucz API, jeśli chcesz inteligentną blokadę (tylko od 18 lat), i kliknij <0>Activate</0> (jeszcze raz hasło administratora). Na początku włączony jest tryb testowy: <1>Ctrl+Alt+Win+B</1> albo mały link <2>Bail</2> w lewym górnym rogu ekranu blokady wstrzymuje blokadę na 30 minut. Wyłącz go w ustawieniach, gdy zaufasz aplikacji.",
+ "pt-br": "Siga as telas de boas-vindas, diga quem tem a senha de administrador, arraste seu bloqueio de sono e seu horário inteligente para o lugar, adicione seus objetivos e sua chave de API se quiser o bloqueio inteligente (somente maiores de 18) e clique em <0>Activate</0> (mais uma vez a senha de administrador). O modo de teste começa ativado: <1>Ctrl+Alt+Win+B</1>, ou o pequeno link <2>Bail</2> no canto superior esquerdo da tela de bloqueio, pausa um bloqueio por 30 minutos. Desative nas configurações quando confiar no app.",
+ "zh": "按照欢迎画面操作，说明谁拥有管理员密码，把睡眠锁定和智能时段拖到合适的位置；如果需要智能锁定（仅限年满 18 岁），请添加你的目标和 API 密钥；然后点击 <0>Activate</0>（再输入一次管理员密码）。测试模式一开始是开启的：按 <1>Ctrl+Alt+Win+B</1>，或点击锁定画面左上角的小链接 <2>Bail</2>，可以把锁定暂停 30 分钟。等你信任它之后，请在设置中关闭测试模式。"
+},
+{
+ "en": "Already have Windows Shutter? PCBricker is the same app with a new name. Run the new installer over it: your schedule, API key and settings stay.",
+ "de": "Du hast schon Windows Shutter? PCBricker ist dieselbe App mit neuem Namen. Starte einfach das neue Installationsprogramm: Zeitplan, API-Schlüssel und Einstellungen bleiben erhalten.",
+ "es": "¿Ya tienes Windows Shutter? PCBricker es la misma app con otro nombre. Ejecuta el instalador nuevo encima: tu horario, tu clave de API y tus ajustes se conservan.",
+ "fr": "Vous avez déjà Windows Shutter ? PCBricker est la même app sous un nouveau nom. Lancez le nouveau programme d’installation par-dessus : planning, clé d’API et réglages sont conservés.",
+ "it": "Hai già Windows Shutter? PCBricker è la stessa app con un nuovo nome. Esegui il nuovo programma di installazione sopra quello vecchio: programma, chiave API e impostazioni restano.",
+ "pl": "Masz już Windows Shutter? PCBricker to ta sama aplikacja pod nową nazwą. Uruchom nowy instalator bez usuwania starej wersji: harmonogram, klucz API i ustawienia zostaną.",
+ "pt-br": "Já tem o Windows Shutter? O PCBricker é o mesmo app com um novo nome. Execute o novo instalador por cima: sua programação, chave de API e configurações continuam lá.",
+ "zh": "已经装了 Windows Shutter？PCBricker 是同一款应用，只是换了名字。直接运行新的安装程序覆盖安装即可：你的日程、API 密钥和设置都会保留。"
+},
+{
+ "en": "To uninstall: Setup > Settings > <0>Uninstall</0>, inside your change window (or from the exempt account). It puts back every Windows setting it changed. Uninstalling from Windows' Installed apps list won't work while it's active: that's on purpose.",
+ "de": "Deinstallieren: Setup > Settings > <0>Uninstall</0>, in deinem Änderungsfenster (oder vom ausgenommenen Konto aus). Dabei werden alle geänderten Windows-Einstellungen zurückgesetzt. Über die Liste „Installierte Apps“ in Windows geht es nicht, solange PCBricker aktiv ist. Das ist Absicht.",
+ "es": "Para desinstalarlo: Setup > Settings > <0>Uninstall</0>, dentro de tu ventana de cambios (o desde la cuenta exenta). Restaura todos los ajustes de Windows que cambió. No se puede desinstalar desde la lista de aplicaciones instaladas de Windows mientras está activo: es a propósito.",
+ "fr": "Pour désinstaller : Setup > Settings > <0>Uninstall</0>, pendant votre fenêtre de modification (ou depuis le compte exempté). Tous les réglages Windows modifiés sont rétablis. La liste des applications installées de Windows ne permet pas de le désinstaller tant qu’il est actif : c’est voulu.",
+ "it": "Per disinstallarlo: Setup > Settings > <0>Uninstall</0>, durante la tua finestra di modifica (o dall'account esente). Ripristina tutte le impostazioni di Windows che ha cambiato. Disinstallarlo dall'elenco delle app installate di Windows non funziona mentre è attivo: è voluto.",
+ "pl": "Aby odinstalować: Setup > Settings > <0>Uninstall</0>, w Twoim oknie zmian (albo z konta zwolnionego z blokad). Przywraca to wszystkie zmienione ustawienia Windows. Odinstalowanie z listy zainstalowanych aplikacji Windows nie zadziała, gdy jest aktywny: to celowe.",
+ "pt-br": "Para desinstalar: Setup > Settings > <0>Uninstall</0>, dentro da sua janela de alterações (ou pela conta isenta). Ele desfaz todas as configurações do Windows que alterou. Desinstalar pela lista de aplicativos instalados do Windows não funciona enquanto ele está ativo: é de propósito.",
+ "zh": "卸载方法：在你的修改时段内（或使用豁免账户），前往 Setup > Settings > <0>Uninstall</0>。它会还原它更改过的每一项 Windows 设置。启用期间，从 Windows 的“已安装的应用”列表中卸载不会成功：这是有意为之。"
+},
+{
+ "en": "Honest list",
+ "de": "Ehrliche Liste",
+ "es": "La lista sincera",
+ "fr": "La liste honnête",
+ "it": "Lista sincera",
+ "pl": "Uczciwa lista",
+ "pt-br": "Lista honesta",
+ "zh": "实话实说"
+},
+{
+ "en": "Where it falls short of MacBricker.",
+ "de": "Wo es hinter MacBricker zurückbleibt.",
+ "es": "En qué se queda por detrás de MacBricker.",
+ "fr": "Ce qu’il lui manque par rapport à MacBricker.",
+ "it": "In cosa è inferiore a MacBricker.",
+ "pl": "W czym ustępuje MacBrickerowi.",
+ "pt-br": "Em que fica atrás do MacBricker.",
+ "zh": "它有哪些地方不如 MacBricker。"
+},
+{
+ "en": "What",
+ "de": "Was",
+ "es": "Qué",
+ "fr": "Quoi",
+ "it": "Cosa",
+ "pl": "Co",
+ "pt-br": "O quê",
+ "zh": "项目"
+},
+{
+ "en": "PCBricker beta",
+ "de": "PCBricker Beta",
+ "es": "PCBricker beta",
+ "fr": "PCBricker bêta",
+ "it": "PCBricker beta",
+ "pl": "PCBricker beta",
+ "pt-br": "PCBricker beta",
+ "zh": "PCBricker 测试版"
+},
+{
+ "en": "Testing",
+ "de": "Tests",
+ "es": "Pruebas",
+ "fr": "Tests",
+ "it": "Test",
+ "pl": "Testy",
+ "pt-br": "Testes",
+ "zh": "测试"
+},
+{
+ "en": "Far less tested than MacBricker. Treat every block as something that might not hold, and tell us when it doesn't.",
+ "de": "Viel weniger getestet als MacBricker. Rechne bei jeder Sperre damit, dass sie nicht hält, und sag uns, wenn es so ist.",
+ "es": "Mucho menos probado que MacBricker. Piensa que cualquier bloqueo podría fallar, y avísanos cuando pase.",
+ "fr": "Bien moins testé que MacBricker. Partez du principe qu’un blocage peut lâcher, et dites-le-nous quand ça arrive.",
+ "it": "Molto meno provato di MacBricker. Considera ogni blocco come qualcosa che potrebbe non reggere, e facci sapere quando succede.",
+ "pl": "Znacznie mniej przetestowany niż MacBricker. Zakładaj, że każda blokada może zawieść, i daj nam znać, gdy tak się stanie.",
+ "pt-br": "Muito menos testado que o MacBricker. Trate cada bloqueio como algo que pode falhar, e avise a gente quando isso acontecer.",
+ "zh": "测试远不如 MacBricker 充分。请把每次锁定都当作可能失效的，失效时请告诉我们。"
+},
+{
+ "en": "Signing",
+ "de": "Signatur",
+ "es": "Firma",
+ "fr": "Signature",
+ "it": "Firma",
+ "pl": "Podpis",
+ "pt-br": "Assinatura de código",
+ "zh": "签名"
+},
+{
+ "en": "Not code signed: Smart App Control has to be off and SmartScreen warns on install. MacBricker only needs one \"Open Anyway\".",
+ "de": "Nicht signiert: Smart App Control muss aus sein, und SmartScreen warnt bei der Installation. MacBricker braucht nur einmal „Dennoch öffnen“.",
+ "es": "Sin firma de código: hay que desactivar Smart App Control y SmartScreen avisa al instalar. MacBricker solo necesita un «Abrir igualmente».",
+ "fr": "Code non signé : Smart App Control doit être désactivé et SmartScreen avertit à l’installation. MacBricker ne demande qu’un « Ouvrir quand même ».",
+ "it": "Senza firma digitale: Smart App Control deve essere disattivato e SmartScreen avvisa durante l'installazione. A MacBricker basta un \"Apri comunque\".",
+ "pl": "Brak podpisu cyfrowego: Smart App Control musi być wyłączone, a SmartScreen ostrzega przy instalacji. MacBricker wymaga tylko jednego „Otwórz mimo to”.",
+ "pt-br": "Sem assinatura de código: o Smart App Control precisa estar desativado e o SmartScreen avisa na instalação. O MacBricker só precisa de um \"Abrir Mesmo Assim\".",
+ "zh": "没有代码签名：必须关闭智能应用控制，安装时 SmartScreen 也会警告。MacBricker 只需要点一次“仍要打开”。"
+},
+{
+ "en": "Browsers",
+ "de": "Browser",
+ "es": "Navegadores",
+ "fr": "Navigateurs",
+ "it": "Browser",
+ "pl": "Przeglądarki",
+ "pt-br": "Navegadores",
+ "zh": "浏览器"
+},
+{
+ "en": "Only Chrome, Edge and Opera can be read. During smart hours any other browser (Firefox, Brave, Vivaldi, and so on) counts as off task. Address bars are read through Windows' accessibility interface, which can miss in some browser states; then you're asked to explain.",
+ "de": "Nur Chrome, Edge und Opera können gelesen werden. In den smarten Zeiten zählt jeder andere Browser (Firefox, Brave, Vivaldi und so weiter) als Ablenkung. Adressleisten werden über die Barrierefreiheits-Schnittstelle von Windows gelesen. In manchen Browserzuständen klappt das nicht, dann wirst du um eine Erklärung gebeten.",
+ "es": "Solo se pueden leer Chrome, Edge y Opera. Durante el horario inteligente, cualquier otro navegador (Firefox, Brave, Vivaldi, etc.) cuenta como distracción. Las barras de direcciones se leen con la interfaz de accesibilidad de Windows, que puede fallar en algunos estados del navegador; entonces se te pide una explicación.",
+ "fr": "Seuls Chrome, Edge et Opera peuvent être lus. Pendant les heures intelligentes, tout autre navigateur (Firefox, Brave, Vivaldi, etc.) compte comme une distraction. Les barres d’adresse sont lues par l’interface d’accessibilité de Windows, qui échoue dans certains états du navigateur ; on vous demande alors de vous expliquer.",
+ "it": "Si possono leggere solo Chrome, Edge e Opera. Durante le ore intelligenti qualsiasi altro browser (Firefox, Brave, Vivaldi e così via) conta come distrazione. Le barre degli indirizzi vengono lette tramite l'interfaccia di accessibilità di Windows, che a volte può non riuscirci; in quel caso ti viene chiesta una spiegazione.",
+ "pl": "Odczytać można tylko Chrome, Edge i Operę. W inteligentnych godzinach każda inna przeglądarka (Firefox, Brave, Vivaldi i tak dalej) liczy się jako rozproszenie. Paski adresu są odczytywane przez interfejs ułatwień dostępu Windows, który czasem może zawieść; wtedy poprosimy Cię o wyjaśnienie.",
+ "pt-br": "Só Chrome, Edge e Opera podem ser lidos. Durante o horário inteligente, qualquer outro navegador (Firefox, Brave, Vivaldi e outros) conta como distração. As barras de endereço são lidas pela interface de acessibilidade do Windows, que pode falhar em alguns estados do navegador; nesse caso, pedimos que você explique.",
+ "zh": "只能读取 Chrome、Edge 和 Opera。在智能时段，任何其他浏览器（Firefox、Brave、Vivaldi 等）都算走神。地址栏通过 Windows 的辅助功能接口读取，在某些浏览器状态下可能读取不到；这时会请你说明情况。"
+},
+{
+ "en": "Ctrl+Alt+Del",
+ "de": "Ctrl+Alt+Del",
+ "es": "Ctrl+Alt+Del",
+ "fr": "Ctrl+Alt+Del",
+ "it": "Ctrl+Alt+Del",
+ "pl": "Ctrl+Alt+Del",
+ "pt-br": "Ctrl+Alt+Del",
+ "zh": "Ctrl+Alt+Del"
+},
+{
+ "en": "No app can block it. During a block Task Manager, Lock and Switch user are taken off its menu, but Sign out stays (the block is back when you sign in). You can choose to leave Task Manager available.",
+ "de": "Keine App kann das blockieren. Während einer Sperre verschwinden Task-Manager, Sperren und Benutzer wechseln aus dem Menü, aber Abmelden bleibt (die Sperre ist wieder da, wenn du dich anmeldest). Du kannst den Task-Manager auf Wunsch verfügbar lassen.",
+ "es": "Ninguna app puede bloquearlo. Durante un bloqueo desaparecen de su menú el Administrador de tareas, Bloquear y Cambiar de usuario, pero sigue Cerrar sesión (el bloqueo vuelve cuando inicias sesión). Si quieres, puedes dejar disponible el Administrador de tareas.",
+ "fr": "Aucune app ne peut le bloquer. Pendant un blocage, Gestionnaire des tâches, Verrouiller et Changer d’utilisateur disparaissent de son menu, mais Se déconnecter reste (le blocage revient quand vous vous reconnectez). Vous pouvez choisir de laisser le Gestionnaire des tâches disponible.",
+ "it": "Nessuna app può bloccarlo. Durante un blocco, Gestione attività, Blocca e Cambia utente vengono tolti dal suo menu, ma Disconnetti resta (il blocco ritorna quando accedi di nuovo). Puoi scegliere di lasciare disponibile Gestione attività.",
+ "pl": "Żadna aplikacja nie może tego zablokować. Podczas blokady z menu znikają Menedżer zadań, Zablokuj i Przełącz użytkownika, ale Wyloguj zostaje (blokada wraca po zalogowaniu). Możesz zdecydować, żeby Menedżer zadań był dostępny.",
+ "pt-br": "Nenhum app consegue bloqueá-lo. Durante um bloqueio, Gerenciador de Tarefas, Bloquear e Trocar usuário saem do menu, mas Sair continua (o bloqueio volta quando você entra de novo). Você pode optar por deixar o Gerenciador de Tarefas disponível.",
+ "zh": "任何应用都无法阻止它。锁定期间，任务管理器、锁定和切换用户会从菜单中移除，但注销仍然保留（重新登录后锁定会继续）。你可以选择保留任务管理器。"
+},
+{
+ "en": "Administrator accounts",
+ "de": "Administratorkonten",
+ "es": "Cuentas de administrador",
+ "fr": "Comptes administrateur",
+ "it": "Account amministratore",
+ "pl": "Konta administratora",
+ "pt-br": "Contas de administrador",
+ "zh": "管理员账户"
+},
+{
+ "en": "An administrator can undo anything, as on the Mac. On Windows it's more common for everyday accounts to be administrators, so if you keep the password yourself, getting round it is recorded rather than stopped.",
+ "de": "Ein Administrator kann alles rückgängig machen, wie auf dem Mac. Unter Windows sind Alltagskonten häufiger Administratoren. Wenn du das Kennwort selbst hast, wird das Umgehen deshalb aufgezeichnet statt verhindert.",
+ "es": "Un administrador puede deshacerlo todo, igual que en el Mac. En Windows es más habitual que las cuentas de diario sean de administrador, así que si guardas tú la contraseña, saltárselo queda registrado en vez de impedirse.",
+ "fr": "Un administrateur peut tout annuler, comme sur le Mac. Sous Windows, les comptes de tous les jours sont plus souvent administrateurs : si vous gardez vous-même le mot de passe, tout contournement est donc enregistré plutôt qu’empêché.",
+ "it": "Un amministratore può annullare qualsiasi cosa, come sul Mac. Su Windows è più comune che gli account di tutti i giorni siano amministratori, quindi se tieni tu la password, aggirarlo viene registrato anziché impedito.",
+ "pl": "Administrator może cofnąć wszystko, tak jak na Macu. W Windows codzienne konta częściej są kontami administratora, więc jeśli hasło jest u Ciebie, obejście blokady jest zapisywane, a nie uniemożliwiane.",
+ "pt-br": "Um administrador pode desfazer qualquer coisa, como no Mac. No Windows é mais comum que as contas do dia a dia sejam de administrador, então, se você mesmo guarda a senha, burlar o bloqueio fica registrado em vez de ser impedido.",
+ "zh": "和 Mac 上一样，管理员可以撤销任何设置。在 Windows 上，日常账户更常是管理员账户，所以如果你自己保管密码，绕过锁定的行为会被记录，而不是被阻止。"
+},
+{
+ "en": "The part that checks what you're on runs as you. Someone technical could fool smart block (not the sleep block, which runs as part of Windows).",
+ "de": "Der Teil, der prüft, was du gerade machst, läuft unter deinem Konto. Wer sich auskennt, könnte die smarte Sperre austricksen (nicht die Schlafsperre, die als Teil von Windows läuft).",
+ "es": "La parte que comprueba lo que estás haciendo se ejecuta con tu usuario. Alguien con conocimientos técnicos podría engañar al bloqueo inteligente (no al bloqueo de sueño, que funciona como parte de Windows).",
+ "fr": "La partie qui vérifie ce que vous faites s’exécute avec votre compte. Quelqu’un de calé pourrait tromper le blocage intelligent (pas le blocage sommeil, qui fonctionne comme un élément de Windows).",
+ "it": "La parte che controlla cosa stai facendo viene eseguita con il tuo utente. Una persona esperta potrebbe ingannare il blocco intelligente (non il blocco sonno, che funziona come parte di Windows).",
+ "pl": "Część, która sprawdza, co robisz, działa na Twoim koncie. Ktoś z wiedzą techniczną mógłby oszukać inteligentną blokadę (ale nie blokadę snu, która działa jako część Windows).",
+ "pt-br": "A parte que verifica o que você está fazendo é executada com o seu usuário. Alguém com conhecimento técnico poderia enganar o bloqueio inteligente (não o bloqueio de sono, que funciona como parte do Windows).",
+ "zh": "检查你在做什么的部分以你的用户身份运行。懂技术的人可能骗过智能锁定（但骗不过睡眠锁定，它作为 Windows 的一部分运行）。"
+},
+{
+ "en": "Windows versions",
+ "de": "Windows-Versionen",
+ "es": "Versiones de Windows",
+ "fr": "Versions de Windows",
+ "it": "Versioni di Windows",
+ "pl": "Wersje Windows",
+ "pt-br": "Versões do Windows",
+ "zh": "Windows 版本"
+},
+{
+ "en": "Windows 11 only. Not Windows 10, and not Windows in S mode.",
+ "de": "Nur Windows 11. Nicht Windows 10 und nicht Windows im S-Modus.",
+ "es": "Solo Windows 11. Ni Windows 10 ni Windows en modo S.",
+ "fr": "Windows 11 uniquement. Ni Windows 10, ni Windows en mode S.",
+ "it": "Solo Windows 11. Non Windows 10, né Windows in modalità S.",
+ "pl": "Tylko Windows 11. Nie Windows 10 ani Windows w trybie S.",
+ "pt-br": "Somente Windows 11. Nem Windows 10, nem Windows no modo S.",
+ "zh": "仅支持 Windows 11。不支持 Windows 10，也不支持 S 模式的 Windows。"
+},
+{
+ "en": "Size",
+ "de": "Größe",
+ "es": "Tamaño",
+ "fr": "Taille",
+ "it": "Dimensioni",
+ "pl": "Rozmiar",
+ "pt-br": "Tamanho",
+ "zh": "大小"
+},
+{
+ "en": "About 54 MB to download, against MacBricker's 2 MB, because it carries its own copy of .NET.",
+ "de": "Etwa 54 MB zum Laden, gegenüber 2 MB bei MacBricker, weil eine eigene Kopie von .NET dabei ist.",
+ "es": "Unos 54 MB de descarga, frente a los 2 MB de MacBricker, porque incluye su propia copia de .NET.",
+ "fr": "Environ 54 MB à télécharger, contre 2 MB pour MacBricker, car il embarque sa propre copie de .NET.",
+ "it": "Circa 54 MB da scaricare, contro i 2 MB di MacBricker, perché include la propria copia di .NET.",
+ "pl": "Około 54 MB do pobrania wobec 2 MB MacBrickera, bo zawiera własną kopię .NET.",
+ "pt-br": "Cerca de 54 MB para baixar, contra 2 MB do MacBricker, porque traz sua própria cópia do .NET.",
+ "zh": "下载大小约 54 MB，而 MacBricker 为 2 MB，因为它自带一份 .NET。"
+},
+{
+ "en": "PCBricker {win} beta.",
+ "de": "PCBricker {win} Beta.",
+ "es": "PCBricker {win} beta.",
+ "fr": "PCBricker {win} bêta.",
+ "it": "PCBricker {win} beta.",
+ "pl": "PCBricker {win} beta.",
+ "pt-br": "PCBricker {win} beta.",
+ "zh": "PCBricker {win} 测试版。"
+},
+{
+ "en": "Beta testing version for Windows 11. Read <0>the install steps</0> first, and send your logs to <1>macbrickerofficial@gmail.com</1> when something breaks.",
+ "de": "Betatest-Version für Windows 11. Lies zuerst <0>die Installationsschritte</0> und schick deine Protokolle an <1>macbrickerofficial@gmail.com</1>, wenn etwas nicht funktioniert.",
+ "es": "Versión beta de prueba para Windows 11. Lee antes <0>los pasos de instalación</0> y envía tus registros a <1>macbrickerofficial@gmail.com</1> cuando algo falle.",
+ "fr": "Version bêta de test pour Windows 11. Lisez d’abord <0>les étapes d’installation</0>, et envoyez vos journaux à <1>macbrickerofficial@gmail.com</1> en cas de problème.",
+ "it": "Versione beta di prova per Windows 11. Leggi prima <0>i passaggi di installazione</0> e invia i tuoi registri a <1>macbrickerofficial@gmail.com</1> quando qualcosa non va.",
+ "pl": "Testowa wersja beta na Windows 11. Najpierw przeczytaj <0>kroki instalacji</0>, a gdy coś się zepsuje, wyślij dzienniki na adres <1>macbrickerofficial@gmail.com</1>.",
+ "pt-br": "Versão beta de teste para Windows 11. Leia antes <0>os passos de instalação</0> e envie seus registros para <1>macbrickerofficial@gmail.com</1> quando algo quebrar.",
+ "zh": "适用于 Windows 11 的测试版。请先阅读<0>安装步骤</0>，出现问题时把日志发送到 <1>macbrickerofficial@gmail.com</1>。"
+},
+{
+ "en": "Download PCBricker-{win}-beta.msi (54 MB)",
+ "de": "PCBricker-{win}-beta.msi laden (54 MB)",
+ "es": "Descargar PCBricker-{win}-beta.msi (54 MB)",
+ "fr": "Télécharger PCBricker-{win}-beta.msi (54 MB)",
+ "it": "Scarica PCBricker-{win}-beta.msi (54 MB)",
+ "pl": "Pobierz PCBricker-{win}-beta.msi (54 MB)",
+ "pt-br": "Baixar PCBricker-{win}-beta.msi (54 MB)",
+ "zh": "下载 PCBricker-{win}-beta.msi（54 MB）"
+},
+{
+ "en": "SHA-256: <0>72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3</0>",
+ "de": "SHA-256: <0>72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3</0>",
+ "es": "SHA-256: <0>72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3</0>",
+ "fr": "SHA-256: <0>72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3</0>",
+ "it": "SHA-256: <0>72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3</0>",
+ "pl": "SHA-256: <0>72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3</0>",
+ "pt-br": "SHA-256: <0>72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3</0>",
+ "zh": "SHA-256: <0>72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3</0>"
+},
+{
+ "en": "© 2026 Jayden Mistry. All rights reserved. MacBricker™ and PCBricker™ are trademarks of Jayden Mistry. Mac is a trademark of Apple Inc. Windows is a trademark of the Microsoft group of companies; PCBricker is not made or endorsed by Microsoft. Not affiliated with Anthropic or OpenAI. · <0>Privacy policy</0> · <1>Terms of service</1>",
+ "de": "© 2026 Jayden Mistry. Alle Rechte vorbehalten. MacBricker™ und PCBricker™ sind Marken von Jayden Mistry. Mac ist eine Marke von Apple Inc. Windows ist eine Marke der Microsoft-Unternehmensgruppe; PCBricker wird von Microsoft weder hergestellt noch unterstützt. Keine Verbindung zu Anthropic oder OpenAI. · <0>Datenschutz (Englisch)</0> · <1>Nutzungsbedingungen (Englisch)</1>",
+ "es": "© 2026 Jayden Mistry. Todos los derechos reservados. MacBricker™ y PCBricker™ son marcas de Jayden Mistry. Mac es una marca de Apple Inc. Windows es una marca del grupo de empresas Microsoft; PCBricker no está hecho ni respaldado por Microsoft. Sin relación con Anthropic ni OpenAI. · <0>Política de privacidad (en inglés)</0> · <1>Términos del servicio (en inglés)</1>",
+ "fr": "© 2026 Jayden Mistry. Tous droits réservés. MacBricker™ et PCBricker™ sont des marques de Jayden Mistry. Mac est une marque d’Apple Inc. Windows est une marque du groupe Microsoft ; PCBricker n’est ni conçu ni approuvé par Microsoft. Sans lien avec Anthropic ni OpenAI. · <0>Politique de confidentialité (en anglais)</0> · <1>Conditions d’utilisation (en anglais)</1>",
+ "it": "© 2026 Jayden Mistry. Tutti i diritti riservati. MacBricker™ e PCBricker™ sono marchi di Jayden Mistry. Mac è un marchio di Apple Inc. Windows è un marchio del gruppo di società Microsoft; PCBricker non è realizzato né approvato da Microsoft. Non affiliato ad Anthropic o OpenAI. · <0>Informativa sulla privacy (in inglese)</0> · <1>Termini di servizio (in inglese)</1>",
+ "pl": "© 2026 Jayden Mistry. Wszelkie prawa zastrzeżone. MacBricker™ i PCBricker™ są znakami towarowymi Jayden Mistry. Mac jest znakiem towarowym Apple Inc. Windows jest znakiem towarowym grupy firm Microsoft; PCBricker nie jest tworzony ani wspierany przez Microsoft. Bez powiązań z Anthropic ani OpenAI. · <0>Polityka prywatności (po angielsku)</0> · <1>Warunki korzystania (po angielsku)</1>",
+ "pt-br": "© 2026 Jayden Mistry. Todos os direitos reservados. MacBricker™ e PCBricker™ são marcas de Jayden Mistry. Mac é uma marca da Apple Inc. Windows é uma marca do grupo de empresas Microsoft; o PCBricker não é feito nem endossado pela Microsoft. Sem afiliação com a Anthropic ou a OpenAI. · <0>Política de privacidade (em inglês)</0> · <1>Termos de serviço (em inglês)</1>",
+ "zh": "© 2026 Jayden Mistry。保留所有权利。MacBricker™ 和 PCBricker™ 是 Jayden Mistry 的商标。Mac 是 Apple Inc. 的商标。Windows 是 Microsoft 集团公司的商标；PCBricker 并非由 Microsoft 制作或认可。与 Anthropic 或 OpenAI 无关联。 · <0>隐私政策（英文）</0> · <1>服务条款（英文）</1>"
+}
+]

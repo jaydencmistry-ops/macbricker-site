@@ -1,0 +1,5 @@
+# Every crawler is welcome. Cloudflare may add its own lines above these.
+User-agent: *
+Allow: /
+
+Sitemap: https://macbricker.co.uk/sitemap.xml

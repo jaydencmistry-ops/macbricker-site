@@ -1,0 +1,40 @@
+/* The language menu, on every page, and small fixes for the translated ones. The words are in i18n/. */
+.lang { position: relative; flex: none; }
+.lang summary { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 32px; padding: 0 6px; border-radius: 8px;
+                cursor: pointer; list-style: none; font-size: 13px; color: var(--w50); white-space: nowrap; }
+.lang summary::-webkit-details-marker { display: none; }
+.lang summary:hover, .lang[open] summary { color: var(--w95); }
+.lang summary:focus-visible { outline: 2px solid rgb(var(--ink)); outline-offset: 2px; }
+.lang ul { position: absolute; right: 0; top: calc(100% + 8px); z-index: 20; min-width: 190px; margin: 0; padding: 6px; list-style: none;
+           max-height: calc(100vh - 76px); max-height: calc(100dvh - 76px); overflow-y: auto; overscroll-behavior: contain;
+           background: var(--bg); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 18px 50px rgba(var(--ink),0.18); }
+.lang li { margin: 0; }
+nav .links .lang ul li a[hreflang] { display: flex; align-items: center; min-height: 36px; padding: 0 12px; border-radius: 7px;
+                                     font-size: 14px; color: var(--w70); text-decoration: none; white-space: nowrap; }
+nav .links .lang ul li a[hreflang]:hover { background: rgba(var(--ink),0.06); color: var(--w95); }
+nav .links .lang ul li a[aria-current] { color: var(--w95); font-weight: 600; }
+nav .links .lang ul li a[aria-current]::after { content: "✓" / ""; margin-left: auto; padding-left: 16px; }
+@media (max-width: 860px), (pointer: coarse) {
+  .lang summary { min-width: 44px; min-height: 44px; }
+  nav .links .lang ul li a[hreflang] { min-height: 44px; font-size: 16px; }
+}
+@media (max-width: 520px) { .lang summary { padding: 0 2px; } }
+
+/* Terms and privacy, which are in English only */
+nav .links { display: flex; align-items: center; gap: 18px; }
+@media (max-width: 520px) { nav .links { gap: 8px; } }
+.english-only { margin: 0 0 28px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 12px; background: rgba(var(--ink),0.035); color: var(--w88); }
+
+/* Longer words than English */
+html:not([lang="en"]) :is(h1, h2, h3, p, li, td, th) { overflow-wrap: anywhere; }
+html:not([lang="en"]) :is(td, th) { hyphens: auto; -webkit-hyphens: auto; }
+html:not([lang="en"]) nav .btn { white-space: nowrap; }
+@media (min-width: 861px) and (max-width: 1080px) {
+  html:not([lang="en"]) nav .links { gap: 16px; }
+}
+
+/* Chinese */
+html[lang="zh-Hans"] { --font: "Helvetica Neue", Helvetica, Arial, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; }
+html[lang="zh-Hans"] :is(h1, h2) { letter-spacing: 0; line-height: 1.25; }
+html[lang="zh-Hans"] .label { letter-spacing: 0.06em; }
+html[lang="zh-Hans"] body .card p.quip, html[lang="zh-Hans"] body .steps-quip { font-style: normal; }

@@ -7,6 +7,19 @@
 <meta name="copyright" content="© 2026 Jayden Mistry. All rights reserved.">
 <meta name="description" content="PCBricker is the Windows 11 version of MacBricker, in beta testing. How to install an unsigned beta, and where it falls short of MacBricker.">
 <link rel="icon" type="image/png" href="img/icon.png">
+<!-- languages: head -->
+<link rel="canonical" href="https://macbricker.co.uk/windows.html">
+<link rel="alternate" hreflang="en" href="https://macbricker.co.uk/windows.html">
+<link rel="alternate" hreflang="de" href="https://macbricker.co.uk/de/windows.html">
+<link rel="alternate" hreflang="es" href="https://macbricker.co.uk/es/windows.html">
+<link rel="alternate" hreflang="fr" href="https://macbricker.co.uk/fr/windows.html">
+<link rel="alternate" hreflang="it" href="https://macbricker.co.uk/it/windows.html">
+<link rel="alternate" hreflang="pl" href="https://macbricker.co.uk/pl/windows.html">
+<link rel="alternate" hreflang="pt-BR" href="https://macbricker.co.uk/pt-br/windows.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://macbricker.co.uk/zh/windows.html">
+<link rel="alternate" hreflang="x-default" href="https://macbricker.co.uk/windows.html">
+<!-- /languages -->
+<link rel="stylesheet" href="lang.css">
 <style>
   /* Same Paper look as index.html. */
   :root {
@@ -116,6 +129,10 @@
     <div class="links">
       <a href="./">Mac</a>
       <a class="on" href="windows.html">Windows <span class="beta-tag">Beta</span></a>
+      <!-- languages: menu -->
+<details class="lang"><summary aria-label="Language: English"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="8" cy="8" r="6.4"/><ellipse cx="8" cy="8" rx="2.8" ry="6.4"/><path d="M1.6 8h12.8"/></svg><span class="code">EN</span></summary>
+<ul><li><a href="/windows.html" lang="en" hreflang="en" aria-current="true">English</a></li><li><a href="/de/windows.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/windows.html" lang="es" hreflang="es">Español</a></li><li><a href="/fr/windows.html" lang="fr" hreflang="fr">Français</a></li><li><a href="/it/windows.html" lang="it" hreflang="it">Italiano</a></li><li><a href="/pl/windows.html" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/windows.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/zh/windows.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li></ul></details>
+      <!-- /languages -->
       <a class="btn small primary" href="downloads/PCBricker-0.2.0-beta.msi" download data-send="Send link" data-url="https://macbricker.co.uk/windows.html"><span>Download<span class="long"> beta</span></span></a>
     </div>
   </div>
@@ -202,7 +219,7 @@
         <tr><td>Browsers</td><td>Only Chrome, Edge and Opera can be read. During smart hours any other browser (Firefox, Brave, Vivaldi, and so on) counts as off task. Address bars are read through Windows' accessibility interface, which can miss in some browser states; then you're asked to explain.</td></tr>
         <tr><td>Ctrl+Alt+Del</td><td>No app can block it. During a block Task Manager, Lock and Switch user are taken off its menu, but Sign out stays (the block is back when you sign in). You can choose to leave Task Manager available.</td></tr>
         <tr><td>Administrator accounts</td><td>An administrator can undo anything, as on the Mac. On Windows it's more common for everyday accounts to be administrators, so if you keep the password yourself, getting round it is recorded rather than stopped.</td></tr>
-        <tr><td>Smart block</td><td>The part that reads your screen runs as you. Someone technical could fool smart block (not the sleep block, which runs as part of Windows).</td></tr>
+        <tr><td>Smart block</td><td>The part that checks what you're on runs as you. Someone technical could fool smart block (not the sleep block, which runs as part of Windows).</td></tr>
         <tr><td>Windows versions</td><td>Windows 11 only. Not Windows 10, and not Windows in S mode.</td></tr>
         <tr><td>Size</td><td>About 54 MB to download, against MacBricker's 2 MB, because it carries its own copy of .NET.</td></tr>
       </tbody>
@@ -221,6 +238,11 @@
 <footer>
   <div class="wrap">&copy; 2026 Jayden Mistry. All rights reserved. MacBricker&trade; and PCBricker&trade; are trademarks of Jayden Mistry. Mac is a trademark of Apple Inc. Windows is a trademark of the Microsoft group of companies; PCBricker is not made or endorsed by Microsoft. Not affiliated with Anthropic or OpenAI. &middot; <a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms of service</a></div>
 </footer>
+<script id="strings">
+  // Phrases the scripts show. Same rules as index.html.
+  const T = { "linkCopied": "Link copied" };
+</script>
+<script src="lang.js"></script>
 <script src="send-link.js"></script>
 </body>
 </html>
