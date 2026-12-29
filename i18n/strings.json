@@ -30,14 +30,14 @@
  "zh": "MacBricker™：骗不过去的屏幕时间管理"
 },
 {
- "en": "Bricks your Mac during set hours. Quitting it doesn't help. Free for macOS.",
- "de": "Macht deinen Mac zu festen Zeiten zum Ziegelstein. Beenden hilft nicht. Kostenlos für macOS.",
- "es": "Convierte tu Mac en un ladrillo a las horas que fijes. Cerrarlo no sirve de nada. Gratis para macOS.",
- "fr": "Transforme votre Mac en brique aux heures prévues. Le quitter ne sert à rien. Gratuit pour macOS.",
- "it": "Trasforma il tuo Mac in un mattone a orari fissi. Chiuderlo non serve a niente. Gratis per macOS.",
- "pl": "Zamienia Maca w cegłę w ustalonych godzinach. Zamykanie go nic nie daje. Za darmo na macOS.",
- "pt-br": "Transforma seu Mac em um tijolo em horários definidos. Fechar não adianta. Grátis para macOS.",
- "zh": "到点就把你的 Mac 变成砖。退出也没用。macOS 版免费。"
+ "en": "Bricks your Mac during set hours. Quitting it doesn't help. Free sleep block, optional AI Smart block.",
+ "de": "Macht deinen Mac zu festen Zeiten zum Ziegelstein. Beenden hilft nicht. Schlafsperre kostenlos, smarte Sperre mit KI optional.",
+ "es": "Convierte tu Mac en un ladrillo a las horas que fijes. Cerrarlo no sirve de nada. Bloqueo de sueño gratis, bloqueo inteligente con IA opcional.",
+ "fr": "Transforme votre Mac en brique aux heures prévues. Le quitter ne sert à rien. Blocage sommeil gratuit, blocage intelligent par IA en option.",
+ "it": "Trasforma il tuo Mac in un mattone a orari fissi. Chiuderlo non serve a niente. Blocco sonno gratis, blocco intelligente con IA facoltativo.",
+ "pl": "Zamienia Maca w cegłę w ustalonych godzinach. Zamykanie go nic nie daje. Blokada snu za darmo, inteligentna blokada z AI opcjonalnie.",
+ "pt-br": "Transforma seu Mac em um tijolo em horários definidos. Fechar não adianta. Bloqueio de sono grátis, bloqueio inteligente com IA opcional.",
+ "zh": "到点就把你的 Mac 变成砖。退出也没用。睡眠锁定免费，AI 智能锁定可选。"
 },
 {
  "en": "MacBricker: Screen time you can't cheat. The block screen with a countdown.",
@@ -920,14 +920,14 @@
  "zh": "PCBricker 在 Windows 11 电脑上运行，不支持手机或平板。把链接发给自己，在电脑上打开，或者<0>仍然下载文件</0>。"
 },
 {
- "en": "Free · Version {win} beta · 8 languages · 54 MB · Windows 11, 64-bit · Chrome, Edge and Opera<0>Read <1>How to install</1> first: Windows will warn you, because it isn't signed yet.",
- "de": "Kostenlos · Version {win} Beta · 8 Sprachen · 54 MB · Windows 11, 64 Bit · Chrome, Edge und Opera<0>Lies zuerst <1>So wird’s installiert</1>: Windows wird dich warnen, weil die App noch nicht signiert ist.",
- "es": "Gratis · Versión {win} beta · 8 idiomas · 54 MB · Windows 11, 64 bits · Chrome, Edge y Opera<0>Lee antes <1>Cómo instalarlo</1>: Windows te avisará, porque todavía no está firmado.",
- "fr": "Gratuit · Version {win} bêta · 8 langues · 54 MB · Windows 11, 64 bits · Chrome, Edge et Opera<0>Lisez d’abord <1>Comment l’installer</1> : Windows vous avertira, car l’app n’est pas encore signée.",
- "it": "Gratis · Versione {win} beta · 8 lingue · 54 MB · Windows 11, 64 bit · Chrome, Edge e Opera<0>Leggi prima <1>Come si installa</1>: Windows ti avviserà, perché non è ancora firmato.",
- "pl": "Za darmo · Wersja {win} beta · 8 języków · 54 MB · Windows 11, 64-bitowy · Chrome, Edge i Opera<0>Najpierw przeczytaj <1>Jak zainstalować</1>: Windows wyświetli ostrzeżenie, bo aplikacja nie jest jeszcze podpisana.",
- "pt-br": "Grátis · Versão {win} beta · 8 idiomas · 54 MB · Windows 11, 64 bits · Chrome, Edge e Opera<0>Leia antes <1>Como instalar</1>: o Windows vai avisar você, porque o app ainda não é assinado.",
- "zh": "免费 · 版本 {win} beta · 8 种语言 · 54 MB · Windows 11，64 位 · Chrome、Edge 和 Opera<0>请先阅读<1>如何安装</1>：Windows 会发出警告，因为它尚未签名。"
+ "en": "Free sleep block · Smart block (18+) needs your own paid API key · Version {win} beta · 8 languages · 54 MB · Windows 11, 64-bit · Chrome, Edge and Opera<0>Read <1>How to install</1> first: Windows will warn you, because it isn't signed yet.",
+ "de": "Schlafsperre kostenlos · Smarte Sperre (ab 18) braucht deinen eigenen kostenpflichtigen API-Schlüssel · Version {win} Beta · 8 Sprachen · 54 MB · Windows 11, 64 Bit · Chrome, Edge und Opera<0>Lies zuerst <1>So wird’s installiert</1>: Windows wird dich warnen, weil die App noch nicht signiert ist.",
+ "es": "Bloqueo de sueño gratis · El bloqueo inteligente (mayores de 18) necesita tu propia clave de API de pago · Versión {win} beta · 8 idiomas · 54 MB · Windows 11, 64 bits · Chrome, Edge y Opera<0>Lee antes <1>Cómo instalarlo</1>: Windows te avisará, porque todavía no está firmado.",
+ "fr": "Blocage sommeil gratuit · Le blocage intelligent (18 ans et plus) nécessite votre propre clé API payante · Version {win} bêta · 8 langues · 54 MB · Windows 11, 64 bits · Chrome, Edge et Opera<0>Lisez d’abord <1>Comment l’installer</1> : Windows vous avertira, car l’app n’est pas encore signée.",
+ "it": "Blocco sonno gratis · Il blocco intelligente (dai 18 anni in su) richiede una tua chiave API a pagamento · Versione {win} beta · 8 lingue · 54 MB · Windows 11, 64 bit · Chrome, Edge e Opera<0>Leggi prima <1>Come si installa</1>: Windows ti avviserà, perché non è ancora firmato.",
+ "pl": "Blokada snu za darmo · Inteligentna blokada (od 18 lat) wymaga własnego płatnego klucza API · Wersja {win} beta · 8 języków · 54 MB · Windows 11, 64-bitowy · Chrome, Edge i Opera<0>Najpierw przeczytaj <1>Jak zainstalować</1>: Windows wyświetli ostrzeżenie, bo aplikacja nie jest jeszcze podpisana.",
+ "pt-br": "Bloqueio de sono grátis · O bloqueio inteligente (maiores de 18) precisa da sua própria chave de API paga · Versão {win} beta · 8 idiomas · 54 MB · Windows 11, 64 bits · Chrome, Edge e Opera<0>Leia antes <1>Como instalar</1>: o Windows vai avisar você, porque o app ainda não é assinado.",
+ "zh": "睡眠锁定免费 · 智能锁定（需年满 18 岁）需要你自己的付费 API 密钥 · 版本 {win} beta · 8 种语言 · 54 MB · Windows 11，64 位 · Chrome、Edge 和 Opera<0>请先阅读<1>如何安装</1>：Windows 会发出警告，因为它尚未签名。"
 },
 {
  "en": "<0>This is a beta.</0> PCBricker is new and hasn't had anything like the testing MacBricker has. Expect rough edges, and possibly a bug that stops it blocking or blocks when it shouldn't. Install it only if you're happy to test it, start in testing mode, and keep an administrator account you can sign in to.",
