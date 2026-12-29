@@ -154,8 +154,12 @@
   .promise b { color: var(--w95); font-weight: 600; }
   @media (max-width: 520px) { .promise { padding: 22px 20px; } }
 
-  /* install: four compact steps */
-  .steps { list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .prices h3 { font-size: 26px; letter-spacing: -0.02em; }
+  .card a, .note a { color: var(--w88); }
+
+  /* install: five compact steps, the last one wider */
+  .steps { list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 24px; }
+  .steps .last { grid-column: span 2; }
   .steps li { counter-increment: s; }
   .steps li::before { content: counter(s); display: grid; place-items: center; width: 28px; height: 28px; margin-bottom: 14px;
                       border-radius: 50%; border: 1px solid rgba(var(--ink),0.22); font-size: 13px; font-weight: 600; color: var(--w88); }
@@ -226,7 +230,7 @@
     nav .links a:not(.btn):not([href="windows.html"]) { display: none; }
     section { padding-top: 64px; }
   }
-  @media (max-width: 520px) { .screen { aspect-ratio: 16 / 10; } .steps { grid-template-columns: 1fr; } .two { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 520px) { .screen { aspect-ratio: 16 / 10; } .steps { grid-template-columns: 1fr; } .steps .last { grid-column: auto; } .two { grid-template-columns: minmax(0, 1fr); } }
   nav .links a { white-space: nowrap; }
   .brand { white-space: nowrap; }
   @media (max-width: 520px) {
@@ -349,18 +353,37 @@
       <div class="card">
         <span class="label">Facoltativo · Claude</span>
         <h3>Ti tiene concentrato.</h3>
-        <p>Durante le ore di lavoro Claude confronta quello che stai facendo con i tuoi obiettivi. Se ti distrai ricevi un avviso, poi un breve blocco. È un abbonamento facoltativo per chi ha almeno 18 anni: £2.80 al mese, oppure £3.60 per un massimo di 3 computer. Puoi disdire quando vuoi dall'app.</p>
+        <p>Durante le ore di lavoro Claude confronta quello che stai facendo con i tuoi obiettivi. Se ti distrai ricevi un avviso, poi un breve blocco. Serve un abbonamento ed è solo per chi ha almeno 18 anni. <a href="#prices">Vedi i prezzi</a>.</p>
         <p class="quip">Claude vede che stai scorrendo il feed. Claude non è arrabbiato, solo deluso.</p>
       </div>
     </div>
   </section>
 
+  <section id="prices">
+    <h2>Quanto costa.</h2>
+    <div class="grid prices">
+      <div class="card">
+        <h3>Gratis</h3>
+        <p>Il blocco sonno. Nessun account, nessuna carta.</p>
+      </div>
+      <div class="card">
+        <h3>£2.80 al mese</h3>
+        <p>Aggiunge il blocco intelligente e la possibilità di chiedere all'IA del tempo libero o di togliere un blocco sonno, su 1 computer. Solo per chi ha almeno 18 anni.</p>
+      </div>
+      <div class="card">
+        <h3>£3.60 al mese</h3>
+        <p>Le stesse cose, su un massimo di 3 computer.</p>
+      </div>
+    </div>
+    <p class="note">Gli abbonamenti si rinnovano ogni mese finché non li disdici, cosa che puoi fare nell'app in qualsiasi momento. Vuoi indietro i tuoi soldi? Disdici via email entro 14 giorni dall'abbonamento e ricevi un rimborso completo: <a href="mailto:support@mail.macbricker.co.uk">support@mail.macbricker.co.uk</a>. <a href="/terms.html?lang=it">Leggi i termini (in inglese)</a>.</p>
+  </section>
+
   <section id="privacy">
     <div class="promise" role="note">
-      <h2>Non guardiamo quello che fai.</h2>
-      <p><b>Niente screenshot.</b> L'app non scatta immagini del tuo schermo e non lo registra.</p>
-      <p><b>Il blocco sonno funziona sul tuo Mac.</b> I suoi registri restano lì, e così anche il programma e le impostazioni, a meno che tu non chieda all'IA di togliere un blocco. L'app non contiene strumenti di analisi né di tracciamento.</p>
-      <p><b>Il blocco intelligente è facoltativo e deve controllare cosa stai facendo.</b> Quando è attivo, invia all'IA di Anthropic l'app che stai usando, il titolo della finestra, l'indirizzo web, i tuoi obiettivi e tutto ciò che gli scrivi, più gli orari dei tuoi blocchi se chiedi un'eccezione. Il tutto passa dal nostro server, che non ne conserva una copia.</p>
+      <h2>Niente screenshot. Niente tracciamento.</h2>
+      <p>L'app non scatta immagini del tuo schermo, non lo registra e non contiene strumenti di analisi né di tracciamento. Nemmeno questo sito, ma se riproduci il trailer ti colleghi a YouTube.</p>
+      <p><b>Il blocco sonno non invia nulla su quello che fai.</b> Funziona sul tuo Mac. I suoi registri restano lì, e così anche il programma e le impostazioni, a meno che tu non chieda all'IA di togliere un blocco.</p>
+      <p><b>Il blocco intelligente deve controllare in quale app e pagina ti trovi.</b> È facoltativo. Quando è attivo, invia all'IA di Anthropic l'app che stai usando, il titolo della finestra, l'indirizzo web, i tuoi obiettivi e tutto ciò che gli scrivi, più gli orari dei tuoi blocchi se chiedi un'eccezione. Il tutto passa dal nostro server, che non ne conserva una copia.</p>
       <p>Se hai un abbonamento o una prova, conserviamo i dati dell'account, come il tuo indirizzo email o il tuo nome, ma non quello che stavi facendo. <a href="/privacy.html?lang=it">Leggi l'informativa sulla privacy (in inglese)</a>.</p>
     </div>
   </section>
@@ -369,12 +392,12 @@
     <h2>Si installa in pochi minuti.</h2>
     <ol class="steps">
       <li><b>Scarica</b><p>Apri il DMG e trascina MacBricker in Applicazioni.</p></li>
-      <li><b>Aprilo</b><p>Se macOS non riesce a verificarlo, vai in Impostazioni di Sistema › Privacy e sicurezza e fai clic su Apri comunque.</p></li>
-      <li><b>Imposta i tuoi orari</b><p>MacBricker ti guida passo passo, una domanda per schermata: chi tiene la chiave, il tuo blocco sonno e, se lo vuoi, il blocco intelligente (dai 18 anni in su).</p></li>
-      <li><b>Attiva</b><p>Inserisci una password di amministratore. Poi trasforma il tuo account di tutti i giorni in un account Standard.</p></li>
+      <li><b>Aprilo</b><p>macOS dirà che non riesce a verificarlo. Chiudi l'avviso, vai in Impostazioni di Sistema › Privacy e sicurezza e fai clic su Apri comunque. Lo fai una volta sola.</p></li>
+      <li><b>Imposta i tuoi orari</b><p>Poche brevi schermate ti spiegano tutto, poi trascini il tuo blocco sonno sulla settimana. Il blocco intelligente richiede un abbonamento: se vuoi solo il blocco sonno gratuito, elimina le ore intelligenti.</p></li>
+      <li><b>Attiva</b><p>Inserisci una password di amministratore. I blocchi partono subito. All'inizio è in modalità di prova, quindi puoi sospendere un blocco mentre sistemi i tuoi orari.</p></li>
+      <li class="last"><b>Blinda tutto, quando ti fidi</b><p>Crea un secondo account amministratore e fai scegliere la password a qualcuno di cui ti fidi. Durante la tua finestra di modifica, selezionalo in Impostazioni, alla voce "Account esente", e disattiva la modalità di prova. Poi trasforma il tuo account in un account Standard. Il secondo account è anche la tua via d'uscita se qualcosa va storto. Se salti questo passo, puoi ancora annullare un blocco da te.</p></li>
     </ol>
-    <p class="quip steps-quip">Passo 5: nessun rimpianto. Passo 6: prova a disinstallarlo all'una di notte. Vedi passo 5.</p>
-    <p class="note"><b>Facoltativo, per la massima sicurezza:</b> crea un secondo account amministratore (ad es. "custode"), impostalo come account esente e affida la password a qualcun altro. È anche la tua via d'uscita se qualcosa va storto. Inizia in modalità di prova finché non ti fidi del tuo programma.</p>
+    <p class="quip steps-quip">Passo 6: nessun rimpianto. Passo 7: prova a disinstallarlo all'una di notte. Vedi passo 6.</p>
   </section>
 
   <section id="reviews">
@@ -388,7 +411,7 @@
 
 <footer>
   <div class="wrap">
-    <span class="meta">MacBricker™ 3.21 · Tempo di utilizzo a prova di furbi · <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a> · Non affiliato ad Apple o Anthropic.</span>
+    <span class="meta">MacBricker™ 3.21 · Tempo di utilizzo a prova di furbi · <a href="mailto:support@mail.macbricker.co.uk">support@mail.macbricker.co.uk</a> · Non affiliato ad Apple o Anthropic.</span>
     <div class="report-btns">
       <button class="btn small" type="button" data-report="loophole">Segnala una scappatoia</button>
       <button class="btn small" type="button" data-report="bug">Segnala un bug</button>
@@ -512,7 +535,7 @@
   // Reports, suggestions and reviews (always labelled in English in our inbox). Sent through Web3Forms to the address the key was made for;
   // falls back to the visitor's mail app. The access key is meant to be public.
   const WEB3FORMS_KEY = 'd04394fc-7dfe-4ef7-b98e-2dea3feb4460';
-  const REPORT_TO = 'macbrickerofficial@gmail.com';
+  const REPORT_TO = 'support@mail.macbricker.co.uk';
   const dlg = document.getElementById('reportDialog');
   const form = document.getElementById('reportForm');
   const statusEl = document.getElementById('reportStatus');

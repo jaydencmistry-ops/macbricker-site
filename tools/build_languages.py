@@ -7,6 +7,8 @@ It stops and lists any English text that has no translation yet in i18n/strings.
 - i18n/strings.json holds every phrase as {"en": ..., "de": ..., ...}. Links and bold are <0>...</0>, <1>...</1>.
 - {mac} and {win} stand for the version numbers in version.json, so a new release needs no new translations.
   Translated pages also read version.json when they open (lang.js), so their downloads never go out of date.
+- i18n/prices.json holds the monthly prices, {standard} and {multi} in the phrases. To change them everywhere on the site:
+  python3 tools/build_languages.py --prices 3.50 4.20   (then change the date in terms.html, and Stripe and the checkout text)
 - sitemap.xml is written too, so new pages belong in PAGES or LEGAL.
 - privacy.html and terms.html stay in English. ?lang=de on them adds a translated line saying so (lang.js).
 """
@@ -29,6 +31,20 @@ TOKEN = re.compile(r'(<!--.*?-->|<(script|style|svg)\b.*?</\2>|<[^>]+>)', re.S)
 
 release = json.loads((ROOT / 'version.json').read_text())
 MAC, WIN = release['version'], release['windows']['version']
+PRICES = json.loads((ROOT / 'i18n/prices.json').read_text())
+
+
+def set_prices(standard, multi):
+    """Swap both prices on the English pages and in prices.json. The build then does the other languages."""
+    new = {'standard': '£' + standard, 'multi': '£' + multi}
+    if not all(re.fullmatch(r'£\d+\.\d\d', v) for v in new.values()):
+        sys.exit('Prices look like 3.50 4.20')
+    swap = {PRICES[k]: new[k] for k in PRICES}
+    for page in ['index.html', 'terms.html']:
+        path = ROOT / page
+        path.write_text(re.sub(r'£\d+\.\d\d', lambda m: swap.get(m[0], m[0]), path.read_text()))
+    PRICES.update(new)
+    (ROOT / 'i18n/prices.json').write_text(json.dumps(PRICES, ensure_ascii=False, indent=1) + '\n')
 
 
 def to_key(text):
@@ -36,11 +52,15 @@ def to_key(text):
     text = re.sub(r'\s+', ' ', html.unescape(text)).strip()
     for version, name in ((WIN, '{win}'), (MAC, '{mac}')):
         text = re.sub(r'(?<![\d.£$])' + re.escape(version) + r'(?![\d]|\.\d)', name, text)
+    for name, price in PRICES.items():
+        text = re.sub(re.escape(price) + r'(?!\d)', '{' + name + '}', text)
     return text
 
 
 def from_key(text):
-    return text.replace('{mac}', MAC).replace('{win}', WIN)
+    for name, value in {'mac': MAC, 'win': WIN, **PRICES}.items():
+        text = text.replace('{' + name + '}', value)
+    return text
 
 
 def escape(text):
@@ -183,6 +203,9 @@ def fill(page_text, marker, content):
 
 def main():
     listing = '--list' in sys.argv
+    if '--prices' in sys.argv:
+        at = sys.argv.index('--prices')
+        set_prices(*sys.argv[at + 1:at + 3])
     table = {} if listing else {row['en']: row for row in json.loads((ROOT / 'i18n/strings.json').read_text())}
     scripts = {} if listing else json.loads((ROOT / 'i18n/scripts.json').read_text())
     missing, seen = [], []

@@ -7,7 +7,7 @@ The website for [MacBricker](https://macbricker.co.uk), a screen time blocker fo
 - **Download and install:** [macbricker.co.uk](https://macbricker.co.uk/#install)
 - **Uninstall:** open MacBricker from Applications and choose Uninstall in Settings, during your change window or from your exempt account.
 - **What data it uses:** [privacy policy](https://macbricker.co.uk/privacy.html)
-- **Report a bug or a loophole:** use the links at the bottom of [the site](https://macbricker.co.uk), or email macbrickerofficial@gmail.com
+- **Report a bug or a loophole:** use the links at the bottom of [the site](https://macbricker.co.uk), or email support@mail.macbricker.co.uk
 
 No blocker is unbeatable. MacBricker works best when your everyday account is a Standard user and someone you trust keeps the administrator password.
 

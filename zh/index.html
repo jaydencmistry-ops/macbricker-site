@@ -154,8 +154,12 @@
   .promise b { color: var(--w95); font-weight: 600; }
   @media (max-width: 520px) { .promise { padding: 22px 20px; } }
 
-  /* install: four compact steps */
-  .steps { list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .prices h3 { font-size: 26px; letter-spacing: -0.02em; }
+  .card a, .note a { color: var(--w88); }
+
+  /* install: five compact steps, the last one wider */
+  .steps { list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 24px; }
+  .steps .last { grid-column: span 2; }
   .steps li { counter-increment: s; }
   .steps li::before { content: counter(s); display: grid; place-items: center; width: 28px; height: 28px; margin-bottom: 14px;
                       border-radius: 50%; border: 1px solid rgba(var(--ink),0.22); font-size: 13px; font-weight: 600; color: var(--w88); }
@@ -226,7 +230,7 @@
     nav .links a:not(.btn):not([href="windows.html"]) { display: none; }
     section { padding-top: 64px; }
   }
-  @media (max-width: 520px) { .screen { aspect-ratio: 16 / 10; } .steps { grid-template-columns: 1fr; } .two { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 520px) { .screen { aspect-ratio: 16 / 10; } .steps { grid-template-columns: 1fr; } .steps .last { grid-column: auto; } .two { grid-template-columns: minmax(0, 1fr); } }
   nav .links a { white-space: nowrap; }
   .brand { white-space: nowrap; }
   @media (max-width: 520px) {
@@ -349,18 +353,37 @@
       <div class="card">
         <span class="label">可选 · Claude</span>
         <h3>让你保持专注。</h3>
-        <p>在工作时段，Claude 会对照你的目标，检查你正在做什么。一旦走神，你会先收到警告，然后是一次短暂锁定。这是一项可选订阅，仅限年满 18 岁的用户：每月 £2.80，或每月 £3.60，最多可用于 3 台电脑。可随时在应用内取消。</p>
+        <p>在工作时段，Claude 会对照你的目标，检查你正在做什么。一旦走神，你会先收到警告，然后是一次短暂锁定。它需要订阅，并且仅限年满 18 岁的用户。<a href="#prices">查看价格</a>。</p>
         <p class="quip">Claude 看得出你在刷个不停。Claude 没有生气，只是有点失望。</p>
       </div>
     </div>
   </section>
 
+  <section id="prices">
+    <h2>价格。</h2>
+    <div class="grid prices">
+      <div class="card">
+        <h3>免费</h3>
+        <p>睡眠锁定。无需账户，无需银行卡。</p>
+      </div>
+      <div class="card">
+        <h3>每月 £2.80</h3>
+        <p>增加智能锁定，并可向 AI 申请自由时间或解除一次睡眠锁定，用于 1 台电脑。仅限年满 18 岁的用户。</p>
+      </div>
+      <div class="card">
+        <h3>每月 £3.60</h3>
+        <p>功能相同，最多可用于 3 台电脑。</p>
+      </div>
+    </div>
+    <p class="note">订阅每月自动续订，直到你取消为止；你可以随时在应用内取消。想要退款？在订阅后 14 天内通过电子邮件取消，即可获得全额退款：<a href="mailto:support@mail.macbricker.co.uk">support@mail.macbricker.co.uk</a>。<a href="/terms.html?lang=zh">阅读条款（英文）</a>。</p>
+  </section>
+
   <section id="privacy">
     <div class="promise" role="note">
-      <h2>我们不看你在做什么。</h2>
-      <p><b>不截屏。</b>应用不会截取你的屏幕画面，也不会录制屏幕。</p>
-      <p><b>睡眠锁定在你的 Mac 上运行。</b>它的日志留在你的 Mac 上，日程和设置也一样，除非你请 AI 解除一次锁定。应用不含任何分析或跟踪功能。</p>
-      <p><b>智能锁定是可选的，而且必须检查你正在做什么。</b>开启时，它会把你正在使用的应用、窗口标题、网址、你的目标以及你输入给它的任何内容发送给 Anthropic 的 AI；如果你申请例外，还会发送你的锁定时间。这些内容会经过我们的服务器，服务器不保留副本。</p>
+      <h2>不截屏。不跟踪。</h2>
+      <p>应用不会截取你的屏幕画面，也不会录制屏幕，并且不含任何分析或跟踪功能。本网站也没有，不过播放预告片时会连接到 YouTube。</p>
+      <p><b>睡眠锁定不会发送任何关于你在做什么的信息。</b>它在你的 Mac 上运行。它的日志留在你的 Mac 上，日程和设置也一样，除非你请 AI 解除一次锁定。</p>
+      <p><b>智能锁定必须检查你正在使用哪个应用和页面。</b>它是可选的。开启时，它会把你正在使用的应用、窗口标题、网址、你的目标以及你输入给它的任何内容发送给 Anthropic 的 AI；如果你申请例外，还会发送你的锁定时间。这些内容会经过我们的服务器，服务器不保留副本。</p>
       <p>如果你有订阅或试用，我们会保存账户信息，例如你的电子邮件地址或姓名，但不会保存你当时在做什么。<a href="/privacy.html?lang=zh">阅读隐私政策（英文）</a>。</p>
     </div>
   </section>
@@ -369,12 +392,12 @@
     <h2>几分钟即可装好。</h2>
     <ol class="steps">
       <li><b>下载</b><p>打开 DMG，把 MacBricker 拖到“应用程序”。</p></li>
-      <li><b>打开它</b><p>如果 macOS 无法验证它，请前往“系统设置 › 隐私与安全性”，然后点按“仍要打开”。</p></li>
-      <li><b>设定时段</b><p>MacBricker 会一步步引导你，每屏一个问题：谁掌管钥匙、你的睡眠锁定，以及你是否需要智能锁定（需年满 18 岁）。</p></li>
-      <li><b>启用</b><p>输入管理员密码。然后把你的日常账户改为“标准”用户。</p></li>
+      <li><b>打开它</b><p>macOS 会提示无法验证它。关闭提示，前往“系统设置 › 隐私与安全性”，然后点按“仍要打开”。只需操作一次。</p></li>
+      <li><b>设定时段</b><p>几个简短的画面会为你讲解，然后你把睡眠锁定拖到一周的日程上。智能锁定需要订阅；如果只想用免费的睡眠锁定，请删除智能时段。</p></li>
+      <li><b>启用</b><p>输入管理员密码。锁定立即生效。一开始处于测试模式，所以在调整好时段之前，你可以暂停锁定。</p></li>
+      <li class="last"><b>信任它之后，彻底锁好</b><p>再创建一个管理员账户，请你信任的人设置密码。在你的修改时段内，在“设置”的“豁免账户”中选择它，并关闭测试模式。然后把你自己的账户改为“标准”用户。万一出了问题，这个账户也是你的退路。如果跳过这一步，你仍然可以自己撤销锁定。</p></li>
     </ol>
-    <p class="quip steps-quip">第 5 步：绝不后悔。第 6 步：凌晨 1 点试着卸载它。请看第 5 步。</p>
-    <p class="note"><b>可选，最高安全级别：</b>再创建一个管理员账户（例如“keyholder”），把它设为豁免账户，并把密码交给别人。万一出了问题，它也是你的退路。在信任自己的日程之前，请先使用测试模式。</p>
+    <p class="quip steps-quip">第 6 步：绝不后悔。第 7 步：凌晨 1 点试着卸载它。请看第 6 步。</p>
   </section>
 
   <section id="reviews">
@@ -388,7 +411,7 @@
 
 <footer>
   <div class="wrap">
-    <span class="meta">MacBricker™ 3.21 · 骗不过去的屏幕时间管理 · <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a> · 与 Apple 或 Anthropic 无关联。</span>
+    <span class="meta">MacBricker™ 3.21 · 骗不过去的屏幕时间管理 · <a href="mailto:support@mail.macbricker.co.uk">support@mail.macbricker.co.uk</a> · 与 Apple 或 Anthropic 无关联。</span>
     <div class="report-btns">
       <button class="btn small" type="button" data-report="loophole">报告漏洞</button>
       <button class="btn small" type="button" data-report="bug">报告错误</button>
@@ -512,7 +535,7 @@
   // Reports, suggestions and reviews (always labelled in English in our inbox). Sent through Web3Forms to the address the key was made for;
   // falls back to the visitor's mail app. The access key is meant to be public.
   const WEB3FORMS_KEY = 'd04394fc-7dfe-4ef7-b98e-2dea3feb4460';
-  const REPORT_TO = 'macbrickerofficial@gmail.com';
+  const REPORT_TO = 'support@mail.macbricker.co.uk';
   const dlg = document.getElementById('reportDialog');
   const form = document.getElementById('reportForm');
   const statusEl = document.getElementById('reportStatus');

@@ -153,8 +153,12 @@
   .promise b { color: var(--w95); font-weight: 600; }
   @media (max-width: 520px) { .promise { padding: 22px 20px; } }
 
-  /* install: four compact steps */
-  .steps { list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .prices h3 { font-size: 26px; letter-spacing: -0.02em; }
+  .card a, .note a { color: var(--w88); }
+
+  /* install: five compact steps, the last one wider */
+  .steps { list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 24px; }
+  .steps .last { grid-column: span 2; }
   .steps li { counter-increment: s; }
   .steps li::before { content: counter(s); display: grid; place-items: center; width: 28px; height: 28px; margin-bottom: 14px;
                       border-radius: 50%; border: 1px solid rgba(var(--ink),0.22); font-size: 13px; font-weight: 600; color: var(--w88); }
@@ -225,7 +229,7 @@
     nav .links a:not(.btn):not([href="windows.html"]) { display: none; }
     section { padding-top: 64px; }
   }
-  @media (max-width: 520px) { .screen { aspect-ratio: 16 / 10; } .steps { grid-template-columns: 1fr; } .two { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 520px) { .screen { aspect-ratio: 16 / 10; } .steps { grid-template-columns: 1fr; } .steps .last { grid-column: auto; } .two { grid-template-columns: minmax(0, 1fr); } }
   nav .links a { white-space: nowrap; }
   .brand { white-space: nowrap; }
   @media (max-width: 520px) {
@@ -352,18 +356,37 @@
       <div class="card">
         <span class="label">Optional &middot; Claude</span>
         <h3>It keeps you on task.</h3>
-        <p>During work hours Claude checks what you're on against your goals. Drift off and you get a warning, then a short lock. It's an optional subscription for people aged 18 or over: £2.80 a month, or £3.60 for up to 3 computers. Cancel any time in the app.</p>
+        <p>During work hours Claude checks what you're on against your goals. Drift off and you get a warning, then a short lock. It needs a subscription, and it's only for people aged 18 or over. <a href="#prices">See the prices</a>.</p>
         <p class="quip">Claude can see you're scrolling. Claude is not angry, just disappointed.</p>
       </div>
     </div>
   </section>
 
+  <section id="prices">
+    <h2>What it costs.</h2>
+    <div class="grid prices">
+      <div class="card">
+        <h3>Free</h3>
+        <p>The sleep block. No account, no card.</p>
+      </div>
+      <div class="card">
+        <h3>£2.80 a month</h3>
+        <p>Adds smart block, and asking the AI for free time or to lift a sleep block, on 1 computer. For people aged 18 or over.</p>
+      </div>
+      <div class="card">
+        <h3>£3.60 a month</h3>
+        <p>The same, on up to 3 computers.</p>
+      </div>
+    </div>
+    <p class="note">Subscriptions renew every month until you cancel, which you can do in the app at any time. Want your money back? Cancel by email within 14 days of subscribing and you get a full refund: <a href="mailto:support@mail.macbricker.co.uk">support@mail.macbricker.co.uk</a>. <a href="terms.html">Read the terms</a>.</p>
+  </section>
+
   <section id="privacy">
     <div class="promise" role="note">
-      <h2>We don't watch what you do.</h2>
-      <p><b>No screenshots.</b> The app doesn't take pictures of your screen or record it.</p>
-      <p><b>The sleep block runs on your Mac.</b> Its logs stay there, and so do its schedule and settings unless you ask the AI to lift a block. The app has no analytics or tracking.</p>
-      <p><b>Smart block is optional, and has to check what you're on.</b> While it's on, it sends the app you're using, its window title, the web address, your goals and anything you type to it, plus your block times if you ask for an exception, to Anthropic's AI. That goes through our server, which doesn't keep a copy.</p>
+      <h2>No screenshots. No tracking.</h2>
+      <p>The app doesn't take pictures of your screen or record it, and it has no analytics or tracking. This site has neither, though playing the trailer connects you to YouTube.</p>
+      <p><b>The sleep block sends nothing about what you do.</b> It runs on your Mac. Its logs stay there, and so do its schedule and settings unless you ask the AI to lift a block.</p>
+      <p><b>Smart block has to check which app and page you're on.</b> It's optional. While it's on, it sends the app you're using, its window title, the web address, your goals and anything you type to it, plus your block times if you ask for an exception, to Anthropic's AI. That goes through our server, which doesn't keep a copy.</p>
       <p>If you have a subscription or trial, we hold account details, such as your email address or name, but not what you were doing. <a href="privacy.html">Read the privacy policy</a>.</p>
     </div>
   </section>
@@ -372,12 +395,12 @@
     <h2>Install in a few minutes.</h2>
     <ol class="steps">
       <li><b>Download</b><p>Open the DMG and drag MacBricker into Applications.</p></li>
-      <li><b>Open it</b><p>If macOS can't verify it, go to System Settings &rsaquo; Privacy &amp; Security and click Open Anyway.</p></li>
-      <li><b>Set your hours</b><p>MacBricker walks you through it, one question per screen: who holds the key, your sleep block, and smart block if you want it (18 or over).</p></li>
-      <li><b>Activate</b><p>Enter an admin password. Then make your everyday account a Standard user.</p></li>
+      <li><b>Open it</b><p>macOS will say it can't verify it. Click Done, then go to System Settings &rsaquo; Privacy &amp; Security and click Open Anyway. You only do this once.</p></li>
+      <li><b>Set your hours</b><p>A few short screens explain it, then you drag your sleep block onto the week. Smart block needs a subscription, so for the free sleep block only, delete the smart hours.</p></li>
+      <li><b>Activate</b><p>Enter an admin password. Blocks start straight away. It begins in testing mode, so you can pause a block while you get your hours right.</p></li>
+      <li class="last"><b>Lock it in, once you trust it</b><p>Create a second admin account and let someone you trust set its password. In your change window, choose it under Exempt account in Settings and turn testing mode off. Then change your own account to Standard. The second account is also your way out if anything goes wrong. Skip this step and you can still undo a block yourself.</p></li>
     </ol>
-    <p class="quip steps-quip">Step 5: regret nothing. Step 6: try to uninstall it at 1am. See step 5.</p>
-    <p class="note"><b>Optional, for maximum security:</b> create a second admin account (e.g. "keyholder"), make it the exempt account and give its password to someone else. It's also your way out if anything goes wrong. Start in testing mode until you trust your schedule.</p>
+    <p class="quip steps-quip">Step 6: regret nothing. Step 7: try to uninstall it at 1am. See step 6.</p>
   </section>
 
   <section id="reviews">
@@ -391,7 +414,7 @@
 
 <footer>
   <div class="wrap">
-    <span class="meta">MacBricker&trade; 3.21 &middot; Screen time you can’t cheat &middot; <a href="mailto:macbrickerofficial@gmail.com">macbrickerofficial@gmail.com</a> &middot; Not affiliated with Apple or Anthropic.</span>
+    <span class="meta">MacBricker&trade; 3.21 &middot; Screen time you can’t cheat &middot; <a href="mailto:support@mail.macbricker.co.uk">support@mail.macbricker.co.uk</a> &middot; Not affiliated with Apple or Anthropic.</span>
     <div class="report-btns">
       <button class="btn small" type="button" data-report="loophole">Report loophole</button>
       <button class="btn small" type="button" data-report="bug">Report bug</button>
@@ -540,7 +563,7 @@
   // Reports, suggestions and reviews (always labelled in English in our inbox). Sent through Web3Forms to the address the key was made for;
   // falls back to the visitor's mail app. The access key is meant to be public.
   const WEB3FORMS_KEY = 'd04394fc-7dfe-4ef7-b98e-2dea3feb4460';
-  const REPORT_TO = 'macbrickerofficial@gmail.com';
+  const REPORT_TO = 'support@mail.macbricker.co.uk';
   const dlg = document.getElementById('reportDialog');
   const form = document.getElementById('reportForm');
   const statusEl = document.getElementById('reportStatus');
