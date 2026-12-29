@@ -160,7 +160,7 @@
     <p class="label">相同之处</p>
     <h2>MacBricker 的核心功能，这里都有。</h2>
     <div class="grid">
-      <div class="card"><span class="dot" style="background:var(--sleep)"></span><h3>睡眠锁定</h3><p>在你选定的时段遮住每一块屏幕。它作为 Windows 的一部分运行，所以在任务管理器中结束它没有用，尝试次数过多还会让你被注销。</p></div>
+      <div class="card"><span class="dot" style="background:var(--sleep)"></span><h3>睡眠锁定</h3><p>在你选定的时段遮住每一块屏幕。它作为 Windows 的一部分运行，所以关掉它没有用，尝试次数过多还会让你被注销。</p></div>
       <div class="card"><span class="dot" style="background:var(--smart)"></span><h3>智能锁定</h3><p>AI 大约每分钟对照你的目标检查一次当前窗口。一旦走神，你会收到 5 分钟的警告，然后锁定 10 分钟。支持 Claude 或 ChatGPT 的 API 密钥。仅限年满 18 岁的用户。</p></div>
       <div class="card"><span class="dot" style="background:var(--free)"></span><h3>休息</h3><p>向 AI 申请自由时间，或申请解除一次睡眠锁定。它会在代码写死的限制内判断理由是否合理。</p></div>
     </div>
@@ -176,13 +176,13 @@
         <p>“开始 &gt; 设置 &gt; 系统 &gt; 系统信息”中应显示 Windows 11。Setup 会询问<b>谁拥有管理员密码</b>，所以请现在就决定：</p>
         <ul>
           <li><b>别人</b>（更难绕过）：你的日常账户是<b>标准用户</b>，由你信任的人保管另一个管理员账户的密码。在<span class="path">设置 &gt; 账户 &gt; 其他用户 &gt; 添加账户</span>中创建一个，然后在那里把你自己的账户类型改为标准用户。</li>
-          <li><b>我自己：</b>无需更改。你可以强行关闭 PCBricker，但每次都会被记录下来，并显示在锁定画面上。</li>
+          <li><b>我自己：</b>无需更改。这样更容易绕过，但绕过的尝试会被记录下来，并显示在锁定画面上。</li>
         </ul>
       </li>
       <li>
         <b>关闭 Smart App Control（智能应用控制）</b>
         <p>智能应用控制会阻止所有未签名的应用，而且无法绕过，所以必须关闭。打开<span class="path">开始 &gt; Windows 安全中心 &gt; 应用和浏览器控制 &gt; 智能应用控制设置</span>，然后选择<b>关闭</b>。如果已经关闭，请跳过此步。</p>
-        <p>关闭后，Windows 对未知应用的限制总体上会放宽。在较早的 Windows 11 版本中，不重置 Windows 就无法重新开启；最近的更新允许重新开启，但开启时 PCBricker 无法运行。等 PCBricker 完成签名后，就不再需要这一步。</p>
+        <p>关闭后，Windows 对未知应用的限制总体上会放宽。在较早的 Windows 11 版本中，不重置 Windows 就无法重新开启；最近的更新允许重新开启。使用 PCBricker 期间请保持关闭。等 PCBricker 完成签名后，就不再需要这一步。</p>
       </li>
       <li>
         <b>下载安装程序</b>
@@ -213,11 +213,9 @@
       <thead><tr><th>项目</th><th>PCBricker 测试版</th></tr></thead>
       <tbody>
         <tr><td>测试</td><td>测试远不如 MacBricker 充分。请把每次锁定都当作可能失效的，失效时请告诉我们。</td></tr>
-        <tr><td>签名</td><td>没有代码签名：必须关闭智能应用控制，安装时 SmartScreen 也会警告。MacBricker 只需要点一次“仍要打开”。</td></tr>
-        <tr><td>浏览器</td><td>只能读取 Chrome、Edge 和 Opera。在智能时段，任何其他浏览器（Firefox、Brave、Vivaldi 等）都算走神。地址栏通过 Windows 的辅助功能接口读取，在某些浏览器状态下可能读取不到；这时会请你说明情况。</td></tr>
-        <tr><td>Ctrl+Alt+Del</td><td>任何应用都无法阻止它。锁定期间，任务管理器、锁定和切换用户会从菜单中移除，但注销仍然保留（重新登录后锁定会继续）。你可以选择保留任务管理器。</td></tr>
-        <tr><td>管理员账户</td><td>和 Mac 上一样，管理员可以撤销任何设置。在 Windows 上，日常账户更常是管理员账户，所以如果你自己保管密码，绕过锁定的行为会被记录，而不是被阻止。</td></tr>
-        <tr><td>智能锁定</td><td>检查你在做什么的部分以你的用户身份运行。懂技术的人可能骗过智能锁定（但骗不过睡眠锁定，它作为 Windows 的一部分运行）。</td></tr>
+        <tr><td>签名</td><td>尚未进行代码签名，所以安装时 Windows 会警告你。安装步骤会说明你将看到什么。MacBricker 只需要点一次“仍要打开”。</td></tr>
+        <tr><td>浏览器</td><td>智能锁定支持 Chrome、Edge 和 Opera。在智能时段，任何其他浏览器都算走神。如果它无法判断你在做什么，会请你说明情况。</td></tr>
+        <tr><td>绕过锁定</td><td>和 MacBricker 一样，它并非牢不可破，而且在 Windows 上更容易绕过一些。拥有管理员密码或足够技术知识的人都能绕过它，所以最好由你信任的人保管该密码。智能锁定比睡眠锁定更容易被骗过。</td></tr>
         <tr><td>Windows 版本</td><td>仅支持 Windows 11。不支持 Windows 10，也不支持 S 模式的 Windows。</td></tr>
         <tr><td>大小</td><td>下载大小约 54 MB，而 MacBricker 为 6 MB，因为它自带一份 .NET。</td></tr>
       </tbody>

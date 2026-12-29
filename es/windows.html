@@ -160,7 +160,7 @@
     <p class="label">Lo que es igual</p>
     <h2>Todo lo que hace que MacBricker funcione.</h2>
     <div class="grid">
-      <div class="card"><span class="dot" style="background:var(--sleep)"></span><h3>Bloqueo de sueño</h3><p>Cubre todas las pantallas a las horas que elijas. Funciona como parte de Windows, así que terminarlo en el Administrador de tareas no sirve, y si lo intentas demasiadas veces se cierra tu sesión.</p></div>
+      <div class="card"><span class="dot" style="background:var(--sleep)"></span><h3>Bloqueo de sueño</h3><p>Cubre todas las pantallas a las horas que elijas. Funciona como parte de Windows, así que cerrarlo no sirve, y si lo intentas demasiadas veces se cierra tu sesión.</p></div>
       <div class="card"><span class="dot" style="background:var(--smart)"></span><h3>Bloqueo inteligente</h3><p>La IA compara lo que tienes delante con tus objetivos más o menos una vez por minuto. Si te distraes, recibes un aviso de 5 minutos y después un bloqueo de 10 minutos. Funciona con una clave de API de Claude o de ChatGPT. Para mayores de 18 años.</p></div>
       <div class="card"><span class="dot" style="background:var(--free)"></span><h3>Descanso</h3><p>Pídele a la IA tiempo libre o que levante un bloqueo de sueño. Decide si el motivo es razonable, dentro de unos límites fijos en el código.</p></div>
     </div>
@@ -176,13 +176,13 @@
         <p>En Inicio &gt; Configuración &gt; Sistema &gt; Información debería poner Windows 11. Setup te preguntará <b>quién tiene la contraseña de administrador</b>, así que decídelo ahora:</p>
         <ul>
           <li><b>Otra persona</b> (más difícil de saltarse): tu cuenta de diario es un <b>Usuario estándar</b>, y alguien de confianza guarda la contraseña de una cuenta de administrador aparte. Créala en <span class="path">Configuración &gt; Cuentas &gt; Otros usuarios &gt; Agregar cuenta</span> y después cambia allí el tipo de tu propia cuenta a Usuario estándar.</li>
-          <li><b>Yo:</b> no hay que cambiar nada. Podrías cerrar PCBricker a la fuerza, pero cada vez que lo hagas queda registrado y se muestra en la pantalla de bloqueo.</li>
+          <li><b>Yo:</b> no hay que cambiar nada. Así es más fácil saltárselo, pero los intentos quedan registrados y se muestran en la pantalla de bloqueo.</li>
         </ul>
       </li>
       <li>
         <b>Desactiva Smart App Control</b>
         <p>Smart App Control (Control inteligente de aplicaciones) bloquea todas las apps sin firmar, sin excepciones, así que tiene que estar desactivado. Abre <span class="path">Inicio &gt; Seguridad de Windows &gt; Control de aplicaciones y navegador &gt; Configuración de Smart App Control</span> y elige <b>Desactivado</b>. Si ya está desactivado, sáltate este paso.</p>
-        <p>Al desactivarlo, Windows es menos estricto con las apps desconocidas en general. En versiones antiguas de Windows 11 no se podía volver a activar sin restablecer Windows; las actualizaciones recientes sí lo permiten, pero PCBricker no funciona mientras está activado. Este paso desaparecerá cuando PCBricker esté firmado.</p>
+        <p>Al desactivarlo, Windows es menos estricto con las apps desconocidas en general. En versiones antiguas de Windows 11 no se podía volver a activar sin restablecer Windows; las actualizaciones recientes sí lo permiten. Déjalo desactivado mientras uses PCBricker. Este paso desaparecerá cuando PCBricker esté firmado.</p>
       </li>
       <li>
         <b>Descarga el instalador</b>
@@ -213,11 +213,9 @@
       <thead><tr><th>Qué</th><th>PCBricker beta</th></tr></thead>
       <tbody>
         <tr><td>Pruebas</td><td>Mucho menos probado que MacBricker. Piensa que cualquier bloqueo podría fallar, y avísanos cuando pase.</td></tr>
-        <tr><td>Firma</td><td>Sin firma de código: hay que desactivar Smart App Control y SmartScreen avisa al instalar. MacBricker solo necesita un «Abrir igualmente».</td></tr>
-        <tr><td>Navegadores</td><td>Solo se pueden leer Chrome, Edge y Opera. Durante el horario inteligente, cualquier otro navegador (Firefox, Brave, Vivaldi, etc.) cuenta como distracción. Las barras de direcciones se leen con la interfaz de accesibilidad de Windows, que puede fallar en algunos estados del navegador; entonces se te pide una explicación.</td></tr>
-        <tr><td>Ctrl+Alt+Del</td><td>Ninguna app puede bloquearlo. Durante un bloqueo desaparecen de su menú el Administrador de tareas, Bloquear y Cambiar de usuario, pero sigue Cerrar sesión (el bloqueo vuelve cuando inicias sesión). Si quieres, puedes dejar disponible el Administrador de tareas.</td></tr>
-        <tr><td>Cuentas de administrador</td><td>Un administrador puede deshacerlo todo, igual que en el Mac. En Windows es más habitual que las cuentas de diario sean de administrador, así que si guardas tú la contraseña, saltárselo queda registrado en vez de impedirse.</td></tr>
-        <tr><td>Bloqueo inteligente</td><td>La parte que comprueba lo que estás haciendo se ejecuta con tu usuario. Alguien con conocimientos técnicos podría engañar al bloqueo inteligente (no al bloqueo de sueño, que funciona como parte de Windows).</td></tr>
+        <tr><td>Firma</td><td>Todavía sin firma de código, así que Windows avisa al instalarlo. Los pasos de instalación muestran lo que verás. MacBricker solo necesita un «Abrir igualmente».</td></tr>
+        <tr><td>Navegadores</td><td>El bloqueo inteligente funciona con Chrome, Edge y Opera. Durante el horario inteligente, cualquier otro navegador cuenta como distracción. Si no puede saber qué estás haciendo, te pide una explicación.</td></tr>
+        <tr><td>Saltárselo</td><td>Como MacBricker, no es invencible, y en Windows es un poco más fácil saltárselo. Quien tenga la contraseña de administrador, o suficientes conocimientos técnicos, puede conseguirlo, así que funciona mejor si esa contraseña la guarda alguien de confianza. El bloqueo inteligente es más fácil de engañar que el bloqueo de sueño.</td></tr>
         <tr><td>Versiones de Windows</td><td>Solo Windows 11. Ni Windows 10 ni Windows en modo S.</td></tr>
         <tr><td>Tamaño</td><td>Unos 54 MB de descarga, frente a los 6 MB de MacBricker, porque incluye su propia copia de .NET.</td></tr>
       </tbody>

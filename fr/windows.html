@@ -160,7 +160,7 @@
     <p class="label">Ce qui est pareil</p>
     <h2>Tout ce qui fait marcher MacBricker.</h2>
     <div class="grid">
-      <div class="card"><span class="dot" style="background:var(--sleep)"></span><h3>Blocage sommeil</h3><p>Couvre tous les écrans aux heures que vous choisissez. Il fonctionne comme un élément de Windows : l’arrêter dans le Gestionnaire des tâches ne sert à rien, et trop d’essais ferment votre session.</p></div>
+      <div class="card"><span class="dot" style="background:var(--sleep)"></span><h3>Blocage sommeil</h3><p>Couvre tous les écrans aux heures que vous choisissez. Il fonctionne comme un élément de Windows : le fermer ne sert à rien, et trop d’essais ferment votre session.</p></div>
       <div class="card"><span class="dot" style="background:var(--smart)"></span><h3>Blocage intelligent</h3><p>L’IA compare ce qui est au premier plan à vos objectifs, environ une fois par minute. Si vous vous dispersez, vous recevez un avertissement de 5 minutes, puis un blocage de 10 minutes. Fonctionne avec une clé d’API Claude ou ChatGPT. Réservé aux personnes de 18 ans ou plus.</p></div>
       <div class="card"><span class="dot" style="background:var(--free)"></span><h3>Pause</h3><p>Demandez à l’IA du temps libre ou la levée d’un blocage sommeil. Elle décide si la raison est valable, dans des limites strictes fixées dans le code.</p></div>
     </div>
@@ -176,13 +176,13 @@
         <p>Démarrer &gt; Paramètres &gt; Système &gt; Informations système doit indiquer Windows 11. Setup vous demandera <b>qui détient le mot de passe administrateur</b>, alors décidez-le maintenant :</p>
         <ul>
           <li><b>Quelqu’un d’autre</b> (plus difficile à contourner) : votre compte de tous les jours est un <b>Utilisateur standard</b>, et une personne de confiance garde le mot de passe d’un compte administrateur séparé. Créez-le dans <span class="path">Paramètres &gt; Comptes &gt; Autres utilisateurs &gt; Ajouter un compte</span>, puis passez-y votre propre compte en Utilisateur standard.</li>
-          <li><b>Moi :</b> rien à changer. Vous pourriez fermer PCBricker de force, mais chaque fois, c’est enregistré et affiché sur l’écran de blocage.</li>
+          <li><b>Moi :</b> rien à changer. C’est plus facile à contourner ainsi, mais les tentatives sont enregistrées et affichées sur l’écran de blocage.</li>
         </ul>
       </li>
       <li>
         <b>Désactivez Smart App Control</b>
         <p>Smart App Control (Contrôle intelligent des applications) bloque toutes les apps non signées, sans exception : il doit donc être désactivé. Ouvrez <span class="path">Démarrer &gt; Sécurité Windows &gt; Contrôle des applications et du navigateur &gt; Paramètres de Smart App Control</span> et choisissez <b>Désactivé</b>. Si c’est déjà le cas, passez cette étape.</p>
-        <p>Une fois désactivé, Windows est moins strict avec les apps inconnues en général. Sur d’anciennes versions de Windows 11, on ne pouvait pas le réactiver sans réinitialiser Windows ; les mises à jour récentes le permettent, mais PCBricker ne fonctionne pas tant qu’il est activé. Cette étape disparaîtra quand PCBricker sera signé.</p>
+        <p>Une fois désactivé, Windows est moins strict avec les apps inconnues en général. Sur d’anciennes versions de Windows 11, on ne pouvait pas le réactiver sans réinitialiser Windows ; les mises à jour récentes le permettent. Laissez-le désactivé tant que vous utilisez PCBricker. Cette étape disparaîtra quand PCBricker sera signé.</p>
       </li>
       <li>
         <b>Téléchargez le programme d’installation</b>
@@ -213,11 +213,9 @@
       <thead><tr><th>Quoi</th><th>PCBricker bêta</th></tr></thead>
       <tbody>
         <tr><td>Tests</td><td>Bien moins testé que MacBricker. Partez du principe qu’un blocage peut lâcher, et dites-le-nous quand ça arrive.</td></tr>
-        <tr><td>Signature</td><td>Code non signé : Smart App Control doit être désactivé et SmartScreen avertit à l’installation. MacBricker ne demande qu’un « Ouvrir quand même ».</td></tr>
-        <tr><td>Navigateurs</td><td>Seuls Chrome, Edge et Opera peuvent être lus. Pendant les heures intelligentes, tout autre navigateur (Firefox, Brave, Vivaldi, etc.) compte comme une distraction. Les barres d’adresse sont lues par l’interface d’accessibilité de Windows, qui échoue dans certains états du navigateur ; on vous demande alors de vous expliquer.</td></tr>
-        <tr><td>Ctrl+Alt+Del</td><td>Aucune app ne peut le bloquer. Pendant un blocage, Gestionnaire des tâches, Verrouiller et Changer d’utilisateur disparaissent de son menu, mais Se déconnecter reste (le blocage revient quand vous vous reconnectez). Vous pouvez choisir de laisser le Gestionnaire des tâches disponible.</td></tr>
-        <tr><td>Comptes administrateur</td><td>Un administrateur peut tout annuler, comme sur le Mac. Sous Windows, les comptes de tous les jours sont plus souvent administrateurs : si vous gardez vous-même le mot de passe, tout contournement est donc enregistré plutôt qu’empêché.</td></tr>
-        <tr><td>Blocage intelligent</td><td>La partie qui vérifie ce que vous faites s’exécute avec votre compte. Quelqu’un de calé pourrait tromper le blocage intelligent (pas le blocage sommeil, qui fonctionne comme un élément de Windows).</td></tr>
+        <tr><td>Signature</td><td>Code pas encore signé : Windows vous avertit donc à l’installation. Les étapes d’installation montrent ce que vous verrez. MacBricker ne demande qu’un « Ouvrir quand même ».</td></tr>
+        <tr><td>Navigateurs</td><td>Le blocage intelligent fonctionne avec Chrome, Edge et Opera. Pendant les heures intelligentes, tout autre navigateur compte comme une distraction. S’il n’arrive pas à savoir ce que vous faites, il vous demande de l’expliquer.</td></tr>
+        <tr><td>Le contourner</td><td>Comme MacBricker, il n’est pas imbattable, et il est un peu plus facile à contourner sous Windows. Toute personne qui a le mot de passe administrateur, ou assez de connaissances techniques, peut y arriver : il marche donc mieux si quelqu’un de confiance garde ce mot de passe. Le blocage intelligent est plus facile à tromper que le blocage sommeil.</td></tr>
         <tr><td>Versions de Windows</td><td>Windows 11 uniquement. Ni Windows 10, ni Windows en mode S.</td></tr>
         <tr><td>Taille</td><td>Environ 54 MB à télécharger, contre 6 MB pour MacBricker, car il embarque sa propre copie de .NET.</td></tr>
       </tbody>

@@ -160,7 +160,7 @@
     <p class="label">O que é igual</p>
     <h2>Tudo o que faz o MacBricker funcionar.</h2>
     <div class="grid">
-      <div class="card"><span class="dot" style="background:var(--sleep)"></span><h3>Bloqueio de sono</h3><p>Cobre todas as telas nos horários que você escolher. Funciona como parte do Windows, então encerrá-lo no Gerenciador de Tarefas não adianta, e tentar vezes demais desconecta você.</p></div>
+      <div class="card"><span class="dot" style="background:var(--sleep)"></span><h3>Bloqueio de sono</h3><p>Cobre todas as telas nos horários que você escolher. Funciona como parte do Windows, então fechá-lo não adianta, e tentar vezes demais desconecta você.</p></div>
       <div class="card"><span class="dot" style="background:var(--smart)"></span><h3>Bloqueio inteligente</h3><p>A IA compara o que está na frente com seus objetivos cerca de uma vez por minuto. Se você se distrair, recebe um aviso de 5 minutos e depois um bloqueio de 10 minutos. Funciona com uma chave de API do Claude ou do ChatGPT. Para maiores de 18 anos.</p></div>
       <div class="card"><span class="dot" style="background:var(--free)"></span><h3>Folga</h3><p>Peça à IA tempo livre ou para suspender um bloqueio de sono. Ela decide se o motivo é justo, dentro de limites rígidos definidos no código.</p></div>
     </div>
@@ -176,13 +176,13 @@
         <p>Iniciar &gt; Configurações &gt; Sistema &gt; Sobre deve mostrar Windows 11. O Setup vai perguntar <b>quem tem a senha de administrador</b>, então decida isso agora:</p>
         <ul>
           <li><b>Outra pessoa</b> (mais difícil de burlar): sua conta do dia a dia é um <b>Usuário padrão</b>, e alguém de confiança guarda a senha de uma conta de administrador separada. Crie uma em <span class="path">Configurações &gt; Contas &gt; Outros usuários &gt; Adicionar conta</span> e depois mude ali o tipo da sua própria conta para Usuário padrão.</li>
-          <li><b>Eu:</b> não precisa mudar nada. Você poderia forçar o fechamento do PCBricker, mas cada vez que fizer isso fica registrado e aparece na tela de bloqueio.</li>
+          <li><b>Eu:</b> não precisa mudar nada. Assim é mais fácil de burlar, mas as tentativas ficam registradas e aparecem na tela de bloqueio.</li>
         </ul>
       </li>
       <li>
         <b>Desative o Smart App Control</b>
         <p>O Smart App Control bloqueia todos os apps sem assinatura, sem exceção, então precisa estar desativado. Abra <span class="path">Iniciar &gt; Segurança do Windows &gt; Controle de aplicativos e do navegador &gt; Configurações do Smart App Control</span> e escolha <b>Desativado</b>. Se já estiver desativado, pule este passo.</p>
-        <p>Desativá-lo deixa o Windows menos rígido com apps desconhecidos em geral. Em versões mais antigas do Windows 11, não dava para reativá-lo sem redefinir o Windows; com atualizações recentes dá, mas o PCBricker não funciona enquanto ele está ativado. Este passo deixa de existir quando o PCBricker for assinado.</p>
+        <p>Desativá-lo deixa o Windows menos rígido com apps desconhecidos em geral. Em versões mais antigas do Windows 11, não dava para reativá-lo sem redefinir o Windows; com atualizações recentes dá. Deixe-o desativado enquanto usar o PCBricker. Este passo deixa de existir quando o PCBricker for assinado.</p>
       </li>
       <li>
         <b>Baixe o instalador</b>
@@ -213,11 +213,9 @@
       <thead><tr><th>O quê</th><th>PCBricker beta</th></tr></thead>
       <tbody>
         <tr><td>Testes</td><td>Muito menos testado que o MacBricker. Trate cada bloqueio como algo que pode falhar, e avise a gente quando isso acontecer.</td></tr>
-        <tr><td>Assinatura de código</td><td>Sem assinatura de código: o Smart App Control precisa estar desativado e o SmartScreen avisa na instalação. O MacBricker só precisa de um "Abrir Mesmo Assim".</td></tr>
-        <tr><td>Navegadores</td><td>Só Chrome, Edge e Opera podem ser lidos. Durante o horário inteligente, qualquer outro navegador (Firefox, Brave, Vivaldi e outros) conta como distração. As barras de endereço são lidas pela interface de acessibilidade do Windows, que pode falhar em alguns estados do navegador; nesse caso, pedimos que você explique.</td></tr>
-        <tr><td>Ctrl+Alt+Del</td><td>Nenhum app consegue bloqueá-lo. Durante um bloqueio, Gerenciador de Tarefas, Bloquear e Trocar usuário saem do menu, mas Sair continua (o bloqueio volta quando você entra de novo). Você pode optar por deixar o Gerenciador de Tarefas disponível.</td></tr>
-        <tr><td>Contas de administrador</td><td>Um administrador pode desfazer qualquer coisa, como no Mac. No Windows é mais comum que as contas do dia a dia sejam de administrador, então, se você mesmo guarda a senha, burlar o bloqueio fica registrado em vez de ser impedido.</td></tr>
-        <tr><td>Bloqueio inteligente</td><td>A parte que verifica o que você está fazendo é executada com o seu usuário. Alguém com conhecimento técnico poderia enganar o bloqueio inteligente (não o bloqueio de sono, que funciona como parte do Windows).</td></tr>
+        <tr><td>Assinatura de código</td><td>Ainda sem assinatura de código, então o Windows avisa na instalação. Os passos de instalação mostram o que você vai ver. O MacBricker só precisa de um "Abrir Mesmo Assim".</td></tr>
+        <tr><td>Navegadores</td><td>O bloqueio inteligente funciona com Chrome, Edge e Opera. Durante o horário inteligente, qualquer outro navegador conta como distração. Se ele não conseguir identificar o que você está fazendo, pede que você explique.</td></tr>
+        <tr><td>Burlar o bloqueio</td><td>Como o MacBricker, ele não é invencível, e no Windows é um pouco mais fácil de burlar. Quem tem a senha de administrador, ou conhecimento técnico suficiente, consegue passar por ele, então funciona melhor se alguém de confiança guardar essa senha. O bloqueio inteligente é mais fácil de enganar que o bloqueio de sono.</td></tr>
         <tr><td>Versões do Windows</td><td>Somente Windows 11. Nem Windows 10, nem Windows no modo S.</td></tr>
         <tr><td>Tamanho</td><td>Cerca de 54 MB para baixar, contra 6 MB do MacBricker, porque traz sua própria cópia do .NET.</td></tr>
       </tbody>

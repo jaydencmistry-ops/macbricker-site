@@ -990,14 +990,14 @@
  "zh": "睡眠锁定"
 },
 {
- "en": "Covers every display at the hours you choose. It runs as part of Windows, so ending it in Task Manager doesn't work, and trying too often signs you out.",
- "de": "Verdeckt zu deinen Zeiten alle Bildschirme. Sie läuft als Teil von Windows, deshalb hilft es nicht, sie im Task-Manager zu beenden, und wer es zu oft versucht, wird abgemeldet.",
- "es": "Cubre todas las pantallas a las horas que elijas. Funciona como parte de Windows, así que terminarlo en el Administrador de tareas no sirve, y si lo intentas demasiadas veces se cierra tu sesión.",
- "fr": "Couvre tous les écrans aux heures que vous choisissez. Il fonctionne comme un élément de Windows : l’arrêter dans le Gestionnaire des tâches ne sert à rien, et trop d’essais ferment votre session.",
- "it": "Copre tutti gli schermi negli orari che scegli. Funziona come parte di Windows, quindi terminarlo in Gestione attività non serve, e se ci provi troppe volte vieni disconnesso.",
- "pl": "Zasłania wszystkie ekrany w wybranych godzinach. Działa jako część Windows, więc zakończenie jej w Menedżerze zadań nic nie daje, a zbyt częste próby kończą się wylogowaniem.",
- "pt-br": "Cobre todas as telas nos horários que você escolher. Funciona como parte do Windows, então encerrá-lo no Gerenciador de Tarefas não adianta, e tentar vezes demais desconecta você.",
- "zh": "在你选定的时段遮住每一块屏幕。它作为 Windows 的一部分运行，所以在任务管理器中结束它没有用，尝试次数过多还会让你被注销。"
+ "en": "Covers every display at the hours you choose. It runs as part of Windows, so closing it doesn't work, and trying too often signs you out.",
+ "de": "Verdeckt zu deinen Zeiten alle Bildschirme. Sie läuft als Teil von Windows, deshalb hilft Schließen nicht, und wer es zu oft versucht, wird abgemeldet.",
+ "es": "Cubre todas las pantallas a las horas que elijas. Funciona como parte de Windows, así que cerrarlo no sirve, y si lo intentas demasiadas veces se cierra tu sesión.",
+ "fr": "Couvre tous les écrans aux heures que vous choisissez. Il fonctionne comme un élément de Windows : le fermer ne sert à rien, et trop d’essais ferment votre session.",
+ "it": "Copre tutti gli schermi negli orari che scegli. Funziona come parte di Windows, quindi chiuderlo non serve, e se ci provi troppe volte vieni disconnesso.",
+ "pl": "Zasłania wszystkie ekrany w wybranych godzinach. Działa jako część Windows, więc zamykanie jej nic nie daje, a zbyt częste próby kończą się wylogowaniem.",
+ "pt-br": "Cobre todas as telas nos horários que você escolher. Funciona como parte do Windows, então fechá-lo não adianta, e tentar vezes demais desconecta você.",
+ "zh": "在你选定的时段遮住每一块屏幕。它作为 Windows 的一部分运行，所以关掉它没有用，尝试次数过多还会让你被注销。"
 },
 {
  "en": "Smart block",
@@ -1100,14 +1100,14 @@
  "zh": "<0>别人</0>（更难绕过）：你的日常账户是<1>标准用户</1>，由你信任的人保管另一个管理员账户的密码。在<2>设置 > 账户 > 其他用户 > 添加账户</2>中创建一个，然后在那里把你自己的账户类型改为标准用户。"
 },
 {
- "en": "<0>Me:</0> nothing to change. You could force PCBricker closed, but every time you do it's recorded and shown on the block screen.",
- "de": "<0>Ich:</0> Du musst nichts ändern. Du könntest PCBricker gewaltsam schließen, aber jedes Mal wird das aufgezeichnet und auf dem Sperrbildschirm angezeigt.",
- "es": "<0>Yo:</0> no hay que cambiar nada. Podrías cerrar PCBricker a la fuerza, pero cada vez que lo hagas queda registrado y se muestra en la pantalla de bloqueo.",
- "fr": "<0>Moi :</0> rien à changer. Vous pourriez fermer PCBricker de force, mais chaque fois, c’est enregistré et affiché sur l’écran de blocage.",
- "it": "<0>Io:</0> non devi cambiare niente. Potresti forzare la chiusura di PCBricker, ma ogni volta viene registrato e mostrato nella schermata di blocco.",
- "pl": "<0>Ja:</0> nic nie trzeba zmieniać. Możesz wymusić zamknięcie PCBrickera, ale za każdym razem zostanie to zapisane i pokazane na ekranie blokady.",
- "pt-br": "<0>Eu:</0> não precisa mudar nada. Você poderia forçar o fechamento do PCBricker, mas cada vez que fizer isso fica registrado e aparece na tela de bloqueio.",
- "zh": "<0>我自己：</0>无需更改。你可以强行关闭 PCBricker，但每次都会被记录下来，并显示在锁定画面上。"
+ "en": "<0>Me:</0> nothing to change. It's easier to get round this way, but attempts are recorded and shown on the block screen.",
+ "de": "<0>Ich:</0> Du musst nichts ändern. So lässt sich PCBricker leichter umgehen, aber Versuche werden aufgezeichnet und auf dem Sperrbildschirm angezeigt.",
+ "es": "<0>Yo:</0> no hay que cambiar nada. Así es más fácil saltárselo, pero los intentos quedan registrados y se muestran en la pantalla de bloqueo.",
+ "fr": "<0>Moi :</0> rien à changer. C’est plus facile à contourner ainsi, mais les tentatives sont enregistrées et affichées sur l’écran de blocage.",
+ "it": "<0>Io:</0> non devi cambiare niente. Così è più facile da aggirare, ma i tentativi vengono registrati e mostrati nella schermata di blocco.",
+ "pl": "<0>Ja:</0> nic nie trzeba zmieniać. W ten sposób łatwiej go obejść, ale próby są zapisywane i pokazywane na ekranie blokady.",
+ "pt-br": "<0>Eu:</0> não precisa mudar nada. Assim é mais fácil de burlar, mas as tentativas ficam registradas e aparecem na tela de bloqueio.",
+ "zh": "<0>我自己：</0>无需更改。这样更容易绕过，但绕过的尝试会被记录下来，并显示在锁定画面上。"
 },
 {
  "en": "Turn off Smart App Control",
@@ -1130,14 +1130,14 @@
  "zh": "智能应用控制会阻止所有未签名的应用，而且无法绕过，所以必须关闭。打开<0>开始 > Windows 安全中心 > 应用和浏览器控制 > 智能应用控制设置</0>，然后选择<1>关闭</1>。如果已经关闭，请跳过此步。"
 },
 {
- "en": "Turning it off makes Windows less strict about unknown apps in general. On older Windows 11 versions it couldn't be turned back on without resetting Windows; recent updates let you turn it back on, but PCBricker won't run while it's on. This step goes away once PCBricker is signed.",
- "de": "Ohne diese Funktion ist Windows bei unbekannten Apps allgemein weniger streng. In älteren Versionen von Windows 11 ließ sie sich nur nach einem Zurücksetzen von Windows wieder einschalten. Nach neueren Updates geht das, aber PCBricker läuft nicht, solange sie an ist. Dieser Schritt entfällt, sobald PCBricker signiert ist.",
- "es": "Al desactivarlo, Windows es menos estricto con las apps desconocidas en general. En versiones antiguas de Windows 11 no se podía volver a activar sin restablecer Windows; las actualizaciones recientes sí lo permiten, pero PCBricker no funciona mientras está activado. Este paso desaparecerá cuando PCBricker esté firmado.",
- "fr": "Une fois désactivé, Windows est moins strict avec les apps inconnues en général. Sur d’anciennes versions de Windows 11, on ne pouvait pas le réactiver sans réinitialiser Windows ; les mises à jour récentes le permettent, mais PCBricker ne fonctionne pas tant qu’il est activé. Cette étape disparaîtra quand PCBricker sera signé.",
- "it": "Disattivandolo, Windows diventa in generale meno severo con le app sconosciute. Nelle versioni meno recenti di Windows 11 non si poteva riattivare senza reimpostare Windows; con gli aggiornamenti recenti si può, ma PCBricker non funziona mentre è attivo. Questo passo sparirà quando PCBricker sarà firmato.",
- "pl": "Po wyłączeniu Windows jest ogólnie mniej rygorystyczny wobec nieznanych aplikacji. W starszych wersjach Windows 11 nie dało się włączyć tego z powrotem bez resetowania Windows; po ostatnich aktualizacjach się da, ale PCBricker nie działa, gdy ta funkcja jest włączona. Ten krok zniknie, gdy PCBricker będzie podpisany.",
- "pt-br": "Desativá-lo deixa o Windows menos rígido com apps desconhecidos em geral. Em versões mais antigas do Windows 11, não dava para reativá-lo sem redefinir o Windows; com atualizações recentes dá, mas o PCBricker não funciona enquanto ele está ativado. Este passo deixa de existir quando o PCBricker for assinado.",
- "zh": "关闭后，Windows 对未知应用的限制总体上会放宽。在较早的 Windows 11 版本中，不重置 Windows 就无法重新开启；最近的更新允许重新开启，但开启时 PCBricker 无法运行。等 PCBricker 完成签名后，就不再需要这一步。"
+ "en": "Turning it off makes Windows less strict about unknown apps in general. On older Windows 11 versions it couldn't be turned back on without resetting Windows; recent updates let you turn it back on. Leave it off while you use PCBricker. This step goes away once PCBricker is signed.",
+ "de": "Ohne diese Funktion ist Windows bei unbekannten Apps allgemein weniger streng. In älteren Versionen von Windows 11 ließ sie sich nur nach einem Zurücksetzen von Windows wieder einschalten. Nach neueren Updates geht das. Lass sie aus, solange du PCBricker benutzt. Dieser Schritt entfällt, sobald PCBricker signiert ist.",
+ "es": "Al desactivarlo, Windows es menos estricto con las apps desconocidas en general. En versiones antiguas de Windows 11 no se podía volver a activar sin restablecer Windows; las actualizaciones recientes sí lo permiten. Déjalo desactivado mientras uses PCBricker. Este paso desaparecerá cuando PCBricker esté firmado.",
+ "fr": "Une fois désactivé, Windows est moins strict avec les apps inconnues en général. Sur d’anciennes versions de Windows 11, on ne pouvait pas le réactiver sans réinitialiser Windows ; les mises à jour récentes le permettent. Laissez-le désactivé tant que vous utilisez PCBricker. Cette étape disparaîtra quand PCBricker sera signé.",
+ "it": "Disattivandolo, Windows diventa in generale meno severo con le app sconosciute. Nelle versioni meno recenti di Windows 11 non si poteva riattivare senza reimpostare Windows; con gli aggiornamenti recenti si può. Lascialo disattivato finché usi PCBricker. Questo passo sparirà quando PCBricker sarà firmato.",
+ "pl": "Po wyłączeniu Windows jest ogólnie mniej rygorystyczny wobec nieznanych aplikacji. W starszych wersjach Windows 11 nie dało się włączyć tego z powrotem bez resetowania Windows; po ostatnich aktualizacjach się da. Nie włączaj tego, dopóki używasz PCBrickera. Ten krok zniknie, gdy PCBricker będzie podpisany.",
+ "pt-br": "Desativá-lo deixa o Windows menos rígido com apps desconhecidos em geral. Em versões mais antigas do Windows 11, não dava para reativá-lo sem redefinir o Windows; com atualizações recentes dá. Deixe-o desativado enquanto usar o PCBricker. Este passo deixa de existir quando o PCBricker for assinado.",
+ "zh": "关闭后，Windows 对未知应用的限制总体上会放宽。在较早的 Windows 11 版本中，不重置 Windows 就无法重新开启；最近的更新允许重新开启。使用 PCBricker 期间请保持关闭。等 PCBricker 完成签名后，就不再需要这一步。"
 },
 {
  "en": "Download the installer",
@@ -1320,14 +1320,14 @@
  "zh": "签名"
 },
 {
- "en": "Not code signed: Smart App Control has to be off and SmartScreen warns on install. MacBricker only needs one \"Open Anyway\".",
- "de": "Nicht signiert: Smart App Control muss aus sein, und SmartScreen warnt bei der Installation. MacBricker braucht nur einmal „Dennoch öffnen“.",
- "es": "Sin firma de código: hay que desactivar Smart App Control y SmartScreen avisa al instalar. MacBricker solo necesita un «Abrir igualmente».",
- "fr": "Code non signé : Smart App Control doit être désactivé et SmartScreen avertit à l’installation. MacBricker ne demande qu’un « Ouvrir quand même ».",
- "it": "Senza firma digitale: Smart App Control deve essere disattivato e SmartScreen avvisa durante l'installazione. A MacBricker basta un \"Apri comunque\".",
- "pl": "Brak podpisu cyfrowego: Smart App Control musi być wyłączone, a SmartScreen ostrzega przy instalacji. MacBricker wymaga tylko jednego „Otwórz mimo to”.",
- "pt-br": "Sem assinatura de código: o Smart App Control precisa estar desativado e o SmartScreen avisa na instalação. O MacBricker só precisa de um \"Abrir Mesmo Assim\".",
- "zh": "没有代码签名：必须关闭智能应用控制，安装时 SmartScreen 也会警告。MacBricker 只需要点一次“仍要打开”。"
+ "en": "Not code signed yet, so Windows warns you when you install it. The install steps show what you'll see. MacBricker only needs one \"Open Anyway\".",
+ "de": "Noch nicht signiert, deshalb warnt Windows bei der Installation. Was du dabei siehst, steht in den Installationsschritten. MacBricker braucht nur einmal „Dennoch öffnen“.",
+ "es": "Todavía sin firma de código, así que Windows avisa al instalarlo. Los pasos de instalación muestran lo que verás. MacBricker solo necesita un «Abrir igualmente».",
+ "fr": "Code pas encore signé : Windows vous avertit donc à l’installation. Les étapes d’installation montrent ce que vous verrez. MacBricker ne demande qu’un « Ouvrir quand même ».",
+ "it": "Non ancora firmato digitalmente, quindi Windows ti avvisa durante l'installazione. I passaggi di installazione mostrano cosa vedrai. A MacBricker basta un \"Apri comunque\".",
+ "pl": "Nie ma jeszcze podpisu cyfrowego, więc Windows ostrzega przy instalacji. Kroki instalacji pokazują, co zobaczysz. MacBricker wymaga tylko jednego „Otwórz mimo to”.",
+ "pt-br": "Ainda sem assinatura de código, então o Windows avisa na instalação. Os passos de instalação mostram o que você vai ver. O MacBricker só precisa de um \"Abrir Mesmo Assim\".",
+ "zh": "尚未进行代码签名，所以安装时 Windows 会警告你。安装步骤会说明你将看到什么。MacBricker 只需要点一次“仍要打开”。"
 },
 {
  "en": "Browsers",
@@ -1340,64 +1340,34 @@
  "zh": "浏览器"
 },
 {
- "en": "Only Chrome, Edge and Opera can be read. During smart hours any other browser (Firefox, Brave, Vivaldi, and so on) counts as off task. Address bars are read through Windows' accessibility interface, which can miss in some browser states; then you're asked to explain.",
- "de": "Nur Chrome, Edge und Opera können gelesen werden. In den smarten Zeiten zählt jeder andere Browser (Firefox, Brave, Vivaldi und so weiter) als Ablenkung. Adressleisten werden über die Barrierefreiheits-Schnittstelle von Windows gelesen. In manchen Browserzuständen klappt das nicht, dann wirst du um eine Erklärung gebeten.",
- "es": "Solo se pueden leer Chrome, Edge y Opera. Durante el horario inteligente, cualquier otro navegador (Firefox, Brave, Vivaldi, etc.) cuenta como distracción. Las barras de direcciones se leen con la interfaz de accesibilidad de Windows, que puede fallar en algunos estados del navegador; entonces se te pide una explicación.",
- "fr": "Seuls Chrome, Edge et Opera peuvent être lus. Pendant les heures intelligentes, tout autre navigateur (Firefox, Brave, Vivaldi, etc.) compte comme une distraction. Les barres d’adresse sont lues par l’interface d’accessibilité de Windows, qui échoue dans certains états du navigateur ; on vous demande alors de vous expliquer.",
- "it": "Si possono leggere solo Chrome, Edge e Opera. Durante le ore intelligenti qualsiasi altro browser (Firefox, Brave, Vivaldi e così via) conta come distrazione. Le barre degli indirizzi vengono lette tramite l'interfaccia di accessibilità di Windows, che a volte può non riuscirci; in quel caso ti viene chiesta una spiegazione.",
- "pl": "Odczytać można tylko Chrome, Edge i Operę. W inteligentnych godzinach każda inna przeglądarka (Firefox, Brave, Vivaldi i tak dalej) liczy się jako rozproszenie. Paski adresu są odczytywane przez interfejs ułatwień dostępu Windows, który czasem może zawieść; wtedy poprosimy Cię o wyjaśnienie.",
- "pt-br": "Só Chrome, Edge e Opera podem ser lidos. Durante o horário inteligente, qualquer outro navegador (Firefox, Brave, Vivaldi e outros) conta como distração. As barras de endereço são lidas pela interface de acessibilidade do Windows, que pode falhar em alguns estados do navegador; nesse caso, pedimos que você explique.",
- "zh": "只能读取 Chrome、Edge 和 Opera。在智能时段，任何其他浏览器（Firefox、Brave、Vivaldi 等）都算走神。地址栏通过 Windows 的辅助功能接口读取，在某些浏览器状态下可能读取不到；这时会请你说明情况。"
+ "en": "Smart block works with Chrome, Edge and Opera. During smart hours any other browser counts as off task. If it can't tell what you're on, it asks you to explain.",
+ "de": "Die smarte Sperre funktioniert mit Chrome, Edge und Opera. In den smarten Zeiten zählt jeder andere Browser als Ablenkung. Wenn sie nicht erkennt, was du gerade machst, bittet sie dich um eine Erklärung.",
+ "es": "El bloqueo inteligente funciona con Chrome, Edge y Opera. Durante el horario inteligente, cualquier otro navegador cuenta como distracción. Si no puede saber qué estás haciendo, te pide una explicación.",
+ "fr": "Le blocage intelligent fonctionne avec Chrome, Edge et Opera. Pendant les heures intelligentes, tout autre navigateur compte comme une distraction. S’il n’arrive pas à savoir ce que vous faites, il vous demande de l’expliquer.",
+ "it": "Il blocco intelligente funziona con Chrome, Edge e Opera. Durante le ore intelligenti qualsiasi altro browser conta come distrazione. Se non riesce a capire cosa stai facendo, ti chiede una spiegazione.",
+ "pl": "Inteligentna blokada działa z Chrome, Edge i Operą. W inteligentnych godzinach każda inna przeglądarka liczy się jako rozproszenie. Jeśli nie może rozpoznać, co robisz, prosi Cię o wyjaśnienie.",
+ "pt-br": "O bloqueio inteligente funciona com Chrome, Edge e Opera. Durante o horário inteligente, qualquer outro navegador conta como distração. Se ele não conseguir identificar o que você está fazendo, pede que você explique.",
+ "zh": "智能锁定支持 Chrome、Edge 和 Opera。在智能时段，任何其他浏览器都算走神。如果它无法判断你在做什么，会请你说明情况。"
 },
 {
- "en": "Ctrl+Alt+Del",
- "de": "Ctrl+Alt+Del",
- "es": "Ctrl+Alt+Del",
- "fr": "Ctrl+Alt+Del",
- "it": "Ctrl+Alt+Del",
- "pl": "Ctrl+Alt+Del",
- "pt-br": "Ctrl+Alt+Del",
- "zh": "Ctrl+Alt+Del"
+ "en": "Getting round it",
+ "de": "Umgehen",
+ "es": "Saltárselo",
+ "fr": "Le contourner",
+ "it": "Aggirarlo",
+ "pl": "Obchodzenie",
+ "pt-br": "Burlar o bloqueio",
+ "zh": "绕过锁定"
 },
 {
- "en": "No app can block it. During a block Task Manager, Lock and Switch user are taken off its menu, but Sign out stays (the block is back when you sign in). You can choose to leave Task Manager available.",
- "de": "Keine App kann das blockieren. Während einer Sperre verschwinden Task-Manager, Sperren und Benutzer wechseln aus dem Menü, aber Abmelden bleibt (die Sperre ist wieder da, wenn du dich anmeldest). Du kannst den Task-Manager auf Wunsch verfügbar lassen.",
- "es": "Ninguna app puede bloquearlo. Durante un bloqueo desaparecen de su menú el Administrador de tareas, Bloquear y Cambiar de usuario, pero sigue Cerrar sesión (el bloqueo vuelve cuando inicias sesión). Si quieres, puedes dejar disponible el Administrador de tareas.",
- "fr": "Aucune app ne peut le bloquer. Pendant un blocage, Gestionnaire des tâches, Verrouiller et Changer d’utilisateur disparaissent de son menu, mais Se déconnecter reste (le blocage revient quand vous vous reconnectez). Vous pouvez choisir de laisser le Gestionnaire des tâches disponible.",
- "it": "Nessuna app può bloccarlo. Durante un blocco, Gestione attività, Blocca e Cambia utente vengono tolti dal suo menu, ma Disconnetti resta (il blocco ritorna quando accedi di nuovo). Puoi scegliere di lasciare disponibile Gestione attività.",
- "pl": "Żadna aplikacja nie może tego zablokować. Podczas blokady z menu znikają Menedżer zadań, Zablokuj i Przełącz użytkownika, ale Wyloguj zostaje (blokada wraca po zalogowaniu). Możesz zdecydować, żeby Menedżer zadań był dostępny.",
- "pt-br": "Nenhum app consegue bloqueá-lo. Durante um bloqueio, Gerenciador de Tarefas, Bloquear e Trocar usuário saem do menu, mas Sair continua (o bloqueio volta quando você entra de novo). Você pode optar por deixar o Gerenciador de Tarefas disponível.",
- "zh": "任何应用都无法阻止它。锁定期间，任务管理器、锁定和切换用户会从菜单中移除，但注销仍然保留（重新登录后锁定会继续）。你可以选择保留任务管理器。"
-},
-{
- "en": "Administrator accounts",
- "de": "Administratorkonten",
- "es": "Cuentas de administrador",
- "fr": "Comptes administrateur",
- "it": "Account amministratore",
- "pl": "Konta administratora",
- "pt-br": "Contas de administrador",
- "zh": "管理员账户"
-},
-{
- "en": "An administrator can undo anything, as on the Mac. On Windows it's more common for everyday accounts to be administrators, so if you keep the password yourself, getting round it is recorded rather than stopped.",
- "de": "Ein Administrator kann alles rückgängig machen, wie auf dem Mac. Unter Windows sind Alltagskonten häufiger Administratoren. Wenn du das Kennwort selbst hast, wird das Umgehen deshalb aufgezeichnet statt verhindert.",
- "es": "Un administrador puede deshacerlo todo, igual que en el Mac. En Windows es más habitual que las cuentas de diario sean de administrador, así que si guardas tú la contraseña, saltárselo queda registrado en vez de impedirse.",
- "fr": "Un administrateur peut tout annuler, comme sur le Mac. Sous Windows, les comptes de tous les jours sont plus souvent administrateurs : si vous gardez vous-même le mot de passe, tout contournement est donc enregistré plutôt qu’empêché.",
- "it": "Un amministratore può annullare qualsiasi cosa, come sul Mac. Su Windows è più comune che gli account di tutti i giorni siano amministratori, quindi se tieni tu la password, aggirarlo viene registrato anziché impedito.",
- "pl": "Administrator może cofnąć wszystko, tak jak na Macu. W Windows codzienne konta częściej są kontami administratora, więc jeśli hasło jest u Ciebie, obejście blokady jest zapisywane, a nie uniemożliwiane.",
- "pt-br": "Um administrador pode desfazer qualquer coisa, como no Mac. No Windows é mais comum que as contas do dia a dia sejam de administrador, então, se você mesmo guarda a senha, burlar o bloqueio fica registrado em vez de ser impedido.",
- "zh": "和 Mac 上一样，管理员可以撤销任何设置。在 Windows 上，日常账户更常是管理员账户，所以如果你自己保管密码，绕过锁定的行为会被记录，而不是被阻止。"
-},
-{
- "en": "The part that checks what you're on runs as you. Someone technical could fool smart block (not the sleep block, which runs as part of Windows).",
- "de": "Der Teil, der prüft, was du gerade machst, läuft unter deinem Konto. Wer sich auskennt, könnte die smarte Sperre austricksen (nicht die Schlafsperre, die als Teil von Windows läuft).",
- "es": "La parte que comprueba lo que estás haciendo se ejecuta con tu usuario. Alguien con conocimientos técnicos podría engañar al bloqueo inteligente (no al bloqueo de sueño, que funciona como parte de Windows).",
- "fr": "La partie qui vérifie ce que vous faites s’exécute avec votre compte. Quelqu’un de calé pourrait tromper le blocage intelligent (pas le blocage sommeil, qui fonctionne comme un élément de Windows).",
- "it": "La parte che controlla cosa stai facendo viene eseguita con il tuo utente. Una persona esperta potrebbe ingannare il blocco intelligente (non il blocco sonno, che funziona come parte di Windows).",
- "pl": "Część, która sprawdza, co robisz, działa na Twoim koncie. Ktoś z wiedzą techniczną mógłby oszukać inteligentną blokadę (ale nie blokadę snu, która działa jako część Windows).",
- "pt-br": "A parte que verifica o que você está fazendo é executada com o seu usuário. Alguém com conhecimento técnico poderia enganar o bloqueio inteligente (não o bloqueio de sono, que funciona como parte do Windows).",
- "zh": "检查你在做什么的部分以你的用户身份运行。懂技术的人可能骗过智能锁定（但骗不过睡眠锁定，它作为 Windows 的一部分运行）。"
+ "en": "Like MacBricker, it isn't unbeatable, and it's a little easier to get round on Windows. Anyone with the administrator password, or enough technical know-how, can get past it, so it works best if someone you trust keeps that password. Smart block is easier to fool than the sleep block.",
+ "de": "Wie MacBricker ist es nicht unschlagbar, und unter Windows lässt es sich etwas leichter umgehen. Wer das Administratorkennwort oder genug technisches Wissen hat, kommt daran vorbei. Am besten funktioniert es deshalb, wenn eine Person deines Vertrauens das Kennwort hat. Die smarte Sperre lässt sich leichter austricksen als die Schlafsperre.",
+ "es": "Como MacBricker, no es invencible, y en Windows es un poco más fácil saltárselo. Quien tenga la contraseña de administrador, o suficientes conocimientos técnicos, puede conseguirlo, así que funciona mejor si esa contraseña la guarda alguien de confianza. El bloqueo inteligente es más fácil de engañar que el bloqueo de sueño.",
+ "fr": "Comme MacBricker, il n’est pas imbattable, et il est un peu plus facile à contourner sous Windows. Toute personne qui a le mot de passe administrateur, ou assez de connaissances techniques, peut y arriver : il marche donc mieux si quelqu’un de confiance garde ce mot de passe. Le blocage intelligent est plus facile à tromper que le blocage sommeil.",
+ "it": "Come MacBricker, non è invincibile, e su Windows è un po' più facile da aggirare. Chi ha la password di amministratore, o abbastanza competenze tecniche, può riuscirci, quindi funziona meglio se quella password la tiene una persona di fiducia. Il blocco intelligente è più facile da ingannare del blocco sonno.",
+ "pl": "Tak jak MacBricker, nie jest nie do pokonania, a w Windows trochę łatwiej go obejść. Każdy, kto ma hasło administratora albo wystarczającą wiedzę techniczną, może to zrobić, więc najlepiej działa, gdy hasło trzyma zaufana osoba. Inteligentną blokadę łatwiej oszukać niż blokadę snu.",
+ "pt-br": "Como o MacBricker, ele não é invencível, e no Windows é um pouco mais fácil de burlar. Quem tem a senha de administrador, ou conhecimento técnico suficiente, consegue passar por ele, então funciona melhor se alguém de confiança guardar essa senha. O bloqueio inteligente é mais fácil de enganar que o bloqueio de sono.",
+ "zh": "和 MacBricker 一样，它并非牢不可破，而且在 Windows 上更容易绕过一些。拥有管理员密码或足够技术知识的人都能绕过它，所以最好由你信任的人保管该密码。智能锁定比睡眠锁定更容易被骗过。"
 },
 {
  "en": "Windows versions",

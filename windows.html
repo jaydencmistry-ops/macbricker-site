@@ -162,7 +162,7 @@
     <p class="label">What's the same</p>
     <h2>Everything that makes MacBricker work.</h2>
     <div class="grid">
-      <div class="card"><span class="dot" style="background:var(--sleep)"></span><h3>Sleep block</h3><p>Covers every display at the hours you choose. It runs as part of Windows, so ending it in Task Manager doesn't work, and trying too often signs you out.</p></div>
+      <div class="card"><span class="dot" style="background:var(--sleep)"></span><h3>Sleep block</h3><p>Covers every display at the hours you choose. It runs as part of Windows, so closing it doesn't work, and trying too often signs you out.</p></div>
       <div class="card"><span class="dot" style="background:var(--smart)"></span><h3>Smart block</h3><p>AI checks what's in front about once a minute against your goals. Drift off task and you get a 5 minute warning, then a 10 minute lock. Works with a Claude or a ChatGPT API key. For people aged 18 or over.</p></div>
       <div class="card"><span class="dot" style="background:var(--free)"></span><h3>Time off</h3><p>Ask the AI for free time or to lift one sleep block. It decides if the reason is fair, within hard limits set in code.</p></div>
     </div>
@@ -178,13 +178,13 @@
         <p>Start &gt; Settings &gt; System &gt; About should say Windows 11. Setup will ask <b>who has the administrator password</b>, so decide that now:</p>
         <ul>
           <li><b>Someone else</b> (harder to get round): your everyday account is a <b>Standard user</b>, and someone you trust keeps the password of a separate administrator account. Make one in <span class="path">Settings &gt; Accounts &gt; Other users &gt; Add account</span>, then change your own account's type to Standard user there.</li>
-          <li><b>Me:</b> nothing to change. You could force PCBricker closed, but every time you do it's recorded and shown on the block screen.</li>
+          <li><b>Me:</b> nothing to change. It's easier to get round this way, but attempts are recorded and shown on the block screen.</li>
         </ul>
       </li>
       <li>
         <b>Turn off Smart App Control</b>
         <p>Smart App Control blocks every app that isn't signed, with no way past it, so it has to be off. Open <span class="path">Start &gt; Windows Security &gt; App &amp; browser control &gt; Smart App Control settings</span> and choose <b>Off</b>. If it already says Off, skip this.</p>
-        <p>Turning it off makes Windows less strict about unknown apps in general. On older Windows 11 versions it couldn't be turned back on without resetting Windows; recent updates let you turn it back on, but PCBricker won't run while it's on. This step goes away once PCBricker is signed.</p>
+        <p>Turning it off makes Windows less strict about unknown apps in general. On older Windows 11 versions it couldn't be turned back on without resetting Windows; recent updates let you turn it back on. Leave it off while you use PCBricker. This step goes away once PCBricker is signed.</p>
       </li>
       <li>
         <b>Download the installer</b>
@@ -215,11 +215,9 @@
       <thead><tr><th>What</th><th>PCBricker beta</th></tr></thead>
       <tbody>
         <tr><td>Testing</td><td>Far less tested than MacBricker. Treat every block as something that might not hold, and tell us when it doesn't.</td></tr>
-        <tr><td>Signing</td><td>Not code signed: Smart App Control has to be off and SmartScreen warns on install. MacBricker only needs one "Open Anyway".</td></tr>
-        <tr><td>Browsers</td><td>Only Chrome, Edge and Opera can be read. During smart hours any other browser (Firefox, Brave, Vivaldi, and so on) counts as off task. Address bars are read through Windows' accessibility interface, which can miss in some browser states; then you're asked to explain.</td></tr>
-        <tr><td>Ctrl+Alt+Del</td><td>No app can block it. During a block Task Manager, Lock and Switch user are taken off its menu, but Sign out stays (the block is back when you sign in). You can choose to leave Task Manager available.</td></tr>
-        <tr><td>Administrator accounts</td><td>An administrator can undo anything, as on the Mac. On Windows it's more common for everyday accounts to be administrators, so if you keep the password yourself, getting round it is recorded rather than stopped.</td></tr>
-        <tr><td>Smart block</td><td>The part that checks what you're on runs as you. Someone technical could fool smart block (not the sleep block, which runs as part of Windows).</td></tr>
+        <tr><td>Signing</td><td>Not code signed yet, so Windows warns you when you install it. The install steps show what you'll see. MacBricker only needs one "Open Anyway".</td></tr>
+        <tr><td>Browsers</td><td>Smart block works with Chrome, Edge and Opera. During smart hours any other browser counts as off task. If it can't tell what you're on, it asks you to explain.</td></tr>
+        <tr><td>Getting round it</td><td>Like MacBricker, it isn't unbeatable, and it's a little easier to get round on Windows. Anyone with the administrator password, or enough technical know-how, can get past it, so it works best if someone you trust keeps that password. Smart block is easier to fool than the sleep block.</td></tr>
         <tr><td>Windows versions</td><td>Windows 11 only. Not Windows 10, and not Windows in S mode.</td></tr>
         <tr><td>Size</td><td>About 54 MB to download, against MacBricker's 6 MB, because it carries its own copy of .NET.</td></tr>
       </tbody>

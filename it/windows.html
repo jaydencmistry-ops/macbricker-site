@@ -160,7 +160,7 @@
     <p class="label">Cosa è uguale</p>
     <h2>Tutto ciò che fa funzionare MacBricker.</h2>
     <div class="grid">
-      <div class="card"><span class="dot" style="background:var(--sleep)"></span><h3>Blocco sonno</h3><p>Copre tutti gli schermi negli orari che scegli. Funziona come parte di Windows, quindi terminarlo in Gestione attività non serve, e se ci provi troppe volte vieni disconnesso.</p></div>
+      <div class="card"><span class="dot" style="background:var(--sleep)"></span><h3>Blocco sonno</h3><p>Copre tutti gli schermi negli orari che scegli. Funziona come parte di Windows, quindi chiuderlo non serve, e se ci provi troppe volte vieni disconnesso.</p></div>
       <div class="card"><span class="dot" style="background:var(--smart)"></span><h3>Blocco intelligente</h3><p>L'IA confronta ciò che hai in primo piano con i tuoi obiettivi circa una volta al minuto. Se ti distrai ricevi un avviso di 5 minuti, poi un blocco di 10 minuti. Funziona con una chiave API di Claude o di ChatGPT. Per chi ha almeno 18 anni.</p></div>
       <div class="card"><span class="dot" style="background:var(--free)"></span><h3>Pausa</h3><p>Chiedi all'IA del tempo libero o di togliere un blocco sonno. Decide se il motivo è valido, entro limiti rigidi fissati nel codice.</p></div>
     </div>
@@ -176,13 +176,13 @@
         <p>Start &gt; Impostazioni &gt; Sistema &gt; Informazioni sul sistema dovrebbe indicare Windows 11. Setup ti chiederà <b>chi ha la password di amministratore</b>, quindi decidilo adesso:</p>
         <ul>
           <li><b>Qualcun altro</b> (più difficile da aggirare): il tuo account di tutti i giorni è un <b>Utente standard</b>, e una persona di fiducia tiene la password di un account amministratore separato. Creane uno in <span class="path">Impostazioni &gt; Account &gt; Altri utenti &gt; Aggiungi account</span>, poi lì cambia il tipo del tuo account in Utente standard.</li>
-          <li><b>Io:</b> non devi cambiare niente. Potresti forzare la chiusura di PCBricker, ma ogni volta viene registrato e mostrato nella schermata di blocco.</li>
+          <li><b>Io:</b> non devi cambiare niente. Così è più facile da aggirare, ma i tentativi vengono registrati e mostrati nella schermata di blocco.</li>
         </ul>
       </li>
       <li>
         <b>Disattiva Smart App Control</b>
         <p>Smart App Control blocca tutte le app non firmate, senza eccezioni, quindi deve essere disattivato. Apri <span class="path">Start &gt; Sicurezza di Windows &gt; Controllo delle app e del browser &gt; Impostazioni di Smart App Control</span> e scegli <b>Disattivato</b>. Se è già disattivato, salta questo passo.</p>
-        <p>Disattivandolo, Windows diventa in generale meno severo con le app sconosciute. Nelle versioni meno recenti di Windows 11 non si poteva riattivare senza reimpostare Windows; con gli aggiornamenti recenti si può, ma PCBricker non funziona mentre è attivo. Questo passo sparirà quando PCBricker sarà firmato.</p>
+        <p>Disattivandolo, Windows diventa in generale meno severo con le app sconosciute. Nelle versioni meno recenti di Windows 11 non si poteva riattivare senza reimpostare Windows; con gli aggiornamenti recenti si può. Lascialo disattivato finché usi PCBricker. Questo passo sparirà quando PCBricker sarà firmato.</p>
       </li>
       <li>
         <b>Scarica il programma di installazione</b>
@@ -213,11 +213,9 @@
       <thead><tr><th>Cosa</th><th>PCBricker beta</th></tr></thead>
       <tbody>
         <tr><td>Test</td><td>Molto meno provato di MacBricker. Considera ogni blocco come qualcosa che potrebbe non reggere, e facci sapere quando succede.</td></tr>
-        <tr><td>Firma</td><td>Senza firma digitale: Smart App Control deve essere disattivato e SmartScreen avvisa durante l'installazione. A MacBricker basta un "Apri comunque".</td></tr>
-        <tr><td>Browser</td><td>Si possono leggere solo Chrome, Edge e Opera. Durante le ore intelligenti qualsiasi altro browser (Firefox, Brave, Vivaldi e così via) conta come distrazione. Le barre degli indirizzi vengono lette tramite l'interfaccia di accessibilità di Windows, che a volte può non riuscirci; in quel caso ti viene chiesta una spiegazione.</td></tr>
-        <tr><td>Ctrl+Alt+Del</td><td>Nessuna app può bloccarlo. Durante un blocco, Gestione attività, Blocca e Cambia utente vengono tolti dal suo menu, ma Disconnetti resta (il blocco ritorna quando accedi di nuovo). Puoi scegliere di lasciare disponibile Gestione attività.</td></tr>
-        <tr><td>Account amministratore</td><td>Un amministratore può annullare qualsiasi cosa, come sul Mac. Su Windows è più comune che gli account di tutti i giorni siano amministratori, quindi se tieni tu la password, aggirarlo viene registrato anziché impedito.</td></tr>
-        <tr><td>Blocco intelligente</td><td>La parte che controlla cosa stai facendo viene eseguita con il tuo utente. Una persona esperta potrebbe ingannare il blocco intelligente (non il blocco sonno, che funziona come parte di Windows).</td></tr>
+        <tr><td>Firma</td><td>Non ancora firmato digitalmente, quindi Windows ti avvisa durante l'installazione. I passaggi di installazione mostrano cosa vedrai. A MacBricker basta un "Apri comunque".</td></tr>
+        <tr><td>Browser</td><td>Il blocco intelligente funziona con Chrome, Edge e Opera. Durante le ore intelligenti qualsiasi altro browser conta come distrazione. Se non riesce a capire cosa stai facendo, ti chiede una spiegazione.</td></tr>
+        <tr><td>Aggirarlo</td><td>Come MacBricker, non è invincibile, e su Windows è un po' più facile da aggirare. Chi ha la password di amministratore, o abbastanza competenze tecniche, può riuscirci, quindi funziona meglio se quella password la tiene una persona di fiducia. Il blocco intelligente è più facile da ingannare del blocco sonno.</td></tr>
         <tr><td>Versioni di Windows</td><td>Solo Windows 11. Non Windows 10, né Windows in modalità S.</td></tr>
         <tr><td>Dimensioni</td><td>Circa 54 MB da scaricare, contro i 6 MB di MacBricker, perché include la propria copia di .NET.</td></tr>
       </tbody>

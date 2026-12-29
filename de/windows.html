@@ -160,7 +160,7 @@
     <p class="label">Was gleich ist</p>
     <h2>Alles, was MacBricker ausmacht.</h2>
     <div class="grid">
-      <div class="card"><span class="dot" style="background:var(--sleep)"></span><h3>Schlafsperre</h3><p>Verdeckt zu deinen Zeiten alle Bildschirme. Sie läuft als Teil von Windows, deshalb hilft es nicht, sie im Task-Manager zu beenden, und wer es zu oft versucht, wird abgemeldet.</p></div>
+      <div class="card"><span class="dot" style="background:var(--sleep)"></span><h3>Schlafsperre</h3><p>Verdeckt zu deinen Zeiten alle Bildschirme. Sie läuft als Teil von Windows, deshalb hilft Schließen nicht, und wer es zu oft versucht, wird abgemeldet.</p></div>
       <div class="card"><span class="dot" style="background:var(--smart)"></span><h3>Smarte Sperre</h3><p>Etwa einmal pro Minute prüft KI, ob das, was vorn ist, zu deinen Zielen passt. Schweifst du ab, kommt eine Warnung von 5 Minuten, dann eine Sperre von 10 Minuten. Funktioniert mit einem API-Schlüssel von Claude oder ChatGPT. Für Personen ab 18 Jahren.</p></div>
       <div class="card"><span class="dot" style="background:var(--free)"></span><h3>Auszeit</h3><p>Bitte die KI um freie Zeit oder darum, eine Schlafsperre aufzuheben. Sie entscheidet, ob der Grund fair ist, innerhalb fester Grenzen im Code.</p></div>
     </div>
@@ -176,13 +176,13 @@
         <p>Unter Start &gt; Einstellungen &gt; System &gt; Info sollte Windows 11 stehen. Setup fragt dich, <b>wer das Administratorkennwort hat</b>. Entscheide das also jetzt:</p>
         <ul>
           <li><b>Jemand anderes</b> (schwerer zu umgehen): Dein Alltagskonto ist ein <b>Standardbenutzer</b>, und eine Person deines Vertrauens hat das Kennwort eines eigenen Administratorkontos. Leg eins an unter <span class="path">Einstellungen &gt; Konten &gt; Andere Benutzer &gt; Konto hinzufügen</span> und ändere dort dann den Typ deines eigenen Kontos in Standardbenutzer.</li>
-          <li><b>Ich:</b> Du musst nichts ändern. Du könntest PCBricker gewaltsam schließen, aber jedes Mal wird das aufgezeichnet und auf dem Sperrbildschirm angezeigt.</li>
+          <li><b>Ich:</b> Du musst nichts ändern. So lässt sich PCBricker leichter umgehen, aber Versuche werden aufgezeichnet und auf dem Sperrbildschirm angezeigt.</li>
         </ul>
       </li>
       <li>
         <b>Smart App Control ausschalten</b>
         <p>Smart App Control (Intelligente App-Steuerung) blockiert jede unsignierte App, ohne Ausnahme, also muss es aus sein. Öffne <span class="path">Start &gt; Windows-Sicherheit &gt; App- &amp; Browsersteuerung &gt; Einstellungen für Smart App Control</span> und wähle <b>Aus</b>. Steht dort schon Aus, überspring das.</p>
-        <p>Ohne diese Funktion ist Windows bei unbekannten Apps allgemein weniger streng. In älteren Versionen von Windows 11 ließ sie sich nur nach einem Zurücksetzen von Windows wieder einschalten. Nach neueren Updates geht das, aber PCBricker läuft nicht, solange sie an ist. Dieser Schritt entfällt, sobald PCBricker signiert ist.</p>
+        <p>Ohne diese Funktion ist Windows bei unbekannten Apps allgemein weniger streng. In älteren Versionen von Windows 11 ließ sie sich nur nach einem Zurücksetzen von Windows wieder einschalten. Nach neueren Updates geht das. Lass sie aus, solange du PCBricker benutzt. Dieser Schritt entfällt, sobald PCBricker signiert ist.</p>
       </li>
       <li>
         <b>Das Installationsprogramm laden</b>
@@ -213,11 +213,9 @@
       <thead><tr><th>Was</th><th>PCBricker Beta</th></tr></thead>
       <tbody>
         <tr><td>Tests</td><td>Viel weniger getestet als MacBricker. Rechne bei jeder Sperre damit, dass sie nicht hält, und sag uns, wenn es so ist.</td></tr>
-        <tr><td>Signatur</td><td>Nicht signiert: Smart App Control muss aus sein, und SmartScreen warnt bei der Installation. MacBricker braucht nur einmal „Dennoch öffnen“.</td></tr>
-        <tr><td>Browser</td><td>Nur Chrome, Edge und Opera können gelesen werden. In den smarten Zeiten zählt jeder andere Browser (Firefox, Brave, Vivaldi und so weiter) als Ablenkung. Adressleisten werden über die Barrierefreiheits-Schnittstelle von Windows gelesen. In manchen Browserzuständen klappt das nicht, dann wirst du um eine Erklärung gebeten.</td></tr>
-        <tr><td>Ctrl+Alt+Del</td><td>Keine App kann das blockieren. Während einer Sperre verschwinden Task-Manager, Sperren und Benutzer wechseln aus dem Menü, aber Abmelden bleibt (die Sperre ist wieder da, wenn du dich anmeldest). Du kannst den Task-Manager auf Wunsch verfügbar lassen.</td></tr>
-        <tr><td>Administratorkonten</td><td>Ein Administrator kann alles rückgängig machen, wie auf dem Mac. Unter Windows sind Alltagskonten häufiger Administratoren. Wenn du das Kennwort selbst hast, wird das Umgehen deshalb aufgezeichnet statt verhindert.</td></tr>
-        <tr><td>Smarte Sperre</td><td>Der Teil, der prüft, was du gerade machst, läuft unter deinem Konto. Wer sich auskennt, könnte die smarte Sperre austricksen (nicht die Schlafsperre, die als Teil von Windows läuft).</td></tr>
+        <tr><td>Signatur</td><td>Noch nicht signiert, deshalb warnt Windows bei der Installation. Was du dabei siehst, steht in den Installationsschritten. MacBricker braucht nur einmal „Dennoch öffnen“.</td></tr>
+        <tr><td>Browser</td><td>Die smarte Sperre funktioniert mit Chrome, Edge und Opera. In den smarten Zeiten zählt jeder andere Browser als Ablenkung. Wenn sie nicht erkennt, was du gerade machst, bittet sie dich um eine Erklärung.</td></tr>
+        <tr><td>Umgehen</td><td>Wie MacBricker ist es nicht unschlagbar, und unter Windows lässt es sich etwas leichter umgehen. Wer das Administratorkennwort oder genug technisches Wissen hat, kommt daran vorbei. Am besten funktioniert es deshalb, wenn eine Person deines Vertrauens das Kennwort hat. Die smarte Sperre lässt sich leichter austricksen als die Schlafsperre.</td></tr>
         <tr><td>Windows-Versionen</td><td>Nur Windows 11. Nicht Windows 10 und nicht Windows im S-Modus.</td></tr>
         <tr><td>Größe</td><td>Etwa 54 MB zum Laden, gegenüber 6 MB bei MacBricker, weil eine eigene Kopie von .NET dabei ist.</td></tr>
       </tbody>
