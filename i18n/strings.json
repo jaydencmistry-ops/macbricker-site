@@ -920,14 +920,14 @@
  "zh": "PCBricker 在 Windows 11 电脑上运行，不支持手机或平板。把链接发给自己，在电脑上打开，或者<0>仍然下载文件</0>。"
 },
 {
- "en": "Free · Version {win} beta · 54 MB · Windows 11, 64-bit · Chrome, Edge and Opera<0>Read <1>How to install</1> first: Windows will warn you, because it isn't signed yet.",
- "de": "Kostenlos · Version {win} Beta · App nur auf Englisch · 54 MB · Windows 11, 64 Bit · Chrome, Edge und Opera<0>Lies zuerst <1>So wird’s installiert</1>: Windows wird dich warnen, weil die App noch nicht signiert ist.",
- "es": "Gratis · Versión {win} beta · App solo en inglés · 54 MB · Windows 11, 64 bits · Chrome, Edge y Opera<0>Lee antes <1>Cómo instalarlo</1>: Windows te avisará, porque todavía no está firmado.",
- "fr": "Gratuit · Version {win} bêta · App en anglais seulement · 54 MB · Windows 11, 64 bits · Chrome, Edge et Opera<0>Lisez d’abord <1>Comment l’installer</1> : Windows vous avertira, car l’app n’est pas encore signée.",
- "it": "Gratis · Versione {win} beta · App solo in inglese · 54 MB · Windows 11, 64 bit · Chrome, Edge e Opera<0>Leggi prima <1>Come si installa</1>: Windows ti avviserà, perché non è ancora firmato.",
- "pl": "Za darmo · Wersja {win} beta · Aplikacja tylko po angielsku · 54 MB · Windows 11, 64-bitowy · Chrome, Edge i Opera<0>Najpierw przeczytaj <1>Jak zainstalować</1>: Windows wyświetli ostrzeżenie, bo aplikacja nie jest jeszcze podpisana.",
- "pt-br": "Grátis · Versão {win} beta · App só em inglês · 54 MB · Windows 11, 64 bits · Chrome, Edge e Opera<0>Leia antes <1>Como instalar</1>: o Windows vai avisar você, porque o app ainda não é assinado.",
- "zh": "免费 · 版本 {win} beta · 应用仅有英文 · 54 MB · Windows 11，64 位 · Chrome、Edge 和 Opera<0>请先阅读<1>如何安装</1>：Windows 会发出警告，因为它尚未签名。"
+ "en": "Free · Version {win} beta · 8 languages · 54 MB · Windows 11, 64-bit · Chrome, Edge and Opera<0>Read <1>How to install</1> first: Windows will warn you, because it isn't signed yet.",
+ "de": "Kostenlos · Version {win} Beta · 8 Sprachen · 54 MB · Windows 11, 64 Bit · Chrome, Edge und Opera<0>Lies zuerst <1>So wird’s installiert</1>: Windows wird dich warnen, weil die App noch nicht signiert ist.",
+ "es": "Gratis · Versión {win} beta · 8 idiomas · 54 MB · Windows 11, 64 bits · Chrome, Edge y Opera<0>Lee antes <1>Cómo instalarlo</1>: Windows te avisará, porque todavía no está firmado.",
+ "fr": "Gratuit · Version {win} bêta · 8 langues · 54 MB · Windows 11, 64 bits · Chrome, Edge et Opera<0>Lisez d’abord <1>Comment l’installer</1> : Windows vous avertira, car l’app n’est pas encore signée.",
+ "it": "Gratis · Versione {win} beta · 8 lingue · 54 MB · Windows 11, 64 bit · Chrome, Edge e Opera<0>Leggi prima <1>Come si installa</1>: Windows ti avviserà, perché non è ancora firmato.",
+ "pl": "Za darmo · Wersja {win} beta · 8 języków · 54 MB · Windows 11, 64-bitowy · Chrome, Edge i Opera<0>Najpierw przeczytaj <1>Jak zainstalować</1>: Windows wyświetli ostrzeżenie, bo aplikacja nie jest jeszcze podpisana.",
+ "pt-br": "Grátis · Versão {win} beta · 8 idiomas · 54 MB · Windows 11, 64 bits · Chrome, Edge e Opera<0>Leia antes <1>Como instalar</1>: o Windows vai avisar você, porque o app ainda não é assinado.",
+ "zh": "免费 · 版本 {win} beta · 8 种语言 · 54 MB · Windows 11，64 位 · Chrome、Edge 和 Opera<0>请先阅读<1>如何安装</1>：Windows 会发出警告，因为它尚未签名。"
 },
 {
  "en": "<0>This is a beta.</0> PCBricker is new and hasn't had anything like the testing MacBricker has. Expect rough edges, and possibly a bug that stops it blocking or blocks when it shouldn't. Install it only if you're happy to test it, start in testing mode, and keep an administrator account you can sign in to.",
@@ -951,13 +951,13 @@
 },
 {
  "en": "Something broken? In Setup, go to Settings > <0>Save logs for testing</0> and email the file to <1>macbrickerofficial@gmail.com</1>.",
- "de": "Etwas funktioniert nicht? Geh in Setup zu Settings > <0>Save logs for testing</0> und schick die Datei an <1>macbrickerofficial@gmail.com</1>.",
- "es": "¿Algo no funciona? En Setup, ve a Settings > <0>Save logs for testing</0> y envía el archivo a <1>macbrickerofficial@gmail.com</1>.",
- "fr": "Quelque chose ne marche pas ? Dans Setup, allez dans Settings > <0>Save logs for testing</0> et envoyez le fichier à <1>macbrickerofficial@gmail.com</1>.",
- "it": "Qualcosa non funziona? In Setup, vai in Settings > <0>Save logs for testing</0> e invia il file per email a <1>macbrickerofficial@gmail.com</1>.",
- "pl": "Coś nie działa? W Setup przejdź do Settings > <0>Save logs for testing</0> i wyślij plik e-mailem na adres <1>macbrickerofficial@gmail.com</1>.",
- "pt-br": "Algo quebrou? No Setup, vá em Settings > <0>Save logs for testing</0> e envie o arquivo por e-mail para <1>macbrickerofficial@gmail.com</1>.",
- "zh": "出问题了？在 Setup 中前往 Settings > <0>Save logs for testing</0>，并把文件通过电子邮件发送到 <1>macbrickerofficial@gmail.com</1>。"
+ "de": "Etwas funktioniert nicht? Geh in Setup zu Einstellungen > <0>Protokolle zum Testen speichern</0> und schick die Datei an <1>macbrickerofficial@gmail.com</1>.",
+ "es": "¿Algo no funciona? En Setup, ve a Ajustes > <0>Guardar registros para pruebas</0> y envía el archivo a <1>macbrickerofficial@gmail.com</1>.",
+ "fr": "Quelque chose ne marche pas ? Dans Setup, allez dans Réglages > <0>Enregistrer les journaux de test</0> et envoyez le fichier à <1>macbrickerofficial@gmail.com</1>.",
+ "it": "Qualcosa non funziona? In Setup, vai in Impostazioni > <0>Salva i log di prova</0> e invia il file per email a <1>macbrickerofficial@gmail.com</1>.",
+ "pl": "Coś nie działa? W Setup przejdź do Ustawienia > <0>Zapisz dzienniki do testów</0> i wyślij plik e-mailem na adres <1>macbrickerofficial@gmail.com</1>.",
+ "pt-br": "Algo quebrou? No Setup, vá em Ajustes > <0>Salvar registros para teste</0> e envie o arquivo por e-mail para <1>macbrickerofficial@gmail.com</1>.",
+ "zh": "出问题了？在 Setup 中前往 设置 > <0>保存测试日志</0>，并把文件通过电子邮件发送到 <1>macbrickerofficial@gmail.com</1>。"
 },
 {
  "en": "What's the same",
@@ -1221,13 +1221,13 @@
 },
 {
  "en": "Follow the welcome screens, say who has the administrator password, drag your sleep block and smart hours into place, add your goals and API key if you want smart block (18 or over only), and press <0>Activate</0> (one more administrator password). Testing mode is on at first: <1>Ctrl+Alt+Win+B</1>, or the small <2>Bail</2> link at the top left of the block screen, pauses a block for 30 minutes. Turn it off in Settings once you trust it.",
- "de": "Folge den Begrüßungsseiten, gib an, wer das Administratorkennwort hat, zieh deine Schlafsperre und die smarten Zeiten an ihren Platz, trag deine Ziele und deinen API-Schlüssel ein, wenn du die smarte Sperre willst (nur ab 18), und drück auf <0>Activate</0> (noch einmal das Administratorkennwort). Am Anfang ist der Testmodus an: <1>Ctrl+Alt+Win+B</1> (Strg+Alt+Win+B) oder der kleine Link <2>Bail</2> oben links auf dem Sperrbildschirm pausiert eine Sperre für 30 Minuten. Schalte ihn in den Einstellungen aus, sobald du der App vertraust.",
- "es": "Sigue las pantallas de bienvenida, indica quién tiene la contraseña de administrador, arrastra tu bloqueo de sueño y tu horario inteligente a su sitio, añade tus objetivos y tu clave de API si quieres el bloqueo inteligente (solo mayores de 18) y pulsa <0>Activate</0> (otra vez la contraseña de administrador). Al principio está activado el modo de prueba: <1>Ctrl+Alt+Win+B</1>, o el pequeño enlace <2>Bail</2> de la esquina superior izquierda de la pantalla de bloqueo, pausa un bloqueo durante 30 minutos. Desactívalo en los ajustes cuando te fíes de la app.",
- "fr": "Suivez les écrans de bienvenue, indiquez qui détient le mot de passe administrateur, placez votre blocage sommeil et vos heures intelligentes, ajoutez vos objectifs et votre clé d’API si vous voulez le blocage intelligent (18 ans et plus uniquement), puis appuyez sur <0>Activate</0> (encore une fois le mot de passe administrateur). Le mode test est actif au début : <1>Ctrl+Alt+Win+B</1>, ou le petit lien <2>Bail</2> en haut à gauche de l’écran de blocage, suspend un blocage pendant 30 minutes. Désactivez-le dans les réglages quand vous aurez confiance.",
- "it": "Segui le schermate di benvenuto, indica chi ha la password di amministratore, trascina al loro posto il blocco sonno e le ore intelligenti, aggiungi i tuoi obiettivi e la chiave API se vuoi il blocco intelligente (solo dai 18 anni in su) e premi <0>Activate</0> (serve di nuovo la password di amministratore). All'inizio la modalità di prova è attiva: <1>Ctrl+Alt+Win+B</1>, o il piccolo link <2>Bail</2> in alto a sinistra nella schermata di blocco, sospende un blocco per 30 minuti. Disattivala nelle impostazioni quando ti fidi dell'app.",
- "pl": "Przejdź przez ekrany powitalne, wskaż, kto ma hasło administratora, przeciągnij blokadę snu i inteligentne godziny na miejsce, dodaj swoje cele i klucz API, jeśli chcesz inteligentną blokadę (tylko od 18 lat), i kliknij <0>Activate</0> (jeszcze raz hasło administratora). Na początku włączony jest tryb testowy: <1>Ctrl+Alt+Win+B</1> albo mały link <2>Bail</2> w lewym górnym rogu ekranu blokady wstrzymuje blokadę na 30 minut. Wyłącz go w ustawieniach, gdy zaufasz aplikacji.",
- "pt-br": "Siga as telas de boas-vindas, diga quem tem a senha de administrador, arraste seu bloqueio de sono e seu horário inteligente para o lugar, adicione seus objetivos e sua chave de API se quiser o bloqueio inteligente (somente maiores de 18) e clique em <0>Activate</0> (mais uma vez a senha de administrador). O modo de teste começa ativado: <1>Ctrl+Alt+Win+B</1>, ou o pequeno link <2>Bail</2> no canto superior esquerdo da tela de bloqueio, pausa um bloqueio por 30 minutos. Desative nas configurações quando confiar no app.",
- "zh": "按照欢迎画面操作，说明谁拥有管理员密码，把睡眠锁定和智能时段拖到合适的位置；如果需要智能锁定（仅限年满 18 岁），请添加你的目标和 API 密钥；然后点击 <0>Activate</0>（再输入一次管理员密码）。测试模式一开始是开启的：按 <1>Ctrl+Alt+Win+B</1>，或点击锁定画面左上角的小链接 <2>Bail</2>，可以把锁定暂停 30 分钟。等你信任它之后，请在设置中关闭测试模式。"
+ "de": "Folge den Begrüßungsseiten, gib an, wer das Administratorkennwort hat, zieh deine Schlafsperre und die smarten Zeiten an ihren Platz, trag deine Ziele und deinen API-Schlüssel ein, wenn du die smarte Sperre willst (nur ab 18), und drück auf <0>Aktivieren</0> (noch einmal das Administratorkennwort). Am Anfang ist der Testmodus an: <1>Ctrl+Alt+Win+B</1> (Strg+Alt+Win+B) oder der kleine Link <2>Notausstieg</2> oben links auf dem Sperrbildschirm pausiert eine Sperre für 30 Minuten. Schalte ihn in den Einstellungen aus, sobald du der App vertraust.",
+ "es": "Sigue las pantallas de bienvenida, indica quién tiene la contraseña de administrador, arrastra tu bloqueo de sueño y tu horario inteligente a su sitio, añade tus objetivos y tu clave de API si quieres el bloqueo inteligente (solo mayores de 18) y pulsa <0>Activar</0> (otra vez la contraseña de administrador). Al principio está activado el modo de prueba: <1>Ctrl+Alt+Win+B</1>, o el pequeño enlace <2>Salida de emergencia</2> de la esquina superior izquierda de la pantalla de bloqueo, pausa un bloqueo durante 30 minutos. Desactívalo en los ajustes cuando te fíes de la app.",
+ "fr": "Suivez les écrans de bienvenue, indiquez qui détient le mot de passe administrateur, placez votre blocage sommeil et vos heures intelligentes, ajoutez vos objectifs et votre clé d’API si vous voulez le blocage intelligent (18 ans et plus uniquement), puis appuyez sur <0>Activer</0> (encore une fois le mot de passe administrateur). Le mode test est actif au début : <1>Ctrl+Alt+Win+B</1>, ou le petit lien <2>Sortie de secours</2> en haut à gauche de l’écran de blocage, suspend un blocage pendant 30 minutes. Désactivez-le dans les réglages quand vous aurez confiance.",
+ "it": "Segui le schermate di benvenuto, indica chi ha la password di amministratore, trascina al loro posto il blocco sonno e le ore intelligenti, aggiungi i tuoi obiettivi e la chiave API se vuoi il blocco intelligente (solo dai 18 anni in su) e premi <0>Attiva</0> (serve di nuovo la password di amministratore). All'inizio la modalità di prova è attiva: <1>Ctrl+Alt+Win+B</1>, o il piccolo link <2>Uscita di emergenza</2> in alto a sinistra nella schermata di blocco, sospende un blocco per 30 minuti. Disattivala nelle impostazioni quando ti fidi dell'app.",
+ "pl": "Przejdź przez ekrany powitalne, wskaż, kto ma hasło administratora, przeciągnij blokadę snu i inteligentne godziny na miejsce, dodaj swoje cele i klucz API, jeśli chcesz inteligentną blokadę (tylko od 18 lat), i kliknij <0>Aktywuj</0> (jeszcze raz hasło administratora). Na początku włączony jest tryb testowy: <1>Ctrl+Alt+Win+B</1> albo mały link <2>Wyjście awaryjne</2> w lewym górnym rogu ekranu blokady wstrzymuje blokadę na 30 minut. Wyłącz go w ustawieniach, gdy zaufasz aplikacji.",
+ "pt-br": "Siga as telas de boas-vindas, diga quem tem a senha de administrador, arraste seu bloqueio de sono e seu horário inteligente para o lugar, adicione seus objetivos e sua chave de API se quiser o bloqueio inteligente (somente maiores de 18) e clique em <0>Ativar</0> (mais uma vez a senha de administrador). O modo de teste começa ativado: <1>Ctrl+Alt+Win+B</1>, ou o pequeno link <2>Saída de emergência</2> no canto superior esquerdo da tela de bloqueio, pausa um bloqueio por 30 minutos. Desative nas configurações quando confiar no app.",
+ "zh": "按照欢迎画面操作，说明谁拥有管理员密码，把睡眠锁定和智能时段拖到合适的位置；如果需要智能锁定（仅限年满 18 岁），请添加你的目标和 API 密钥；然后点击 <0>启用</0>（再输入一次管理员密码）。测试模式一开始是开启的：按 <1>Ctrl+Alt+Win+B</1>，或点击锁定画面左上角的小链接 <2>紧急退出</2>，可以把锁定暂停 30 分钟。等你信任它之后，请在设置中关闭测试模式。"
 },
 {
  "en": "Already have Windows Shutter? PCBricker is the same app with a new name. Run the new installer over it: your schedule, API key and settings stay.",
@@ -1241,13 +1241,13 @@
 },
 {
  "en": "To uninstall: Setup > Settings > <0>Uninstall</0>, inside your change window (or from the exempt account). It puts back every Windows setting it changed. Uninstalling from Windows' Installed apps list won't work while it's active: that's on purpose.",
- "de": "Deinstallieren: Setup > Settings > <0>Uninstall</0>, in deinem Änderungsfenster (oder vom ausgenommenen Konto aus). Dabei werden alle geänderten Windows-Einstellungen zurückgesetzt. Über die Liste „Installierte Apps“ in Windows geht es nicht, solange PCBricker aktiv ist. Das ist Absicht.",
- "es": "Para desinstalarlo: Setup > Settings > <0>Uninstall</0>, dentro de tu ventana de cambios (o desde la cuenta exenta). Restaura todos los ajustes de Windows que cambió. No se puede desinstalar desde la lista de aplicaciones instaladas de Windows mientras está activo: es a propósito.",
- "fr": "Pour désinstaller : Setup > Settings > <0>Uninstall</0>, pendant votre fenêtre de modification (ou depuis le compte exempté). Tous les réglages Windows modifiés sont rétablis. La liste des applications installées de Windows ne permet pas de le désinstaller tant qu’il est actif : c’est voulu.",
- "it": "Per disinstallarlo: Setup > Settings > <0>Uninstall</0>, durante la tua finestra di modifica (o dall'account esente). Ripristina tutte le impostazioni di Windows che ha cambiato. Disinstallarlo dall'elenco delle app installate di Windows non funziona mentre è attivo: è voluto.",
- "pl": "Aby odinstalować: Setup > Settings > <0>Uninstall</0>, w Twoim oknie zmian (albo z konta zwolnionego z blokad). Przywraca to wszystkie zmienione ustawienia Windows. Odinstalowanie z listy zainstalowanych aplikacji Windows nie zadziała, gdy jest aktywny: to celowe.",
- "pt-br": "Para desinstalar: Setup > Settings > <0>Uninstall</0>, dentro da sua janela de alterações (ou pela conta isenta). Ele desfaz todas as configurações do Windows que alterou. Desinstalar pela lista de aplicativos instalados do Windows não funciona enquanto ele está ativo: é de propósito.",
- "zh": "卸载方法：在你的修改时段内（或使用豁免账户），前往 Setup > Settings > <0>Uninstall</0>。它会还原它更改过的每一项 Windows 设置。启用期间，从 Windows 的“已安装的应用”列表中卸载不会成功：这是有意为之。"
+ "de": "Deinstallieren: Setup > Einstellungen > <0>Deinstallieren</0>, in deinem Änderungsfenster (oder vom ausgenommenen Konto aus). Dabei werden alle geänderten Windows-Einstellungen zurückgesetzt. Über die Liste „Installierte Apps“ in Windows geht es nicht, solange PCBricker aktiv ist. Das ist Absicht.",
+ "es": "Para desinstalarlo: Setup > Ajustes > <0>Desinstalar</0>, dentro de tu ventana de cambios (o desde la cuenta exenta). Restaura todos los ajustes de Windows que cambió. No se puede desinstalar desde la lista de aplicaciones instaladas de Windows mientras está activo: es a propósito.",
+ "fr": "Pour désinstaller : Setup > Réglages > <0>Désinstaller</0>, pendant votre fenêtre de modification (ou depuis le compte exempté). Tous les réglages Windows modifiés sont rétablis. La liste des applications installées de Windows ne permet pas de le désinstaller tant qu’il est actif : c’est voulu.",
+ "it": "Per disinstallarlo: Setup > Impostazioni > <0>Disinstalla</0>, durante la tua finestra di modifica (o dall'account esente). Ripristina tutte le impostazioni di Windows che ha cambiato. Disinstallarlo dall'elenco delle app installate di Windows non funziona mentre è attivo: è voluto.",
+ "pl": "Aby odinstalować: Setup > Ustawienia > <0>Odinstaluj</0>, w Twoim oknie zmian (albo z konta zwolnionego z blokad). Przywraca to wszystkie zmienione ustawienia Windows. Odinstalowanie z listy zainstalowanych aplikacji Windows nie zadziała, gdy jest aktywny: to celowe.",
+ "pt-br": "Para desinstalar: Setup > Ajustes > <0>Desinstalar</0>, dentro da sua janela de alterações (ou pela conta isenta). Ele desfaz todas as configurações do Windows que alterou. Desinstalar pela lista de aplicativos instalados do Windows não funciona enquanto ele está ativo: é de propósito.",
+ "zh": "卸载方法：在你的修改时段内（或使用豁免账户），前往 Setup > 设置 > <0>卸载</0>。它会还原它更改过的每一项 Windows 设置。启用期间，从 Windows 的“已安装的应用”列表中卸载不会成功：这是有意为之。"
 },
 {
  "en": "Honest list",
@@ -1430,14 +1430,14 @@
  "zh": "大小"
 },
 {
- "en": "About 54 MB to download, against MacBricker's 2 MB, because it carries its own copy of .NET.",
- "de": "Etwa 54 MB zum Laden, gegenüber 2 MB bei MacBricker, weil eine eigene Kopie von .NET dabei ist.",
- "es": "Unos 54 MB de descarga, frente a los 2 MB de MacBricker, porque incluye su propia copia de .NET.",
- "fr": "Environ 54 MB à télécharger, contre 2 MB pour MacBricker, car il embarque sa propre copie de .NET.",
- "it": "Circa 54 MB da scaricare, contro i 2 MB di MacBricker, perché include la propria copia di .NET.",
- "pl": "Około 54 MB do pobrania wobec 2 MB MacBrickera, bo zawiera własną kopię .NET.",
- "pt-br": "Cerca de 54 MB para baixar, contra 2 MB do MacBricker, porque traz sua própria cópia do .NET.",
- "zh": "下载大小约 54 MB，而 MacBricker 为 2 MB，因为它自带一份 .NET。"
+ "en": "About 54 MB to download, against MacBricker's 6 MB, because it carries its own copy of .NET.",
+ "de": "Etwa 54 MB zum Laden, gegenüber 6 MB bei MacBricker, weil eine eigene Kopie von .NET dabei ist.",
+ "es": "Unos 54 MB de descarga, frente a los 6 MB de MacBricker, porque incluye su propia copia de .NET.",
+ "fr": "Environ 54 MB à télécharger, contre 6 MB pour MacBricker, car il embarque sa propre copie de .NET.",
+ "it": "Circa 54 MB da scaricare, contro i 6 MB di MacBricker, perché include la propria copia di .NET.",
+ "pl": "Około 54 MB do pobrania wobec 6 MB MacBrickera, bo zawiera własną kopię .NET.",
+ "pt-br": "Cerca de 54 MB para baixar, contra 6 MB do MacBricker, porque traz sua própria cópia do .NET.",
+ "zh": "下载大小约 54 MB，而 MacBricker 为 6 MB，因为它自带一份 .NET。"
 },
 {
  "en": "PCBricker {win} beta.",
@@ -1470,14 +1470,14 @@
  "zh": "下载 PCBricker-{win}-beta.msi（54 MB）"
 },
 {
- "en": "SHA-256: <0>72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3</0>",
- "de": "SHA-256: <0>72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3</0>",
- "es": "SHA-256: <0>72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3</0>",
- "fr": "SHA-256: <0>72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3</0>",
- "it": "SHA-256: <0>72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3</0>",
- "pl": "SHA-256: <0>72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3</0>",
- "pt-br": "SHA-256: <0>72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3</0>",
- "zh": "SHA-256: <0>72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3</0>"
+ "en": "SHA-256: <0>dba27d11e3b812def3c5b239f58ef2f0ce01dc446ee7f22763c256e7066ab47d</0>",
+ "de": "SHA-256: <0>dba27d11e3b812def3c5b239f58ef2f0ce01dc446ee7f22763c256e7066ab47d</0>",
+ "es": "SHA-256: <0>dba27d11e3b812def3c5b239f58ef2f0ce01dc446ee7f22763c256e7066ab47d</0>",
+ "fr": "SHA-256: <0>dba27d11e3b812def3c5b239f58ef2f0ce01dc446ee7f22763c256e7066ab47d</0>",
+ "it": "SHA-256: <0>dba27d11e3b812def3c5b239f58ef2f0ce01dc446ee7f22763c256e7066ab47d</0>",
+ "pl": "SHA-256: <0>dba27d11e3b812def3c5b239f58ef2f0ce01dc446ee7f22763c256e7066ab47d</0>",
+ "pt-br": "SHA-256: <0>dba27d11e3b812def3c5b239f58ef2f0ce01dc446ee7f22763c256e7066ab47d</0>",
+ "zh": "SHA-256: <0>dba27d11e3b812def3c5b239f58ef2f0ce01dc446ee7f22763c256e7066ab47d</0>"
 },
 {
  "en": "© 2026 Jayden Mistry. All rights reserved. MacBricker™ and PCBricker™ are trademarks of Jayden Mistry. Mac is a trademark of Apple Inc. Windows is a trademark of the Microsoft group of companies; PCBricker is not made or endorsed by Microsoft. Not affiliated with Anthropic or OpenAI. · <0>Privacy policy</0> · <1>Terms of service</1>",

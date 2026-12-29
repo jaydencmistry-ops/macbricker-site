@@ -3,9 +3,9 @@
   "url": "https://macbricker.co.uk/downloads/MacBricker-3.21.dmg",
   "notes": "MacBricker now comes in eight languages. It follows your Mac, or pick one in Settings. Your schedule and settings stay the same",
   "windows": {
-    "version": "0.2.0",
-    "url": "https://macbricker.co.uk/downloads/PCBricker-0.2.0-beta.msi",
-    "sha256": "72c6783cf92689831ab2ffffebdd2dd3f1af2a483ab27273f13f76f8d34e52a3",
-    "notes": "Windows Shutter is now PCBricker, with clearer settings and a new look. Your schedule and settings stay"
+    "version": "0.3.0",
+    "url": "https://macbricker.co.uk/downloads/PCBricker-0.3.0-beta.msi",
+    "sha256": "dba27d11e3b812def3c5b239f58ef2f0ce01dc446ee7f22763c256e7066ab47d",
+    "notes": "PCBricker now comes in eight languages, and no longer mistakes a box on a web page for your browser's address bar. Your schedule and settings stay the same"
   }
 }
