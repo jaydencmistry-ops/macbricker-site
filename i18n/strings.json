@@ -1500,14 +1500,14 @@
   "zh": "每月 {standard}"
  },
  {
-  "en": "Adds smart block, and asking the AI for free time or to lift a sleep block, on 1 computer. For people aged 18 or over.",
-  "de": "Dazu kommt die smarte Sperre, und du kannst die KI um freie Zeit bitten oder darum, eine Schlafsperre aufzuheben. Für 1 Computer. Nur für Personen ab 18 Jahren.",
-  "es": "Añade el bloqueo inteligente y la opción de pedirle a la IA tiempo libre o que levante un bloqueo de sueño, en 1 ordenador. Solo para mayores de 18 años.",
-  "fr": "Ajoute le blocage intelligent et la possibilité de demander à l’IA du temps libre ou la levée d’un blocage sommeil, sur 1 ordinateur. Réservé aux personnes de 18 ans ou plus.",
-  "it": "Aggiunge il blocco intelligente e la possibilità di chiedere all'IA del tempo libero o di togliere un blocco sonno, su 1 computer. Solo per chi ha almeno 18 anni.",
-  "pl": "Dodaje inteligentną blokadę oraz możliwość poproszenia AI o czas wolny lub o zdjęcie blokady snu, na 1 komputerze. Tylko dla osób, które mają co najmniej 18 lat.",
-  "pt-br": "Inclui também o bloqueio inteligente e a opção de pedir à IA tempo livre ou a suspensão de um bloqueio de sono, em 1 computador. Só para maiores de 18 anos.",
-  "zh": "增加智能锁定，并可向 AI 申请自由时间或解除一次睡眠锁定，用于 1 台电脑。仅限年满 18 岁的用户。"
+  "en": "Adds smart block, and asking the AI for free time or to lift a sleep block, on 1 computer, Mac or PC. For people aged 18 or over.",
+  "de": "Dazu kommt die smarte Sperre, und du kannst die KI um freie Zeit bitten oder darum, eine Schlafsperre aufzuheben. Für 1 Computer, Mac oder PC. Nur für Personen ab 18 Jahren.",
+  "es": "Añade el bloqueo inteligente y la opción de pedirle a la IA tiempo libre o que levante un bloqueo de sueño, en 1 ordenador, Mac o PC. Solo para mayores de 18 años.",
+  "fr": "Ajoute le blocage intelligent et la possibilité de demander à l’IA du temps libre ou la levée d’un blocage sommeil, sur 1 ordinateur, Mac ou PC. Réservé aux personnes de 18 ans ou plus.",
+  "it": "Aggiunge il blocco intelligente e la possibilità di chiedere all'IA del tempo libero o di togliere un blocco sonno, su 1 computer, Mac o PC. Solo per chi ha almeno 18 anni.",
+  "pl": "Dodaje inteligentną blokadę oraz możliwość poproszenia AI o czas wolny lub o zdjęcie blokady snu, na 1 komputerze, Mac lub PC. Tylko dla osób, które mają co najmniej 18 lat.",
+  "pt-br": "Inclui também o bloqueio inteligente e a opção de pedir à IA tempo livre ou a suspensão de um bloqueio de sono, em 1 computador, Mac ou PC. Só para maiores de 18 anos.",
+  "zh": "增加智能锁定，并可向 AI 申请自由时间或解除一次睡眠锁定，用于 1 台电脑（Mac 或 PC）。仅限年满 18 岁的用户。"
  },
  {
   "en": "{multi} a month",
