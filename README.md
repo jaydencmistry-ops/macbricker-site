@@ -34,7 +34,7 @@ Open **MacBricker** from Applications. Once active it has four tabs:
 - **Schedule:** the week as a timeline, with sleep blocks, smart hours and booked free time colour coded (the change window is set in Settings), and a "Now" line on today's row (it only marks the time and can't be moved). Drag a bar to move it, up or down to another day too (only that day moves), or drag its ends to change the times (in 10 minute steps, with the time shown above the bar as you drag). Drag a colour from the key below the week onto a day to add a block there, or right-click (Control-click) a day to add one where you clicked; right-clicking a bar also offers to remove it. Click a bar to see its times and days underneath: type a new start or end time (22:30, 2230 or 22) and press Return, or keep dragging. Backspace or Delete removes the selected block. Click the days under it to turn them on or off. A day has one sleep block, so adding a day to one sleep block takes it from another. Click anywhere off a bar to deselect it. Cmd-Z undoes a change and Shift-Cmd-Z redoes it. While settings are open, drag Free time onto a day to book it straight away for the next time that day comes round (move, resize or delete it like any bar); when they're locked, dropping it opens a request on the Time off tab instead.
 - **Smart block:** goals, subscription (Subscribe, Unsubscribe, Copy subscription key), negotiating, the weekly spend notice and the saved apps and sites.
 - **Time off:** ask Claude to pause smart block, or to lift one sleep block.
-- **Settings:** change window, exempt account, testing mode, timezone, appearance (System, Light or Dark: Paper and Ember), Check for updates (plus a **Check for update** button), Bail and Uninstall.
+- **Settings:** change window, exempt account, testing mode, timezone, language, appearance (System, Light or Dark: Paper and Ember), Check for updates (plus a **Check for update** button), Bail and Uninstall.
 
 Outside the change window everything that changes the schedule is greyed out. Edit, then click **Save changes**; it saves every tab, not just the one open.
 
@@ -132,6 +132,7 @@ It isn't notarized (that needs the $99/year Apple Developer Program), so the fir
 | Path | What |
 |---|---|
 | `Sources/Shared/Config.swift` | Schedule format and "is a block active" logic, used by both apps |
+| `Sources/Shared/Language.swift`, `Languages/` | The app's language: English, Spanish, French, German, Italian, Brazilian Portuguese, Polish and Simplified Chinese. It follows the Mac, or pick one in Settings. Text goes through `L("English")`; the build stops if a translation is missing |
 | `Sources/Blocker/main.swift` | The block screen |
 | `Sources/Blocker/Smart.swift` | Smart block: activity reading, Claude calls, warning panel, free time |
 | `Sources/Setup/SetupApp.swift` | The setup app (SwiftUI) |
