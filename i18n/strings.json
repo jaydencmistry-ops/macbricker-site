@@ -390,6 +390,16 @@
  "zh": "我们不看你在做什么。"
 },
 {
+ "en": "<0>No screenshots.</0> The app doesn't take pictures of your screen or record it.",
+ "de": "<0>Keine Screenshots.</0> Die App macht keine Bilder von deinem Bildschirm und zeichnet ihn nicht auf.",
+ "es": "<0>Sin capturas de pantalla.</0> La app no hace fotos de tu pantalla ni la graba.",
+ "fr": "<0>Aucune capture d’écran.</0> L’app ne prend pas d’images de votre écran et ne l’enregistre pas.",
+ "it": "<0>Niente screenshot.</0> L'app non scatta immagini del tuo schermo e non lo registra.",
+ "pl": "<0>Żadnych zrzutów ekranu.</0> Aplikacja nie robi zdjęć Twojego ekranu ani go nie nagrywa.",
+ "pt-br": "<0>Nada de capturas de tela.</0> O app não tira imagens da sua tela nem a grava.",
+ "zh": "<0>不截屏。</0>应用不会截取你的屏幕画面，也不会录制屏幕。"
+},
+{
  "en": "<0>The sleep block runs on your Mac.</0> Its logs stay there, and so do its schedule and settings unless you ask the AI to lift a block. The app has no analytics or tracking.",
  "de": "<0>Die Schlafsperre läuft auf deinem Mac.</0> Ihre Protokolle bleiben dort, ebenso Zeitplan und Einstellungen, es sei denn, du bittest die KI, eine Sperre aufzuheben. Die App enthält keine Analyse- oder Tracking-Funktionen.",
  "es": "<0>El bloqueo de sueño funciona en tu Mac.</0> Sus registros se quedan ahí, igual que su horario y sus ajustes, salvo que le pidas a la IA que levante un bloqueo. La app no tiene analíticas ni rastreo.",
