@@ -480,14 +480,14 @@
   "zh": "设定时段"
  },
  {
-  "en": "A few short screens explain it, then you drag your sleep block onto the week. Smart block needs a subscription, so for the free sleep block only, delete the smart hours.",
-  "de": "Ein paar kurze Seiten erklären alles, dann ziehst du deine Schlafsperre auf die Woche. Die smarte Sperre braucht ein Abo. Willst du nur die kostenlose Schlafsperre, lösch die smarten Zeiten.",
-  "es": "Unas pocas pantallas te lo explican y luego arrastras tu bloqueo de sueño a la semana. El bloqueo inteligente necesita una suscripción: si solo quieres el bloqueo de sueño gratis, borra el horario inteligente.",
-  "fr": "Quelques écrans courts vous expliquent tout, puis vous faites glisser votre blocage sommeil sur la semaine. Le blocage intelligent nécessite un abonnement : pour n’utiliser que le blocage sommeil gratuit, supprimez les heures intelligentes.",
-  "it": "Poche brevi schermate ti spiegano tutto, poi trascini il tuo blocco sonno sulla settimana. Il blocco intelligente richiede un abbonamento: se vuoi solo il blocco sonno gratuito, elimina le ore intelligenti.",
-  "pl": "Kilka krótkich ekranów wszystko wyjaśnia, a potem przeciągasz blokadę snu na wybrane dni tygodnia. Inteligentna blokada wymaga subskrypcji, więc jeśli chcesz tylko darmową blokadę snu, usuń inteligentne godziny.",
-  "pt-br": "Algumas telas curtas explicam tudo, e depois você arrasta seu bloqueio de sono para a semana. O bloqueio inteligente precisa de assinatura: se quiser só o bloqueio de sono grátis, apague o horário inteligente.",
-  "zh": "几个简短的画面会为你讲解，然后你把睡眠锁定拖到一周的日程上。智能锁定需要订阅；如果只想用免费的睡眠锁定，请删除智能时段。"
+  "en": "A few short screens explain it, then you drag your sleep block onto the week. The sleep block is free. Smart block is extra, and needs a subscription.",
+  "de": "Ein paar kurze Seiten erklären alles, dann ziehst du deine Schlafsperre auf die Woche. Die Schlafsperre ist kostenlos. Die smarte Sperre kommt extra dazu und braucht ein Abo.",
+  "es": "Unas pocas pantallas te lo explican y luego arrastras tu bloqueo de sueño a la semana. El bloqueo de sueño es gratis. El bloqueo inteligente es aparte y necesita una suscripción.",
+  "fr": "Quelques écrans courts vous expliquent tout, puis vous faites glisser votre blocage sommeil sur la semaine. Le blocage sommeil est gratuit. Le blocage intelligent est en option et nécessite un abonnement.",
+  "it": "Poche brevi schermate ti spiegano tutto, poi trascini il tuo blocco sonno sulla settimana. Il blocco sonno è gratis. Il blocco intelligente è un extra e richiede un abbonamento.",
+  "pl": "Kilka krótkich ekranów wszystko wyjaśnia, a potem przeciągasz blokadę snu na wybrane dni tygodnia. Blokada snu jest bezpłatna. Inteligentna blokada to dodatek i wymaga subskrypcji.",
+  "pt-br": "Algumas telas curtas explicam tudo, e depois você arrasta seu bloqueio de sono para a semana. O bloqueio de sono é grátis. O bloqueio inteligente é um extra e precisa de assinatura.",
+  "zh": "几个简短的画面会为你讲解，然后你把睡眠锁定拖到一周的日程上。睡眠锁定免费。智能锁定是额外功能，需要订阅。"
  },
  {
   "en": "Activate",
@@ -520,14 +520,14 @@
   "zh": "第 6 步：绝不后悔。第 7 步：凌晨 1 点试着卸载它。请看第 6 步。"
  },
  {
-  "en": "Create a second admin account and let someone you trust set its password. In your change window, choose it under Exempt account in Settings and turn testing mode off. Then change your own account to Standard. The second account is also your way out if anything goes wrong. Skip this step and you can still undo a block yourself.",
-  "de": "Leg einen zweiten Admin-Account an und lass jemanden, dem du vertraust, das Passwort festlegen. Wähl ihn in deinem Änderungsfenster in den Einstellungen unter „Ausgenommener Account“ aus und schalte den Testmodus aus. Mach dann deinen eigenen Account zu einem Standard-Account. Der zweite Account ist auch dein Ausweg, falls etwas schiefgeht. Ohne diesen Schritt kannst du eine Sperre immer noch selbst aufheben.",
-  "es": "Crea una segunda cuenta de administrador y deja que alguien de confianza ponga la contraseña. En tu ventana de cambios, elígela en Ajustes, en «Cuenta exenta», y desactiva el modo de prueba. Después, cambia tu propia cuenta a estándar. La segunda cuenta también es tu salida si algo va mal. Si te saltas este paso, aún podrás deshacer un bloqueo por tu cuenta.",
-  "fr": "Créez un second compte administrateur et laissez une personne de confiance choisir son mot de passe. Pendant votre fenêtre de modification, sélectionnez-le dans Réglages, sous « Compte exempté », et désactivez le mode test. Passez ensuite votre propre compte en compte standard. Le second compte est aussi votre porte de sortie en cas de problème. Sans cette étape, vous pouvez encore annuler un blocage vous-même.",
-  "it": "Crea un secondo account amministratore e fai scegliere la password a qualcuno di cui ti fidi. Durante la tua finestra di modifica, selezionalo in Impostazioni, alla voce \"Account esente\", e disattiva la modalità di prova. Poi trasforma il tuo account in un account Standard. Il secondo account è anche la tua via d'uscita se qualcosa va storto. Se salti questo passo, puoi ancora annullare un blocco da te.",
-  "pl": "Utwórz drugie konto administratora i niech hasło ustawi ktoś, komu ufasz. W swoim oknie zmian wybierz je w Ustawieniach, w polu „Konto zwolnione”, i wyłącz tryb testowy. Potem zmień własne konto na standardowe. Drugie konto to także Twoje wyjście awaryjne, gdyby coś poszło nie tak. Jeśli pominiesz ten krok, nadal możesz samodzielnie cofnąć blokadę.",
-  "pt-br": "Crie uma segunda conta de administrador e deixe alguém de confiança definir a senha. Na sua janela de alterações, escolha essa conta em Ajustes, no item \"Conta isenta\", e desative o modo de teste. Depois, mude sua própria conta para Padrão. A segunda conta também é sua saída se algo der errado. Se pular este passo, você ainda consegue desfazer um bloqueio por conta própria.",
-  "zh": "再创建一个管理员账户，请你信任的人设置密码。在你的修改时段内，在“设置”的“豁免账户”中选择它，并关闭测试模式。然后把你自己的账户改为“标准”用户。万一出了问题，这个账户也是你的退路。如果跳过这一步，你仍然可以自己撤销锁定。"
+  "en": "Create a second admin account and let someone you trust set its password. In your change window, choose it under Account that's never blocked in Settings and turn testing mode off. Then change your own account to Standard. The second account is also your way out if anything goes wrong. Skip this step and you can still undo a block yourself.",
+  "de": "Leg einen zweiten Admin-Account an und lass jemanden, dem du vertraust, das Passwort festlegen. Wähl ihn in deinem Änderungsfenster in den Einstellungen unter „Account, der nie gesperrt wird“ aus und schalte den Testmodus aus. Mach dann deinen eigenen Account zu einem Standard-Account. Der zweite Account ist auch dein Ausweg, falls etwas schiefgeht. Ohne diesen Schritt kannst du eine Sperre immer noch selbst aufheben.",
+  "es": "Crea una segunda cuenta de administrador y deja que alguien de confianza ponga la contraseña. En tu ventana de cambios, elígela en Ajustes, en «Cuenta que nunca se bloquea», y desactiva el modo de prueba. Después, cambia tu propia cuenta a estándar. La segunda cuenta también es tu salida si algo va mal. Si te saltas este paso, aún podrás deshacer un bloqueo por tu cuenta.",
+  "fr": "Créez un second compte administrateur et laissez une personne de confiance choisir son mot de passe. Pendant votre fenêtre de modification, sélectionnez-le dans Réglages, sous « Compte jamais bloqué », et désactivez le mode test. Passez ensuite votre propre compte en compte standard. Le second compte est aussi votre porte de sortie en cas de problème. Sans cette étape, vous pouvez encore annuler un blocage vous-même.",
+  "it": "Crea un secondo account amministratore e fai scegliere la password a qualcuno di cui ti fidi. Durante la tua finestra di modifica, selezionalo in Impostazioni, alla voce \"Account mai bloccato\", e disattiva la modalità di prova. Poi trasforma il tuo account in un account Standard. Il secondo account è anche la tua via d'uscita se qualcosa va storto. Se salti questo passo, puoi ancora annullare un blocco da te.",
+  "pl": "Utwórz drugie konto administratora i niech hasło ustawi ktoś, komu ufasz. W swoim oknie zmian wybierz je w Ustawieniach, w polu „Konto, które nigdy nie jest blokowane”, i wyłącz tryb testowy. Potem zmień własne konto na standardowe. Drugie konto to także Twoje wyjście awaryjne, gdyby coś poszło nie tak. Jeśli pominiesz ten krok, nadal możesz samodzielnie cofnąć blokadę.",
+  "pt-br": "Crie uma segunda conta de administrador e deixe alguém de confiança definir a senha. Na sua janela de alterações, escolha essa conta em Ajustes, no item \"Conta que nunca é bloqueada\", e desative o modo de teste. Depois, mude sua própria conta para Padrão. A segunda conta também é sua saída se algo der errado. Se pular este passo, você ainda consegue desfazer um bloqueio por conta própria.",
+  "zh": "再创建一个管理员账户，请你信任的人设置密码。在你的修改时段内，在“设置”的“永不锁定的账户”中选择它，并关闭测试模式。然后把你自己的账户改为“标准”用户。万一出了问题，这个账户也是你的退路。如果跳过这一步，你仍然可以自己撤销锁定。"
  },
  {
   "en": "Reviews",

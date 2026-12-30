@@ -1,7 +1,7 @@
 {
-  "version": "3.21",
-  "url": "https://macbricker.co.uk/downloads/MacBricker-3.21.dmg",
-  "notes": "MacBricker now comes in eight languages. It follows your Mac, or pick one in Settings. Your schedule and settings stay the same",
+  "version": "3.24",
+  "url": "https://macbricker.co.uk/downloads/MacBricker-3.24.dmg",
+  "notes": "Start a full block or smart block whenever you like, from the app or the menu bar. Warnings open from the notch if your Mac has one. If our server has a problem, only things already marked unproductive are flagged, plus sites like YouTube and Reddit",
   "windows": {
     "version": "0.3.2",
     "url": "https://macbricker.co.uk/downloads/PCBricker-0.3.2-beta.msi",
