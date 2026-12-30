@@ -1,7 +1,7 @@
 {
-  "version": "3.25",
-  "url": "https://macbricker.co.uk/downloads/MacBricker-3.25.dmg",
-  "notes": "Smart block's warning is now smaller. If you skipped 3.24: you can start a full block or smart block whenever you like, from the app or the menu bar, and warnings open from the notch if your Mac has one",
+  "version": "3.27",
+  "url": "https://macbricker.co.uk/downloads/MacBricker-3.27.dmg",
+  "notes": "A wrong or refused key no longer keeps locking your Mac, and you can replace it even while settings are locked. Forced sign-outs are limited to 2 an hour. Your schedule and settings stay the same",
   "windows": {
     "version": "0.4.1",
     "url": "https://macbricker.co.uk/downloads/PCBricker-0.4.1-beta.msi",
