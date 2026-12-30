@@ -3,9 +3,9 @@
   "url": "https://macbricker.co.uk/downloads/MacBricker-3.24.dmg",
   "notes": "Start a full block or smart block whenever you like, from the app or the menu bar. Warnings open from the notch if your Mac has one. If our server has a problem, only things already marked unproductive are flagged, plus sites like YouTube and Reddit",
   "windows": {
-    "version": "0.3.2",
-    "url": "https://macbricker.co.uk/downloads/PCBricker-0.3.2-beta.msi",
-    "sha256": "2af89d502f3961389b708c1548879776e1cc99a3f2305b045453a74f4fe4cd02",
-    "notes": "If our server has a problem, the app now says so and only flags things already marked unproductive, plus sites like YouTube and Reddit. Your schedule and settings stay the same"
+    "version": "0.4.0",
+    "url": "https://macbricker.co.uk/downloads/PCBricker-0.4.0-beta.msi",
+    "sha256": "e3f417e31c4ca473244f6184516a5c0513df4f4bc909938eb8eb494ac5faf017",
+    "notes": "Subscribe, re-subscribe or unsubscribe from the Smart block tab. The smart block warning is smaller. Your schedule and settings stay the same"
   }
 }
