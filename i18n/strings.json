@@ -1548,5 +1548,55 @@
   "pl": "Domknij wszystko, gdy mu zaufasz",
   "pt-br": "Feche de vez, quando confiar nele",
   "zh": "信任它之后，彻底锁好"
+ },
+ {
+  "en": "<0>The download is paused.</0> In PCBricker {win} and earlier, a wrong API key or subscription key can keep locking your PC. We're fixing it, and the download comes back with the fixed version.",
+  "de": "<0>Der Download ist pausiert.</0> In PCBricker {win} und älter kann ein falscher API- oder Aboschlüssel deinen PC immer wieder sperren. Wir beheben das, und mit der korrigierten Version gibt es den Download wieder.",
+  "es": "<0>La descarga está en pausa.</0> En PCBricker {win} y versiones anteriores, una clave de API o de suscripción incorrecta puede bloquear tu PC una y otra vez. Lo estamos arreglando, y la descarga volverá con la versión corregida.",
+  "fr": "<0>Le téléchargement est suspendu.</0> Dans PCBricker {win} et les versions précédentes, une clé d’API ou d’abonnement incorrecte peut bloquer votre PC en boucle. Nous corrigeons le problème, et le téléchargement reviendra avec la version corrigée.",
+  "it": "<0>Il download è in pausa.</0> In PCBricker {win} e versioni precedenti, una chiave API o di abbonamento sbagliata può bloccare il PC di continuo. Stiamo risolvendo il problema e il download tornerà con la versione corretta.",
+  "pl": "<0>Pobieranie jest wstrzymane.</0> W PCBricker {win} i starszych wersjach błędny klucz API lub klucz subskrypcji może w kółko blokować komputer. Naprawiamy to, a pobieranie wróci razem z poprawioną wersją.",
+  "pt-br": "<0>O download está pausado.</0> No PCBricker {win} e em versões anteriores, uma chave de API ou de assinatura errada pode bloquear seu PC repetidamente. Estamos corrigindo isso, e o download volta com a versão corrigida.",
+  "zh": "<0>下载已暂停。</0>在 PCBricker {win} 及更早版本中，填错 API 密钥或订阅密钥可能会让电脑反复锁定。我们正在修复，修复版发布后会恢复下载。"
+ },
+ {
+  "en": "<0>Already stuck?</0> Press <1>Ctrl+Alt+Win+B</1>, or click <2>Pause blocks</2> in PCBricker. That pauses everything for 30 minutes and unlocks settings. Then put in the right key and save, or go to Settings > <3>Uninstall</3> in PCBricker.",
+  "de": "<0>Schon ausgesperrt?</0> Drück <1>Ctrl+Alt+Win+B</1> (Strg+Alt+Win+B) oder klick in PCBricker auf <2>Sperren pausieren</2>. Das pausiert alles für 30 Minuten und entsperrt die Einstellungen. Trag dann den richtigen Schlüssel ein und speichere, oder geh in PCBricker zu Einstellungen > <3>Deinstallieren</3>.",
+  "es": "<0>¿Ya te has quedado bloqueado?</0> Pulsa <1>Ctrl+Alt+Win+B</1> o haz clic en <2>Pausar bloqueos</2> en PCBricker. Eso pausa todo durante 30 minutos y desbloquea los ajustes. Después pon la clave correcta y guarda, o ve a Ajustes > <3>Desinstalar</3> en PCBricker.",
+  "fr": "<0>Déjà bloqué ?</0> Appuyez sur <1>Ctrl+Alt+Win+B</1>, ou cliquez sur <2>Suspendre les blocages</2> dans PCBricker. Tout est suspendu pendant 30 minutes et les réglages sont déverrouillés. Saisissez ensuite la bonne clé et enregistrez, ou allez dans Réglages > <3>Désinstaller</3> dans PCBricker.",
+  "it": "<0>Sei già bloccato?</0> Premi <1>Ctrl+Alt+Win+B</1> oppure fai clic su <2>Metti in pausa i blocchi</2> in PCBricker. Tutto si ferma per 30 minuti e le impostazioni si sbloccano. Poi inserisci la chiave giusta e salva, oppure vai in Impostazioni > <3>Disinstalla</3> in PCBricker.",
+  "pl": "<0>Komputer już się blokuje?</0> Naciśnij <1>Ctrl+Alt+Win+B</1> albo kliknij <2>Wstrzymaj blokady</2> w PCBricker. To wstrzymuje wszystko na 30 minut i odblokowuje ustawienia. Potem wpisz właściwy klucz i zapisz albo przejdź w PCBricker do Ustawienia > <3>Odinstaluj</3>.",
+  "pt-br": "<0>Já ficou preso?</0> Pressione <1>Ctrl+Alt+Win+B</1> ou clique em <2>Pausar bloqueios</2> no PCBricker. Isso pausa tudo por 30 minutos e libera os ajustes. Depois coloque a chave certa e salve, ou vá em Ajustes > <3>Desinstalar</3> no PCBricker.",
+  "zh": "<0>已经被锁住了？</0>按 <1>Ctrl+Alt+Win+B</1>，或在 PCBricker 中点击<2>暂停锁定</2>。这会暂停所有锁定 30 分钟并解锁设置。然后填入正确的密钥并保存，或在 PCBricker 中前往 设置 > <3>卸载</3>。"
+ },
+ {
+  "en": "Still stuck? Email <0>support@mail.macbricker.co.uk</0>.",
+  "de": "Geht es immer noch nicht? Schreib an <0>support@mail.macbricker.co.uk</0>.",
+  "es": "¿Sigues sin poder? Escribe a <0>support@mail.macbricker.co.uk</0>.",
+  "fr": "Toujours bloqué ? Écrivez à <0>support@mail.macbricker.co.uk</0>.",
+  "it": "Ancora bloccato? Scrivi a <0>support@mail.macbricker.co.uk</0>.",
+  "pl": "Nadal nie działa? Napisz na <0>support@mail.macbricker.co.uk</0>.",
+  "pt-br": "Ainda preso? Escreva para <0>support@mail.macbricker.co.uk</0>.",
+  "zh": "还是不行？请发邮件至 <0>support@mail.macbricker.co.uk</0>。"
+ },
+ {
+  "en": "<0>The download is paused.</0> <1>See why, and what to do if you're stuck</1>.",
+  "de": "<0>Der Download ist pausiert.</0> <1>Warum, und was du tun kannst, wenn du ausgesperrt bist</1>.",
+  "es": "<0>La descarga está en pausa.</0> <1>Por qué, y qué hacer si te has quedado bloqueado</1>.",
+  "fr": "<0>Le téléchargement est suspendu.</0> <1>Pourquoi, et que faire si vous êtes bloqué</1>.",
+  "it": "<0>Il download è in pausa.</0> <1>Perché, e cosa fare se sei bloccato</1>.",
+  "pl": "<0>Pobieranie jest wstrzymane.</0> <1>Dlaczego i co zrobić, gdy komputer się blokuje</1>.",
+  "pt-br": "<0>O download está pausado.</0> <1>Por quê, e o que fazer se você ficou preso</1>.",
+  "zh": "<0>下载已暂停。</0><1>查看原因，以及被锁住时怎么办</1>。"
+ },
+ {
+  "en": "<0>How to install</0> <1>Where it falls short</1>",
+  "de": "<0>So wird’s installiert</0> <1>Was noch fehlt</1>",
+  "es": "<0>Cómo instalarlo</0> <1>Qué le falta</1>",
+  "fr": "<0>Comment l’installer</0> <1>Ce qui lui manque</1>",
+  "it": "<0>Come si installa</0> <1>In cosa è inferiore</1>",
+  "pl": "<0>Jak zainstalować</0> <1>W czym ustępuje</1>",
+  "pt-br": "<0>Como instalar</0> <1>Em que fica atrás</1>",
+  "zh": "<0>如何安装</0> <1>不足之处</1>"
  }
 ]
