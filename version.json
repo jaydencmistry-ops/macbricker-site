@@ -1,7 +1,7 @@
 {
-  "version": "3.27",
-  "url": "https://macbricker.co.uk/downloads/MacBricker-3.27.dmg",
-  "notes": "A wrong or refused key no longer keeps locking your Mac, and you can replace it even while settings are locked. Forced sign-outs are limited to 2 an hour. Your schedule and settings stay the same",
+  "version": "3.28",
+  "url": "https://macbricker.co.uk/downloads/MacBricker-3.28.dmg",
+  "notes": "The Smart block and Settings tabs are easier to read, with each section in its own box. If you subscribe for 3 computers, you can now switch to 1 from the Smart block tab. Your schedule and settings stay the same",
   "windows": {
     "version": "0.4.2",
     "url": "https://macbricker.co.uk/downloads/PCBricker-0.4.2-beta.msi",
