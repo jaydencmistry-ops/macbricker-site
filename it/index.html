@@ -436,24 +436,24 @@
       </div>
     </div>
     <label><span id="detailsLabel">Cosa è successo</span>
-      <textarea name="details" rows="6" required></textarea>
+      <textarea name="details" rows="6" maxlength="5000" required></textarea>
     </label>
     <div class="only-review two">
       <label><span>Nome <span class="opt">(come apparirà)</span></span>
-        <input name="name" placeholder="ad es. Sam, studente">
+        <input name="name" maxlength="80" placeholder="ad es. Sam, studente">
       </label>
       <label class="check"><input type="checkbox" name="publish" checked> Potete mostrarla sul sito</label>
     </div>
     <div class="two only-report">
       <label>Versione di macOS
-        <input name="macos" placeholder="ad es. 15.2">
+        <input name="macos" maxlength="40" placeholder="ad es. 15.2">
       </label>
       <label>Versione di MacBricker
-        <input name="version" value="3.28">
+        <input name="version" maxlength="40" value="3.28">
       </label>
     </div>
     <label><span>La tua email <span class="opt">(facoltativa, per poterti rispondere)</span></span>
-      <input name="email" type="email" placeholder="you@example.com" autocomplete="email">
+      <input name="email" type="email" maxlength="254" placeholder="you@example.com" autocomplete="email">
     </label>
     <p class="formnote">Come usiamo quello che ci invii: <a href="/privacy.html?lang=it" target="_blank">informativa sulla privacy (in inglese)</a>.</p>
     <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -532,9 +532,8 @@
   }
   tick(); setInterval(tick, 1000);
 
-  // Reports, suggestions and reviews (always labelled in English in our inbox). Sent through Web3Forms to the address the key was made for;
-  // falls back to the visitor's mail app. The access key is meant to be public.
-  const WEB3FORMS_KEY = 'd04394fc-7dfe-4ef7-b98e-2dea3feb4460';
+  // Reports, suggestions and reviews (always labelled in English in our inbox). Our server emails them to us and keeps no copy.
+  const FORM_URL = 'https://api.macbricker.co.uk/form';
   const REPORT_TO = 'support@mail.macbricker.co.uk';
   const dlg = document.getElementById('reportDialog');
   const form = document.getElementById('reportForm');
@@ -543,8 +542,6 @@
   let kind = 'loophole';
   let rating = 0;
 
-  // Reviews: approved rows from the Google Sheet manager (see reviews-backend/Code.gs).
-  // Paste the Apps Script web app URL here. Empty = show the "no reviews yet" card.
   const REVIEWS_URL = 'https://script.google.com/macros/s/AKfycbywZeZI1TkKIZWRl3UbbNPEqOLYPUsTXhbc6RnLnfhA5M1566f3Hasj1K2hI8kgOEyw/exec';
 
   const list = document.getElementById('reviewList');
@@ -647,6 +644,21 @@
       'MacBricker version': form.version.value.trim() || 'not given',
       'Reply to': form.email.value.trim() || 'not given'
     };
+    const details = form.details.value.trim(), email = form.email.value.trim();
+    const payload = kind === 'review'
+      ? { kind: kind, details: details, email: email, rating: rating, name: form.name.value.trim(), publish: form.publish.checked, _honey: form._honey.value }
+      : kind === 'idea' ? { kind: kind, details: details, email: email, _honey: form._honey.value }
+      : { kind: kind, details: details, email: email, macos: form.macos.value.trim(), version: form.version.value.trim(), _honey: form._honey.value };
+    // Only a { ok: true } answer counts as sent. Give up after 30 s so nobody is left stuck on "Sending...".
+    const send = () => fetch(FORM_URL, {
+      signal: AbortSignal.timeout(30000),
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    }).then(async res => {
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || data.ok !== true) throw new Error(data.error || 'failed');
+    });
     const body = Object.entries(fields).map(([k, v]) => k + ': ' + v).join('\n\n');
     sendBtn.disabled = true;
     statusEl.textContent = T.sending;
@@ -659,10 +671,7 @@
           body: JSON.stringify({ rating: rating, review: form.details.value.trim(), name: form.name.value.trim(),
                                  email: form.email.value.trim(), publish: form.publish.checked })
         }).then(r => r.json());
-        fetch('https://api.web3forms.com/submit', {
-          method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify(Object.assign({ access_key: WEB3FORMS_KEY, subject: subject, from_name: 'MacBricker website' }, fields))
-        }).catch(() => {});
+        send().catch(() => {});
         const saved = await toSheet;
         if (saved.success !== true) throw new Error(saved.message || 'failed');
         statusEl.textContent = form.publish.checked ? T.thanksPending : T.thanksReview;
@@ -670,18 +679,7 @@
         setTimeout(() => dlg.close(), 2200);
         return;
       }
-      if (!WEB3FORMS_KEY || WEB3FORMS_KEY.startsWith('PASTE')) throw new Error('no key');
-      const payload = Object.assign({ access_key: WEB3FORMS_KEY, subject: subject, from_name: 'MacBricker website' }, fields);
-      if (form.email.value.trim()) payload.replyto = form.email.value.trim();
-      // Give up after 30 s so a slow or unresponsive relay never leaves people stuck on "Sending...".
-      const res = await fetch('https://api.web3forms.com/submit', {
-        signal: AbortSignal.timeout(30000),
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify(payload)
-      });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok || data.success !== true) throw new Error(data.message || 'failed');
+      await send();
       statusEl.textContent = T.sent;
       form.reset(); setRating(0);
       setTimeout(() => dlg.close(), 1600);
