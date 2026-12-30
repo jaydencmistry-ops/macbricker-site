@@ -3,9 +3,9 @@
   "url": "https://macbricker.co.uk/downloads/MacBricker-3.25.dmg",
   "notes": "Smart block's warning is now smaller. If you skipped 3.24: you can start a full block or smart block whenever you like, from the app or the menu bar, and warnings open from the notch if your Mac has one",
   "windows": {
-    "version": "0.4.0",
-    "url": "https://macbricker.co.uk/downloads/PCBricker-0.4.0-beta.msi",
-    "sha256": "e3f417e31c4ca473244f6184516a5c0513df4f4bc909938eb8eb494ac5faf017",
-    "notes": "Subscribe, re-subscribe or unsubscribe from the Smart block tab. The smart block warning is smaller. Your schedule and settings stay the same"
+    "version": "0.4.1",
+    "url": "https://macbricker.co.uk/downloads/PCBricker-0.4.1-beta.msi",
+    "sha256": "2d69e9c7e36fae0725553322f924b9569a6944bcb97901de9ab963d9d8a26798",
+    "notes": "A wrong key no longer keeps locking your PC, and you can replace it even while settings are locked. Testing mode is always on during the beta: Ctrl+Alt+Win+B pauses any block. Your schedule and settings stay the same"
   }
 }
