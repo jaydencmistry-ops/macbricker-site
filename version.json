@@ -3,9 +3,9 @@
   "url": "https://macbricker.co.uk/downloads/MacBricker-3.21.dmg",
   "notes": "MacBricker now comes in eight languages. It follows your Mac, or pick one in Settings. Your schedule and settings stay the same",
   "windows": {
-    "version": "0.3.1",
-    "url": "https://macbricker.co.uk/downloads/PCBricker-0.3.1-beta.msi",
-    "sha256": "1d145008809e9d8172669ae15f63298119ef445780e52b5dfc753ecfd1f6f88c",
-    "notes": "Test key now works with subscription keys, and the app says so if a key is already used on another computer. Clearer wording throughout. Your schedule and settings stay the same"
+    "version": "0.3.2",
+    "url": "https://macbricker.co.uk/downloads/PCBricker-0.3.2-beta.msi",
+    "sha256": "2af89d502f3961389b708c1548879776e1cc99a3f2305b045453a74f4fe4cd02",
+    "notes": "If our server has a problem, the app now says so and only flags things already marked unproductive, plus sites like YouTube and Reddit. Your schedule and settings stay the same"
   }
 }
