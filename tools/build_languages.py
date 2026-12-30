@@ -40,7 +40,7 @@ def set_prices(standard, multi):
     if not all(re.fullmatch(r'£\d+\.\d\d', v) for v in new.values()):
         sys.exit('Prices look like 3.50 4.20')
     swap = {PRICES[k]: new[k] for k in PRICES}
-    for page in ['index.html', 'terms.html']:
+    for page in [*PAGES, 'terms.html']:
         path = ROOT / page
         path.write_text(re.sub(r'£\d+\.\d\d', lambda m: swap.get(m[0], m[0]), path.read_text()))
     PRICES.update(new)
