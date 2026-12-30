@@ -3,9 +3,9 @@
   "url": "https://macbricker.co.uk/downloads/MacBricker-3.27.dmg",
   "notes": "A wrong or refused key no longer keeps locking your Mac, and you can replace it even while settings are locked. Forced sign-outs are limited to 2 an hour. Your schedule and settings stay the same",
   "windows": {
-    "version": "0.4.1",
-    "url": "https://macbricker.co.uk/downloads/PCBricker-0.4.1-beta.msi",
-    "sha256": "2d69e9c7e36fae0725553322f924b9569a6944bcb97901de9ab963d9d8a26798",
-    "notes": "A wrong key no longer keeps locking your PC, and you can replace it even while settings are locked. Testing mode is always on during the beta: Ctrl+Alt+Win+B pauses any block. Your schedule and settings stay the same"
+    "version": "0.4.2",
+    "url": "https://macbricker.co.uk/downloads/PCBricker-0.4.2-beta.msi",
+    "sha256": "46d93c3ad3bca21d2375005ebb1492dccf6e82383f3f5d3632a7fbcc26823bc8",
+    "notes": "If you pay for 3 computers, you can now switch to 1 from the Smart block tab. If you skipped 0.4.1: a wrong key no longer keeps locking your PC. Your schedule and settings stay the same"
   }
 }
