@@ -1,7 +1,7 @@
 {
-  "version": "3.24",
-  "url": "https://macbricker.co.uk/downloads/MacBricker-3.24.dmg",
-  "notes": "Start a full block or smart block whenever you like, from the app or the menu bar. Warnings open from the notch if your Mac has one. If our server has a problem, only things already marked unproductive are flagged, plus sites like YouTube and Reddit",
+  "version": "3.25",
+  "url": "https://macbricker.co.uk/downloads/MacBricker-3.25.dmg",
+  "notes": "Smart block's warning is now smaller. If you skipped 3.24: you can start a full block or smart block whenever you like, from the app or the menu bar, and warnings open from the notch if your Mac has one",
   "windows": {
     "version": "0.4.0",
     "url": "https://macbricker.co.uk/downloads/PCBricker-0.4.0-beta.msi",
