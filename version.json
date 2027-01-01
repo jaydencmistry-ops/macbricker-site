@@ -1,7 +1,7 @@
 {
-  "version": "3.28",
-  "url": "https://macbricker.co.uk/downloads/MacBricker-3.28.dmg",
-  "notes": "The Smart block and Settings tabs are easier to read, with each section in its own box. If you subscribe for 3 computers, you can now switch to 1 from the Smart block tab. Your schedule and settings stay the same",
+  "version": "3.29",
+  "url": "https://macbricker.co.uk/downloads/MacBricker-3.29.dmg",
+  "notes": "Blocks you start by hand now begin almost at once, instead of after up to 10 seconds. Cancel, Lock now and Add 30 min are quicker too. Your schedule and settings stay the same",
   "windows": {
     "version": "0.4.2",
     "url": "https://macbricker.co.uk/downloads/PCBricker-0.4.2-beta.msi",
